@@ -2,7 +2,7 @@
 <!-- dcterms:abstract = Potřebuji řešit přepis video záznamu na text a dává smysl použít clouduvou službu v Azure. Bohužel, API pro dávkový přepis nemá žádného pohodlného klienta, tak jsem jednoho napsal a dávám ho jako open source k dispozici. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-09-16 -->
-<!-- x4w:category = Politika -->
+<!-- x4w:category = IT -->
 <!-- x4w:pictureUrl = /perex-pictures/20260916-s2t.jpg -->
 <!-- x4w:coverUrl = /cover-pictures/20260916-s2t.jpg -->
 <!-- x4w:pictureWidth = 150 -->
