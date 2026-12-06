@@ -6,6 +6,33 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67969330-stat-snizuje-bezpecnost-prihlaseni-do-datovych-schranek-kladenim-durazu-na-sluzby-soukromych-firem-uplne-zbytecne</guid>
+      <title>Stát snižuje bezpečnost přihlášení do datových schránek, úplně zbytečně</title>
+      <description>Na webu Datových schránek se bez většího zájmu objevilo oznámení o "Ukončení vybraných přihlašovacích metod" ze kterého vyplývá, že v budoucnu nebude možné používat některé metody dvoufaktorové autentizace. Bohužel jde o rozhodnutí, které jde proti současným trendům a také proti zdravému rozumu.</description>
+      <link>https://tech.hn.cz/c1-67969330-stat-snizuje-bezpecnost-prihlaseni-do-datovych-schranek-kladenim-durazu-na-sluzby-soukromych-firem-uplne-zbytecne</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-06T00:00:00</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny</guid>
+      <title>Portál občana pod útokem: Gotická panda napojená na Čínu u nás nejspíše neřádila, útok je přesto závažný</title>
+      <description>Státní web Portál občana je nedostupný. Spolu s Portálem veřejné správy jej provozovatel vypnul poté, co neznámí útočníci změnili kód stránky tak, že titulek obsahoval zprávu „Hacked by Gothic Panda Enterprises“. Čínská skupina Gothic Panda to ale téměř s jistotou nebyla.</description>
+      <link>https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-11-30T00:00:00</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67959740-harry-potter-erotika-i-skutecne-klenoty-vypadek-archive-of-our-own-upozornil-na-silu-fanouskovske-literatury</guid>
+      <title>Harry Potter, erotika i skutečné klenoty. Výpadek Archive of Our Own upozornil na sílu fanouškovské literatury</title>
+      <description>Dne 29. října z internetu „zmizela“ služba Archive of Our Own, největší světový archiv fanfiction, který každý týden zaznamená kolem 800 milionů zobrazených stránek. Provozovatelská organizace přístup k webu vypnula po dosud neupřesněném bezpečnostním incidentu. Pojďme se podívat na to, co je AO3 zač a proč je důležitý.</description>
+      <link>https://tech.hn.cz/c1-67959740-harry-potter-erotika-i-skutecne-klenoty-vypadek-archive-of-our-own-upozornil-na-silu-fanouskovske-literatury</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-11-15T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.altair.blog/2026/10/sorry</guid>
       <title>Sorry vole, error</title>
       <description>Soudně vynucené omluvy jsou teď v módě. Bohužel, tenhle koncept jsem nikdy nepochopil. Já mám tedy obecně s konceptem omluvy trochu problém, ale omluva přikázaná soudem je další level.</description>
@@ -114,33 +141,6 @@
       <author>Michal Altair Valášek</author>
       <category>BDSM</category>
       <pubDate>2026-01-31T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.bdsm.cz/2025/12/zazraky-do-tri-dnu</guid>
-      <title>Zázraky do tří dnů</title>
-      <description>Kreativita se rodí z omezení. Proto jsem i letos nechal lidi na Facebooku, abych mi zadali deset slov (nebo slovních spojení) s tím, že na jejich základě napíšu letošní vánoční povídku. Posuďte sami, jak moc se mi povedla.</description>
-      <link>https://www.bdsm.cz/2025/12/zazraky-do-tri-dnu</link>
-      <author>Michal Altair Valášek</author>
-      <category>BDSM</category>
-      <pubDate>2025-12-24T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2025/11/unoq-aspnet</guid>
-      <title>ASP.NET na Arduinu Uno Q</title>
-      <description>Značku Arduino máme tradičně spojenou s mikrokontrolery a na nich ASP.NET neběží. Ale novinka Uno Q kombinuje mikrokontroler s linuxovým mikropočítačem a já vás naučím, jak na tomto mikropočítači .NET a ASP.NET rozjet.</description>
-      <link>https://www.altair.blog/2025/11/unoq-aspnet</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <pubDate>2025-11-24T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.bdsm.cz/2025/11/hubertuv_soud</guid>
-      <title>Hubertův soud</title>
-      <description>Hubertova jízda je tradiční symbolické zakončení jezdecké sezóny, konané na přelomu října a listopadu. Sv. Hubert je patronem lovců a Hubertova jízda je symbolickým parforsním honem. Na závěr je velká oslava, v průběhu které se koná Hubertův soud, který projednává různé drobné prohřešky účastníků a udílí tresty. Ty bývají většinou symbolické a humorné. Většinou.</description>
-      <link>https://www.bdsm.cz/2025/11/hubertuv_soud</link>
-      <author>Michal Altair Valášek</author>
-      <category>BDSM</category>
-      <pubDate>2025-11-10T00:00:00</pubDate>
     </item>
   </channel>
 </rss>

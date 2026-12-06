@@ -1,0 +1,9 @@
+<!-- dcterms:title = Stát snižuje bezpečnost přihlášení do datových schránek, úplně zbytečně -->
+<!-- dcterms:abstract = Na webu Datových schránek se bez většího zájmu objevilo oznámení o "Ukončení vybraných přihlašovacích metod" ze kterého vyplývá, že v budoucnu nebude možné používat některé metody dvoufaktorové autentizace. Bohužel jde o rozhodnutí, které jde proti současným trendům a také proti zdravému rozumu. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-12-06 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/logo-isds.svg -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://tech.hn.cz/c1-67969330-stat-snizuje-bezpecnost-prihlaseni-do-datovych-schranek-kladenim-durazu-na-sluzby-soukromych-firem-uplne-zbytecne -->

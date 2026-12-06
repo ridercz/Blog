@@ -1,0 +1,9 @@
+<!-- dcterms:title = Portál občana pod útokem: Gotická panda napojená na Čínu u nás nejspíše neřádila, útok je přesto závažný -->
+<!-- dcterms:abstract = Státní web Portál občana je nedostupný. Spolu s Portálem veřejné správy jej provozovatel vypnul poté, co neznámí útočníci změnili kód stránky tak, že titulek obsahoval zprávu „Hacked by Gothic Panda Enterprises“. Čínská skupina Gothic Panda to ale téměř s jistotou nebyla. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-11-30 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/20261130-portal.png -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny -->

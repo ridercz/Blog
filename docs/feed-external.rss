@@ -6,6 +6,33 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67969330-stat-snizuje-bezpecnost-prihlaseni-do-datovych-schranek-kladenim-durazu-na-sluzby-soukromych-firem-uplne-zbytecne</guid>
+      <title>Stát snižuje bezpečnost přihlášení do datových schránek, úplně zbytečně</title>
+      <description>Na webu Datových schránek se bez většího zájmu objevilo oznámení o "Ukončení vybraných přihlašovacích metod" ze kterého vyplývá, že v budoucnu nebude možné používat některé metody dvoufaktorové autentizace. Bohužel jde o rozhodnutí, které jde proti současným trendům a také proti zdravému rozumu.</description>
+      <link>https://tech.hn.cz/c1-67969330-stat-snizuje-bezpecnost-prihlaseni-do-datovych-schranek-kladenim-durazu-na-sluzby-soukromych-firem-uplne-zbytecne</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-06T00:00:00</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny</guid>
+      <title>Portál občana pod útokem: Gotická panda napojená na Čínu u nás nejspíše neřádila, útok je přesto závažný</title>
+      <description>Státní web Portál občana je nedostupný. Spolu s Portálem veřejné správy jej provozovatel vypnul poté, co neznámí útočníci změnili kód stránky tak, že titulek obsahoval zprávu „Hacked by Gothic Panda Enterprises“. Čínská skupina Gothic Panda to ale téměř s jistotou nebyla.</description>
+      <link>https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-11-30T00:00:00</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67959740-harry-potter-erotika-i-skutecne-klenoty-vypadek-archive-of-our-own-upozornil-na-silu-fanouskovske-literatury</guid>
+      <title>Harry Potter, erotika i skutečné klenoty. Výpadek Archive of Our Own upozornil na sílu fanouškovské literatury</title>
+      <description>Dne 29. října z internetu „zmizela“ služba Archive of Our Own, největší světový archiv fanfiction, který každý týden zaznamená kolem 800 milionů zobrazených stránek. Provozovatelská organizace přístup k webu vypnula po dosud neupřesněném bezpečnostním incidentu. Pojďme se podívat na to, co je AO3 zač a proč je důležitý.</description>
+      <link>https://tech.hn.cz/c1-67959740-harry-potter-erotika-i-skutecne-klenoty-vypadek-archive-of-our-own-upozornil-na-silu-fanouskovske-literatury</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-11-15T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://archiv.hn.cz/c1-67855450-necekane-obeti-podvodu-transparentni-ucty-se-meni-v-past-na-spolky-a-organizace-prijimajici-verejne-dary-ci-prispevky</guid>
       <title>Nečekané oběti podvodů: transparentní účty se mění v past na spolky a organizace přijímající veřejně dary či příspěvky</title>
       <description>Jihomoravskému spolku přišlo na transparentní účet několik plateb. Každá ve výši několika tisíc korun od odesílatelů, se kterými spolek neměl nic společného. Jednatel spolku, vědom si toho, že transparentní účty jsou zneužívány k investičním podvodům, své podezření nahlásil na policii. Ta reagovala rychle a nečekaně: spolku zablokovala prostředky na účtu, včetně těch, které by na něj měly přijít v budoucnu. Tím zcela paralyzovala chod organizace, která se tak stala fakticky další obětí trestného činu.</description>
@@ -114,34 +141,6 @@
       <author>Michal Altair Valášek</author>
       <category>BDSM</category>
       <pubDate>2023-12-24T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://archiv.hn.cz/c7-67248280-psms7-b7742bdc8f3abf8</guid>
-      <title>Kauza CryptoCult: U aplikací pro bezpečnou komunikaci rozhodně neplatí, že dražší je lepší a bezpečnější</title>
-      <description>Ministr vnitra Vít Rakušan používá ke komunikaci aplikaci, která podporuje end-to-end šifrování. To je výborná zpráva a bylo by ještě lepší, kdyby to byla taková samozřejmost, aby to nebyla ani zpráva. Jím zvolená aplikace ovšem radost poněkud kalí.</description>
-      <link>https://archiv.hn.cz/c7-67248280-psms7-b7742bdc8f3abf8</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <category>Bezpečnost</category>
-      <pubDate>2023-09-29T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.bdsm.cz/2023/01/misto-gauce</guid>
-      <title>Místo gauče</title>
-      <description>Nedávám si novoroční předsevzetí. Nicméně pro letošní rok mám ušlechtilý záměr každý měsíc vydat na BDSM.CZ jednu povídku nebo jiný článek. Tenhle příběh mě hodně baví a navíc má do jisté míry edukativní přesah, protože popisuje základy správné techniky, když chcete chlapa ojet připínákem. Nikdy nevíte, kdy se vám taková znalost a dovednost bude hodit!</description>
-      <link>https://www.bdsm.cz/2023/01/misto-gauce</link>
-      <author>Michal Altair Valášek</author>
-      <category>BDSM</category>
-      <pubDate>2023-01-25T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.printables.com/model/375371-button-cover-for-doorhan-transmitter-2-pro</guid>
-      <title>Kryt na ovladač dveří od garáže</title>
-      <description>Ovladač DoorHan Transmitter 2 Pro, který používám na vrata od garáže, nemá dobrou konstrukci. Tlačítka jsou náchylná ke zmáčknutí omylem. Vymodeloval a vytiskl jsem tedy kryt, který tomu brání. Navíc umožňuje zaslepit jedno ze dvou tlačítek, pokud se nepoužívá. Model najdete zdarma na Printables.</description>
-      <link>https://www.printables.com/model/375371-button-cover-for-doorhan-transmitter-2-pro</link>
-      <author>Michal Altair Valášek</author>
-      <category>3D tisk</category>
-      <pubDate>2023-01-22T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
