@@ -1,0 +1,9 @@
+<!-- dcterms:title = Nové objevy AI: Nejde o konec kryptografie ale o konec výmluv, proč ji neupgradovat -->
+<!-- dcterms:abstract = Pokud se pod něco podepíší současně Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle, stojí to za pozornost. Jaké převratné kryptografické objevy učinila AI, že je třeba urychlit přechod na post-kvantovou kryptografii? -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-12-07 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/20261207-aicrypto.png -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://tech.hn.cz/c1-67969410-nepropadejte-panice-anthropic-nezabil-kryptografii-skoncily-ale-vymluvy-proc-neprejit-na-silnejsi-sifry -->
