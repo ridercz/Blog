@@ -6,6 +6,16 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://www.altair.blog/2026/12/skoleni</guid>
+      <title>NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář</title>
+      <description>Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy. Připravil jsem pro vás seminář, jak se s těmito změnami vyrovnat a připravit se na budoucnost.</description>
+      <link>https://www.altair.blog/2026/12/skoleni</link>
+      <author>Michal Altair Valášek</author>
+      <category>Akce a události</category>
+      <category>IT</category>
+      <pubDate>2026-12-08T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://tech.hn.cz/c1-67969410-nepropadejte-panice-anthropic-nezabil-kryptografii-skoncily-ale-vymluvy-proc-neprejit-na-silnejsi-sifry</guid>
       <title>Nové objevy AI: Nejde o konec kryptografie ale o konec výmluv, proč ji neupgradovat</title>
       <description>Pokud se pod něco podepíší současně Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle, stojí to za pozornost. Jaké převratné objevy učinily frontier modely, že je třeba urychlit přechod na post-kvantovou kryptografii?</description>
@@ -132,15 +142,6 @@
       <category>Akce a události</category>
       <category>IT</category>
       <pubDate>2026-02-20T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2026/02/wsl</guid>
-      <title>Windows Subsystem for Linux (WSL) a co o něm potřebujete vědět</title>
-      <description>Chcete na Windows spouštět aplikace pro Linux bez virtuálního počítače? WSL vám to umožní. V krátkém seriálu vám představím, jak WSL funguje a co umí.</description>
-      <link>https://www.altair.blog/2026/02/wsl</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <pubDate>2026-02-17T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
