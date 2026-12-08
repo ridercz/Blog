@@ -1,5 +1,5 @@
 <!-- dcterms:title = Nové objevy AI: Nejde o konec kryptografie ale o konec výmluv, proč ji neupgradovat -->
-<!-- dcterms:abstract = Pokud se pod něco podepíší současně Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle, stojí to za pozornost. Jaké převratné kryptografické objevy učinila AI, že je třeba urychlit přechod na post-kvantovou kryptografii? -->
+<!-- dcterms:abstract = Pokud se pod něco podepíší současně Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle, stojí to za pozornost. Jaké převratné objevy učinily frontier modely, že je třeba urychlit přechod na post-kvantovou kryptografii? -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-12-07 -->
 <!-- x4w:category = Bezpečnost -->
