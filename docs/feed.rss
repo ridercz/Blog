@@ -6,6 +6,16 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://www.altair.blog/2026/12/nemesiis</guid>
+      <title>NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku!</title>
+      <description>Byla objevena velice závažná RCE zranitelnost v .NET Frameworku a IIS, která umožňuje široké útoky na velké množství web serverů na Windows. K dispozici je oprava, kterou je třeba neprodleně nainstalovat. Tento problém je mnohem závažnější, než nedávné objevy AI v kryptografii.</description>
+      <link>https://www.altair.blog/2026/12/nemesiis</link>
+      <author>Michal Altair Valášek</author>
+      <category>Security</category>
+      <category>IT</category>
+      <pubDate>2026-12-09T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.altair.blog/2026/12/skoleni</guid>
       <title>NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář</title>
       <description>Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy. Připravil jsem pro vás seminář, jak se s těmito změnami vyrovnat a připravit se na budoucnost.</description>
@@ -132,16 +142,6 @@
       <author>Michal Altair Valášek</author>
       <category>IT</category>
       <pubDate>2026-02-26T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2026/02/skoleni</guid>
-      <title>Pozvánka na komplexní školení ASP.NET Core 10</title>
-      <description>Aktuální verze .NET 10 je už nějakou dobu venku a nadešel čas se mu pořádně podívat na kloub. Proto jsem připravil zcela novou verzi školení, která vás naučí mu doopravdy porozumět.</description>
-      <link>https://www.altair.blog/2026/02/skoleni</link>
-      <author>Michal Altair Valášek</author>
-      <category>Akce a události</category>
-      <category>IT</category>
-      <pubDate>2026-02-20T00:00:00</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku! | ALTAIR.blog</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="Content-Language" content="cs-CZ" />
+    <link rel="canonical" href="https://www.altair.blog/2026/12/nemesiis" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/fira_code.min.css" integrity="sha512-MbysAYimH1hH2xYzkkMHB6MqxBqfP0megxsCLknbYqHVwXTCg9IqHbk+ZP/vnhO8UEW6PaXAkKe2vQ+SWACxxA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" type="text/css" href="/content/styles.min.css?sha=86D6BE2BECADA8998ACB7999F797DEF1103C76B2" />
+    <link rel="stylesheet" type="text/css" href="/content/fa-6.5.1/css/all.min.css" />
+    <link rel="alternate" type="application/rss+xml" href="https://www.altair.blog/feed.rss" title="RSS (všechny články)" />
+    <link rel="alternate" type="application/rss+xml" href="https://www.altair.blog/feed-internal.rss" title="RSS (pouze místní články)" />
+    <link rel="alternate" type="application/rss+xml" href="https://www.altair.blog/feed-external.rss" title="RSS (pouze odkazy)" />
+    <link rel="shortcut icon" href="https://www.altair.blog/favicon.ico" />
+    <link rel="icon" href="https://www.altair.blog/favicon.ico" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ridercz" />
+    <meta name="twitter:title" content="NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku!" />
+    <meta name="twitter:description" content="Byla objevena velice závažná RCE zranitelnost v .NET Frameworku a IIS, která umožňuje široké útoky na velké množství web serverů na Windows. K dispozici je oprava, kterou je třeba neprodleně nainstalovat. Tento problém je mnohem závažnější, než nedávné objevy AI v kryptografii." />
+    <meta name="twitter:image" content="https://www.altair.blog/cover-pictures/20261209-nemesiis.jpg" />
+    <meta property="article:published_time" content="2026-12-09" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="ALTAIR.blog" />
+    <meta name="author" content="Michal Altair Valášek" />
+    <meta name="title" property="og:title" content="NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku!" />
+    <meta name="description" property="og:description" content="Byla objevena velice závažná RCE zranitelnost v .NET Frameworku a IIS, která umožňuje široké útoky na velké množství web serverů na Windows. K dispozici je oprava, kterou je třeba neprodleně nainstalovat. Tento problém je mnohem závažnější, než nedávné objevy AI v kryptografii." />
+    <meta name="image" property="og:image" content="https://www.altair.blog/cover-pictures/20261209-nemesiis.jpg" />
+    <meta property="og:locale" content="cs_CZ" />
+    <meta property="og:url" content="https://www.altair.blog/2026/12/nemesiis" />
+    <script>
+      (function(f, a, t, h, o, m){
+        a[h]=a[h]||function(){
+          (a[h].q=a[h].q||[]).push(arguments)
+        };
+        o=f.createElement('script'),
+        m=f.getElementsByTagName('script')[0];
+        o.async=1; o.src=t; o.id='fathom-script';
+        m.parentNode.insertBefore(o,m)
+      })(document, window, '//stats.altair.blog/tracker.js', 'fathom');
+      fathom('set', 'siteId', 'OBOTR');
+      fathom('trackPageview');
+    </script>
+    <script src="/content/scripts/autocorrect.js?sha=3D24FB150C3151FFF3B9BFCA112E1A8B2F32B377" defer="defer" onload="typo.runAutoCorrector({number: false})">//</script>
+    <meta name="robots" content="index, follow" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.4.0/styles/default.min.css" integrity="sha512-hasIneQUHlh06VNBe7f6ZcHmeRTLIaQWFd43YriJ0UND19bvYRauxthDg8E4eVNPm9bRUhr5JGeqH7FRFXQu5g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body class="hascover" style="background-image: url(/cover-pictures/20261209-nemesiis.jpg)">
+    <header>
+      <div>
+        <a href="/">
+          <img src="/content/images/logo_onblack.svg" alt="altair.blog" style="max-height:100px;max-width:80%" />
+        </a>
+      </div>
+    </header>
+    <nav>
+      <ul>
+        <li>
+          <a href="https://www.rider.cz/" title="Autor: Michal Altair Valášek">
+            <i class="fal fa-fw fa-user"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="/archive" title="Archiv článků">
+            <i class="fal fa-fw fa-archive"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="/categories" title="Rubriky">
+            <i class="fal fa-fw fa-tags"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="/serials" title="Seriály">
+            <i class="fal fa-fw fa-list-alt"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="/search" title="Vyhledávání">
+            <i class="fal fa-fw fa-search"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.rider.cz/#contact" title="Kontakt">
+            <i class="fal fa-fw fa-envelope"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="https://facebook.com/rider.cz" title="Facebook">
+            <i class="fab fa-fw fa-facebook"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com/ridercz" title="Twitter">
+            <i class="fab fa-twitter"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/ridercz" title="Github">
+            <i class="fab fa-fw fa-github"> </i>
+          </a>
+        </li>
+        <li>
+          <a href="https://ask.fm/ridercz" title="Ask.fm">
+            <i class="fal fa-fw fa-question"> </i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <main>
+      <h1>NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku!</h1>
+      <aside class="article-info">
+        <ul class="categories">
+          <li>
+            <a href="/categories/security" title="Rubrika">
+              <i class="fal fa-tag"> </i>Security</a>
+          </li>
+          <li>
+            <a href="/categories/it" title="Rubrika">
+              <i class="fal fa-tag"> </i>IT</a>
+          </li>
+        </ul>
+        <div title="Autor">
+          <a href="https://www.rider.cz/">Michal Altair Valášek </a>
+          <i class="fal fa-fw fa-user">​</i>
+        </div>
+        <div title="Datum vydání">
+          <time datetime="2026-12-09">9. prosince 2026 <i class="fal fa-fw fa-calendar-lines">​</i></time>
+        </div>
+        <div title="Autor úvodního obrázku">Searchlight Labs, slcyber.io <i class="fal fa-fw fa-camera">​</i></div>
+      </aside>
+      <section class="article-text">
+        <p>Všechny verze Microsoft .NET Frameworku obsahují závažnou bezpečnostní chybu, která umožňuje komukoliv pomocí neautentizovaného HTTP/HTTPS requestu na Microsoft IIS spustit vlastní kód (RCE, remote code execution). To může vést k dalekosáhlým následkům, včetně totální kompromitace serveru. K dispozici je oprava, <strong>neprodleně</strong> proto aktualizujte všechny své Windows servery, na kterých je web server IIS. <strong>Je nutné reagovat ihned, protože masivní zneužití lze očekávat v řádu hodin.</strong></p>
+<p>Problém se netýká aktuální verze .NETu (&quot;.NET Core&quot;), ale starší generace, .NET Frameworku. Ten je ale na Windows Serveru instalován by default a jeho podpora je na IIS zpravidla zapnuta. Ohroženy tedy mohou být i servery, na kterých vědomě není stará verze ASP.NET provozována, případně servery na nichž jsou instalovány aplikace, které IIS používají - namátkou třeba Microsoft Exchange nebo reporting Microsoft SQL Serveru a celá řada dalších.</p>
+<p>Tato zranitelnost je označnována jako &quot;NemesIIS&quot; a bylo jí přiděleno ID <a href="https://www.cve.org/CVERecord?id=CVE-2026-142748">CVE-2026-142748</a>.</p>
+<p>Problém se netýká běžných koncových uživatelů. Týká se správců serverů, kteří provozují web servery.</p>
+<p>Tento problém je z praktického hlediska mnohem vážnější, než nedávno odhalené pokroky AI v oblasti kryptografie. Není to tak sexy, ale je to iminentní nebezpečí!</p>
+<h2 id="o-co-jde">O co jde</h2>
+<p>Adam Kues ze společnosti Searchlight Labs objevil za pomoci OpenAI a umělé inteligence tuto zranitelnost. Ta spočívá v tom, že na server je učiněn specifický HTTP požadavek. Chyba v .NET Frameworku způsobí, že jeho část je přímo vykonána na daném serveru. Jediné co je třeba je, aby útočník dokázal na daný server udělat HTTP request a aby na serveru byla nainstalována podpora pro ASP.NET v .NET Frameworku, což je typický stav.</p>
+<p>Tomuto druhu chyby se říká RCE - Remote Code Execution, vzdálené vykonání kódu. Jeho následkem může být naprosto cokoliv, co může udělat uživatel, pod jehož identitou daný kód běží. Nejjednodušší je Denial of Service útok tím, že se spustí nevalidní kód a příslušná služba prostě &quot;spadne&quot;. Nicméně lze tak získat přístup k citlivým datům, modifikovat data či aplikaci a celou řadu nepříjemných věcí.</p>
+<h2 id="jak-postupovat">Jak postupovat</h2>
+<p><strong>Nejjednodušší řešení je prostě spustit Windows Update.</strong> Oprava je již k dispozici a je podle všech dostupných informací bezproblémová. Je nicméně nutné po její instalaci systém restartovat.</p>
+<p>Nemůžete-li použít automatické aktualizace, v <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748">security bulletinu</a> na webu Microsoftu je odkaz na konkrétní aktualizační balíčky pro postižené frameworky a operační systémy.</p>
+<p>Vzhledem k tomu, že zneužití vyžaduje zaslání velmi netypického HTTP/HTTPS requestu, může aplikaci ochránit předřazený aplikační firewall (WAF - Web Application Firewall), jsou-li na něm nastavena dostatečně restriktivní pravidla. Nepomůže ale standardní firewall, který pracuje jenom na nižších úrovních a filtruje pomocí běžných pravidel na základě použitých portů.</p>
+<p>V omezené míře mohou pomoci služby typu CloudFlare, protože u nich se dá očekávat, že tyto pokusy zachytí. Nicméně pokud je na zdrojové servery umožněn přímý přístup z Internetu (tj. nejsou na síťové úrovni blokovány přístupy z jiných sítí než jsou proxies daného poskytovatele), jsou nadále zranitelné, pokud útočník dokáže zjistit, které to jsou.</p>
+<p>Ohroženy jsou i intranetové servery, které nejsou dostupné z Internetu vůbec. Útok může přijít i z vnitřní sítě a je jenom otázkou krátkého času, než se dostane do běžného arzenálu autorů malware.</p>
+<blockquote>
+<p>Pokud nemáte nikoho, kdo by byl schopen na vašem systému opravu rychle provést, <a href="https://www.rider.cz/#contact">kontaktujte mne</a>, v mezích svých možností vám rád pomohu.</p>
+</blockquote>
+<h2 id="proc-je-tato-chyba-tak-nebezpecna">Proč je tato chyba tak nebezpečná</h2>
+<p>Této zranitelnosti bylo přiřazeno CVSS skóre 9.8 z 10 možných. Je snadno zneužitelná, postižené servery jsou z logiky věci typicky dostupné přímo z Internetu, může mít dalekosáhlé následky a útok se dá automatizovat.</p>
+<p>V době vydání tohoto článku nebyly zaznamenány masivní útoky in the wild a není veřejně dostupný žádný nástroj, který by umožňoval NemesIIS využít. Vzhledem k nástupu AI lze nicméně očekávat, že tento stav se změní spíše v řádu hodin, než v řádu dnů nebo týdnů, jak bylo dříve zvykem. Je nepochybné, že v této chvíli existuje řada týmů po celém světě, které reverzním inženýrstvím ze zveřejněné opravy zjišťují, jak přesně tento problém vznikl a jak ho využít.</p>
+<p>Je tedy nezbytné příslušné opravy instalovat bezodkladně.</p>
+
+      </section>
+      <section class="issues">
+        <header>
+          <i class="fab fa-github">​</i> Je v článku něco špatně? Chcete něco doplnit?</header>
+        <p>Komentáře zde nenajdete, ale pokud je v článku chyba nebo k němu chcete něco věcného doplnit, můžete na GitHubu <a href="https://github.com/ridercz/Blog/issues/new?title=NemesIIS+-+ihned+opravujte+z%c3%a1va%c5%benou+zranitelnost+v+IIS+a+.NET+Frameworku!&amp;body=https://www.altair.blog/2026/12/nemesiis">otevřít nový issue</a> nebo <a href="https://github.com/ridercz/Blog/edit/master/source/2026/12/nemesiis.md">navrhnout změnu v textu</a> a poslat mi pull request.</p>
+        <p>Tamtéž také najdete <a href="https://github.com/ridercz/Blog/commits/master/source/2026/12/nemesiis.md">historii všech verzí článku</a>, pokud v něm byly provedeny nějaké změny či úpravy.</p>
+      </section>
+      <section class="sharing">
+        <span>Pošli to dál:</span>
+        <ul>
+          <li>
+            <a href="https://twitter.com/intent/tweet?text=https://www.altair.blog/2026/12/nemesiis">
+              <i class="fab fa-x-twitter">​</i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/sharer.php?u=https://www.altair.blog/2026/12/nemesiis">
+              <i class="fab fa-facebook-f">​</i>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <ul class="logos">
+        <li>
+          <img src="/content/images/logo_onwhite.svg" alt="altair.blog" style="height:38px;" />
+        </li>
+      </ul>
+      <ul class="text">
+        <li>
+          Copyright © <a href="https://www.rider.cz/">Michal Altair Valášek</a>, 2003-2026</li>
+        <li>
+          Powered by <a href="https://www.xml4web.com/">XML4web</a> on <a href="https://www.github.com/">GitHub Pages</a></li>
+        <li>
+          <i class="fal fa-rss">​</i> RSS: <a href="/feed.rss">všechno</a> | <a href="/feed-internal.rss">místní</a> | <a href="/feed-external.rss">odkazy</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>

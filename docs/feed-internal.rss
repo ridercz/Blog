@@ -6,6 +6,16 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://www.altair.blog/2026/12/nemesiis</guid>
+      <title>NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku!</title>
+      <description>Byla objevena velice závažná RCE zranitelnost v .NET Frameworku a IIS, která umožňuje široké útoky na velké množství web serverů na Windows. K dispozici je oprava, kterou je třeba neprodleně nainstalovat. Tento problém je mnohem závažnější, než nedávné objevy AI v kryptografii.</description>
+      <link>https://www.altair.blog/2026/12/nemesiis</link>
+      <author>Michal Altair Valášek</author>
+      <category>Security</category>
+      <category>IT</category>
+      <pubDate>2026-12-09T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.altair.blog/2026/12/skoleni</guid>
       <title>NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář</title>
       <description>Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy. Připravil jsem pro vás seminář, jak se s těmito změnami vyrovnat a připravit se na budoucnost.</description>
@@ -133,15 +143,6 @@
       <author>Michal Altair Valášek</author>
       <category>IT</category>
       <pubDate>2025-10-22T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2025/10/dp25</guid>
-      <title>Dokáže se FOSS ubránit insider útokům?</title>
-      <description>Na konferenci Dark Prague 2025 jsem měl přednášku 'XZ Utils: Can FOSS withstand new generation of insider attacks?'. Jak jsem slíbil, publikuji prezentaci z ní.</description>
-      <link>https://www.altair.blog/2025/10/dp25</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <pubDate>2025-10-10T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
