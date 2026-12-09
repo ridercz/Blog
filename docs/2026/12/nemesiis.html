@@ -131,7 +131,7 @@
         <div title="Autor úvodního obrázku">Searchlight Labs, slcyber.io <i class="fal fa-fw fa-camera">​</i></div>
       </aside>
       <section class="article-text">
-        <p>Všechny verze Microsoft .NET Frameworku obsahují závažnou bezpečnostní chybu, která umožňuje komukoliv pomocí neautentizovaného HTTP/HTTPS requestu na Microsoft IIS spustit vlastní kód (RCE, remote code execution). To může vést k dalekosáhlým následkům, včetně totální kompromitace serveru. K dispozici je oprava, <strong>neprodleně</strong> proto aktualizujte všechny své Windows servery, na kterých je web server IIS. <strong>Je nutné reagovat ihned, protože masivní zneužití lze očekávat v řádu hodin.</strong></p>
+        <p>Všechny verze Microsoft .NET Frameworku obsahují závažnou bezpečnostní chybu, která umožňuje komukoliv pomocí neautentizovaného HTTP/HTTPS requestu na Microsoft IIS spustit vlastní kód (RCE, remote code execution). To může vést k dalekosáhlým následkům, včetně totální kompromitace serveru. K dispozici je oprava, <strong>neprodleně</strong> proto aktualizujte všechny své Windows servery, na kterých je web server IIS. <strong>Je nutné reagovat ihned, protože chyba je již nyní zneužívána in the wild.</strong></p>
 <p>Problém se netýká aktuální verze .NETu (&quot;.NET Core&quot;), ale starší generace, .NET Frameworku. Ten je ale na Windows Serveru instalován by default a jeho podpora je na IIS zpravidla zapnuta. Ohroženy tedy mohou být i servery, na kterých vědomě není stará verze ASP.NET provozována, případně servery na nichž jsou instalovány aplikace, které IIS používají - namátkou třeba Microsoft Exchange nebo reporting Microsoft SQL Serveru a celá řada dalších.</p>
 <p>Tato zranitelnost je označnována jako &quot;NemesIIS&quot; a bylo jí přiděleno ID <a href="https://www.cve.org/CVERecord?id=CVE-2026-142748">CVE-2026-142748</a>.</p>
 <p>Problém se netýká běžných koncových uživatelů. Týká se správců serverů, kteří provozují web servery.</p>
@@ -150,7 +150,8 @@
 </blockquote>
 <h2 id="proc-je-tato-chyba-tak-nebezpecna">Proč je tato chyba tak nebezpečná</h2>
 <p>Této zranitelnosti bylo přiřazeno CVSS skóre 9.8 z 10 možných. Je snadno zneužitelná, postižené servery jsou z logiky věci typicky dostupné přímo z Internetu, může mít dalekosáhlé následky a útok se dá automatizovat.</p>
-<p>V době vydání tohoto článku nebyly zaznamenány masivní útoky in the wild a není veřejně dostupný žádný nástroj, který by umožňoval NemesIIS využít. Vzhledem k nástupu AI lze nicméně očekávat, že tento stav se změní spíše v řádu hodin, než v řádu dnů nebo týdnů, jak bylo dříve zvykem. Je nepochybné, že v této chvíli existuje řada týmů po celém světě, které reverzním inženýrstvím ze zveřejněné opravy zjišťují, jak přesně tento problém vznikl a jak ho využít.</p>
+<p><del>V době vydání tohoto článku nebyly zaznamenány masivní útoky in the wild a není veřejně dostupný žádný nástroj, který by umožňoval NemesIIS využít. Vzhledem k nástupu AI lze nicméně očekávat, že tento stav se změní spíše v řádu hodin, než v řádu dnů nebo týdnů, jak bylo dříve zvykem. Je nepochybné, že v této chvíli existuje řada týmů po celém světě, které reverzním inženýrstvím ze zveřejněné opravy zjišťují, jak přesně tento problém vznikl a jak ho využít.</del></p>
+<p><strong>Již nyní jsou <a href="https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748?cid=soc%7Cn%7Csprout%7Cemp&amp;blaid=9196451">podle Martina Zugece ze společnosti BitDefender</a> zaznamenány útoky in the wild po celém světě a existuje veřejně dostupný proof of concept kód.</strong></p>
 <p>Je tedy nezbytné příslušné opravy instalovat bezodkladně.</p>
 
       </section>

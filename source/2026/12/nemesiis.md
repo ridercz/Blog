@@ -10,7 +10,7 @@
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2026-12-09 -->
 
-Všechny verze Microsoft .NET Frameworku obsahují závažnou bezpečnostní chybu, která umožňuje komukoliv pomocí neautentizovaného HTTP/HTTPS requestu na Microsoft IIS spustit vlastní kód (RCE, remote code execution). To může vést k dalekosáhlým následkům, včetně totální kompromitace serveru. K dispozici je oprava, **neprodleně** proto aktualizujte všechny své Windows servery, na kterých je web server IIS. **Je nutné reagovat ihned, protože masivní zneužití lze očekávat v řádu hodin.**
+Všechny verze Microsoft .NET Frameworku obsahují závažnou bezpečnostní chybu, která umožňuje komukoliv pomocí neautentizovaného HTTP/HTTPS requestu na Microsoft IIS spustit vlastní kód (RCE, remote code execution). To může vést k dalekosáhlým následkům, včetně totální kompromitace serveru. K dispozici je oprava, **neprodleně** proto aktualizujte všechny své Windows servery, na kterých je web server IIS. **Je nutné reagovat ihned, protože chyba je již nyní zneužívána in the wild.**
 
 Problém se netýká aktuální verze .NETu (".NET Core"), ale starší generace, .NET Frameworku. Ten je ale na Windows Serveru instalován by default a jeho podpora je na IIS zpravidla zapnuta. Ohroženy tedy mohou být i servery, na kterých vědomě není stará verze ASP.NET provozována, případně servery na nichž jsou instalovány aplikace, které IIS používají - namátkou třeba Microsoft Exchange nebo reporting Microsoft SQL Serveru a celá řada dalších.
 
@@ -44,6 +44,8 @@ Ohroženy jsou i intranetové servery, které nejsou dostupné z Internetu vůbe
 
 Této zranitelnosti bylo přiřazeno CVSS skóre 9.8 z 10 možných. Je snadno zneužitelná, postižené servery jsou z logiky věci typicky dostupné přímo z Internetu, může mít dalekosáhlé následky a útok se dá automatizovat.
 
-V době vydání tohoto článku nebyly zaznamenány masivní útoky in the wild a není veřejně dostupný žádný nástroj, který by umožňoval NemesIIS využít. Vzhledem k nástupu AI lze nicméně očekávat, že tento stav se změní spíše v řádu hodin, než v řádu dnů nebo týdnů, jak bylo dříve zvykem. Je nepochybné, že v této chvíli existuje řada týmů po celém světě, které reverzním inženýrstvím ze zveřejněné opravy zjišťují, jak přesně tento problém vznikl a jak ho využít.
+~~V době vydání tohoto článku nebyly zaznamenány masivní útoky in the wild a není veřejně dostupný žádný nástroj, který by umožňoval NemesIIS využít. Vzhledem k nástupu AI lze nicméně očekávat, že tento stav se změní spíše v řádu hodin, než v řádu dnů nebo týdnů, jak bylo dříve zvykem. Je nepochybné, že v této chvíli existuje řada týmů po celém světě, které reverzním inženýrstvím ze zveřejněné opravy zjišťují, jak přesně tento problém vznikl a jak ho využít.~~
+
+**Již nyní jsou [podle Martina Zugece ze společnosti BitDefender](https://www.bitdefender.com/en-us/blog/businessinsights/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748?cid=soc%7Cn%7Csprout%7Cemp&blaid=9196451) zaznamenány útoky in the wild po celém světě a existuje veřejně dostupný proof of concept kód.**
 
 Je tedy nezbytné příslušné opravy instalovat bezodkladně.
