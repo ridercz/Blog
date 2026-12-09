@@ -22,7 +22,7 @@ Tento problém je z praktického hlediska mnohem vážnější, než nedávno od
 
 ## O co jde
 
-Adam Kues ze společnosti Searchlight Labs objevil za pomoci OpenAI a umělé inteligence tuto zranitelnost. Ta spočívá v tom, že na server je učiněn specifický HTTP požadavek. Chyba v .NET Frameworku způsobí, že jeho část je přímo vykonána na daném serveru. Jediné co je třeba je, aby útočník dokázal na daný server udělat HTTP request a aby na serveru byla nainstalována podpora pro ASP.NET v .NET Frameworku, což je typický stav.
+[Adam Kues ze společnosti Searchlight Labs](https://www.slcyber.io/research/nemesiis) objevil za pomoci OpenAI a umělé inteligence tuto zranitelnost. Ta spočívá v tom, že na server je učiněn specifický HTTP požadavek. Chyba v .NET Frameworku způsobí, že jeho část je přímo vykonána na daném serveru. Jediné co je třeba je, aby útočník dokázal na daný server udělat HTTP request a aby na serveru byla nainstalována podpora pro ASP.NET v .NET Frameworku, což je typický stav.
 
 Tomuto druhu chyby se říká RCE - Remote Code Execution, vzdálené vykonání kódu. Jeho následkem může být naprosto cokoliv, co může udělat uživatel, pod jehož identitou daný kód běží. Nejjednodušší je Denial of Service útok tím, že se spustí nevalidní kód a příslušná služba prostě "spadne". Nicméně lze tak získat přístup k citlivým datům, modifikovat data či aplikaci a celou řadu nepříjemných věcí.
 
