@@ -1,0 +1,9 @@
+<!-- dcterms:title = Ještě nedávno měli správci serverů na bezpečnostní změny dny i týdny. Dnes mohou útočníci zneužít čerstvě opravené chyby za několik hodin -->
+<!-- dcterms:abstract = Správci serverů si dlouho mohli namlouvat, že bezpečnostní aktualizace počkají do příští údržbové odstávky. Pak do příštího týdne. Pak do zítřka. Umělá inteligence nyní tuto časovou rezervu systematicky likviduje. Dříve bylo pozdě za měsíc, dnes je pozdě instalovat záplaty s denním odkladem. A zítra, zítra může katastrofu způsobit i pauza na oběd. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-12-12 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/20261212-attacks.jpg -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://tech.hn.cz/c1-67972580-jeste-nedavno-meli-spravci-serveru-na-bezpecnostni-zmeny-dny-i-tydny-dnes-mohou-utocnici-zneuzit-cerstve-opravene-chyby-za-nekolik-hodin -->

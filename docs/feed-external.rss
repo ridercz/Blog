@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67972580-jeste-nedavno-meli-spravci-serveru-na-bezpecnostni-zmeny-dny-i-tydny-dnes-mohou-utocnici-zneuzit-cerstve-opravene-chyby-za-nekolik-hodin</guid>
+      <title>Ještě nedávno měli správci serverů na bezpečnostní změny dny i týdny. Dnes mohou útočníci zneužít čerstvě opravené chyby za několik hodin</title>
+      <description>Správci serverů si dlouho mohli namlouvat, že bezpečnostní aktualizace počkají do příští údržbové odstávky. Pak do příštího týdne. Pak do zítřka. Umělá inteligence nyní tuto časovou rezervu systematicky likviduje. Dříve bylo pozdě za měsíc, dnes je pozdě instalovat záplaty s denním odkladem. A zítra, zítra může katastrofu způsobit i pauza na oběd.</description>
+      <link>https://tech.hn.cz/c1-67972580-jeste-nedavno-meli-spravci-serveru-na-bezpecnostni-zmeny-dny-i-tydny-dnes-mohou-utocnici-zneuzit-cerstve-opravene-chyby-za-nekolik-hodin</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-12T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://tech.hn.cz/c1-67969410-nepropadejte-panice-anthropic-nezabil-kryptografii-skoncily-ale-vymluvy-proc-neprejit-na-silnejsi-sifry</guid>
       <title>Nové objevy AI: Nejde o konec kryptografie ale o konec výmluv, proč ji neupgradovat</title>
       <description>Pokud se pod něco podepíší současně Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI a Oracle, stojí to za pozornost. Jaké převratné objevy učinily frontier modely, že je třeba urychlit přechod na post-kvantovou kryptografii?</description>
@@ -127,16 +136,6 @@
       <title>Černý pátek světového IT: Chyba v CrowdStrike Falcon, výpadek Azure a útoky APT41</title>
       <description>Kombinace tří faktorů přinesla výpadky IT systémů po celém světě. Jde o chybu v bezpečnostním software CrowdStrike, výpadek jednoho regionu cloudu Microsoft Azure a útoky čínské skupiny APT41. Pokusil jsem se srozumitelně shrnout, co se vlastně děje.</description>
       <link>https://www.youtube.com/watch?v=1ZVSbOjW-5Y</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <category>Z-TECH</category>
-      <pubDate>2024-07-19T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=jM0vqnFosYY</guid>
-      <title>Automatická tvorba titulků pomocí nástrojů Whisper a Subtitle Edit</title>
-      <description>Od začátku července ke svým YouTube videím přidávám titulky. Pomůže to neslyšícím, ale třeba i AI. Ovšem ruční tvorba titulků je dost náročná. Naštěstí ale existuje speech-to-text engine Whisper, který docela obstojně funguje i pro češtinu a program Subtitle Edit, který z přepisu umí udělat titulky.</description>
-      <link>https://www.youtube.com/watch?v=jM0vqnFosYY</link>
       <author>Michal Altair Valášek</author>
       <category>IT</category>
       <category>Z-TECH</category>

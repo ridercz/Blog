@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67972580-jeste-nedavno-meli-spravci-serveru-na-bezpecnostni-zmeny-dny-i-tydny-dnes-mohou-utocnici-zneuzit-cerstve-opravene-chyby-za-nekolik-hodin</guid>
+      <title>Ještě nedávno měli správci serverů na bezpečnostní změny dny i týdny. Dnes mohou útočníci zneužít čerstvě opravené chyby za několik hodin</title>
+      <description>Správci serverů si dlouho mohli namlouvat, že bezpečnostní aktualizace počkají do příští údržbové odstávky. Pak do příštího týdne. Pak do zítřka. Umělá inteligence nyní tuto časovou rezervu systematicky likviduje. Dříve bylo pozdě za měsíc, dnes je pozdě instalovat záplaty s denním odkladem. A zítra, zítra může katastrofu způsobit i pauza na oběd.</description>
+      <link>https://tech.hn.cz/c1-67972580-jeste-nedavno-meli-spravci-serveru-na-bezpecnostni-zmeny-dny-i-tydny-dnes-mohou-utocnici-zneuzit-cerstve-opravene-chyby-za-nekolik-hodin</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-12T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.altair.blog/2026/12/nemesiis</guid>
       <title>NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku!</title>
       <description>Byla objevena velice závažná RCE zranitelnost v .NET Frameworku a IIS, která umožňuje široké útoky na velké množství web serverů na Windows. K dispozici je oprava, kterou je třeba neprodleně nainstalovat. Tento problém je mnohem závažnější, než nedávné objevy AI v kryptografii.</description>
@@ -133,15 +142,6 @@
       <author>Michal Altair Valášek</author>
       <category>Bezpečnost</category>
       <pubDate>2026-03-17T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2026/02/kiwix</guid>
-      <title>Projekt Kiwix: Wikipedia a další weby i bez Internetu</title>
-      <description>Chcete mít kompletní Wikipedii dostupnou offline? Nebo celou řadu dalších webů? Pomůže vám projekt Kiwix.</description>
-      <link>https://www.altair.blog/2026/02/kiwix</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <pubDate>2026-02-26T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
