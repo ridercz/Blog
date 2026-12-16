@@ -1,4 +1,4 @@
-<!-- dcterms:title = NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář -->
+<!-- dcterms:title = Aktualizováno: NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář -->
 <!-- dcterms:abstract = Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy. Připravil jsem pro vás seminář, jak se s těmito změnami vyrovnat a připravit se na budoucnost. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:pictureUrl = /perex-pictures/20250427-data.jpg -->
@@ -7,11 +7,13 @@
 <!-- x4w:coverUrl = /cover-pictures/20250427-data.jpg -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = IT -->
-<!-- dcterms:date = 2026-12-08 -->
+<!-- dcterms:date = 2026-12-15 -->
 
 Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy.
 
 Připravil jsem pro vás online seminář, který se bude touto problematikou zabývat. Vysvětlím na něm současnou situaci, stávající problémy a dostupná řešení. Vysvětlím vám základní kryptografické pojmy a metody a to, které jsou ohroženy, čím a proč. Z jakých důvodů je nutné řešit přechod už teď, když nemáme kvantové počítače. Popíšu vám jejich nástupnické alternativy a možné potíže spojené s přechodem na ně, stejně jako plány společnosti Microsoft a dalších organizací k přechodu na novou generaci šifer. Proberu, jak - podle dostupných informací - změnily situaci současné objevy AI a jak může AI šifrám pomocí a uškodit. Přidám praktické tipy pro to, jak tento problém řešit ve vašich aplikacích. Prostor bude i pro vaše dotazy.
+
+**Aktualizace: Ve světle nedávných událostí se budu alespoň stručně věnovat dalším změnám, které v oboru bezpečnosti nastaly a jak se s nimi vyrovnat.**
 
 Není třeba propadat panice - ale zároveň není vhodno ani pohodlně spočinouti a nechat věci plynout.
 
@@ -55,6 +57,11 @@ Obsah je z velké části nezávislý na platformě, ukázky budou pomocí techn
   * Čemu můžeme do budoucna věřit a čemu se vyhnout
   * Post-kvantové/AI (quantum/AI-safe) algoritmy, ML-KEM, ML-DSA atd.
   * Stav nejobvyklejších platforem, plány a regulatorní rámce
+* Bonus - jak AI změnila kybernetickou bezpečnost
+  * Útoky na AI a útoky pomocí AI
+  * Z týdnů na hodiny: kolik času máme na instalaci bezpečnostních oprav?
+  * Jak se bude muset IT změnit, aby dokázalo novým hrozbám čelit (věštění z křišťálové koule)
+  * Nové problémy neznamenají, že zmizí ty staré dobré
 * Závěr a vaše dotazy
 
 ## Objednávky a dotazy
