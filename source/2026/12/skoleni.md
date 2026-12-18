@@ -1,13 +1,13 @@
 <!-- dcterms:title = Aktualizováno: NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář -->
 <!-- dcterms:abstract = Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy. Připravil jsem pro vás seminář, jak se s těmito změnami vyrovnat a připravit se na budoucnost. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20250427-data.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/20261218-skoleni.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20250427-data.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/20261218-skoleni.jpg -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = IT -->
-<!-- dcterms:date = 2026-12-15 -->
+<!-- dcterms:date = 2026-12-18 -->
 
 Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy.
 

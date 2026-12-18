@@ -1,0 +1,9 @@
+<!-- dcterms:title = V kryptografii je rušno a to není dobré znamení -->
+<!-- dcterms:abstract = Prostý lid kryptografii pokládá za vědu nudnou a nezajímavou. A v zásadě má pravdu: je-li kryptografie vzrušující a akční, značí to většinou nějaký průšvih. A závěr roku nám akce a vzrušení přinesl více než dostatek. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-12-16 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/20261216-crypto.jpg -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://ekonom.cz/c1-67974060-v-kryptografii-je-rusno-a-to-neni-dobre-znameni -->
