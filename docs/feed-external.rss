@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67976210-vnitro-hacknuli-pres-12-let-stary-server-odboraru-o-pristupu-statu-ke-kyberbezpecnosti-to-rika-vse-co-musite-vedet</guid>
+      <title>Vnitro hacknuli přes 12 let starý server odborářů. O přístupu státu ke kyberbezpečnosti to říká vše, co musíte vědět</title>
+      <description>Existuje neoficiální, leč oblíbená ajťácká metrika popisující, jak moc je něco v háji. Je to počet výkřiků WTF za minutu. Když jsem sledoval pondělní tiskovou konferenci ministerstva vnitra a úterní po jednání bezpečnostní rady státu ohledně kybernetického útoku na jeho systémy, dosahovala takových hodnot, že se moje vlčanda zvedla z pelechu a šla si mě starostlivě prohlédnout, proč tak nadávám.</description>
+      <link>https://tech.hn.cz/c1-67976210-vnitro-hacknuli-pres-12-let-stary-server-odboraru-o-pristupu-statu-ke-kyberbezpecnosti-to-rika-vse-co-musite-vedet</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-20T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://ekonom.cz/c1-67974060-v-kryptografii-je-rusno-a-to-neni-dobre-znameni</guid>
       <title>V kryptografii je rušno a to není dobré znamení</title>
       <description>Prostý lid kryptografii pokládá za vědu nudnou a nezajímavou. A v zásadě má pravdu: je-li kryptografie vzrušující a akční, značí to většinou nějaký průšvih. A závěr roku nám akce a vzrušení přinesl více než dostatek.</description>
@@ -130,15 +139,6 @@
       <author>Michal Altair Valášek</author>
       <category>BDSM</category>
       <pubDate>2024-12-21T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://tech.hn.cz/c7-67384730-hdq8q-cb8aa8935c27efe</guid>
-      <title>Bomba týden pro Hizballáh: Jak fungují pagery a proč vybuchovaly teroristům po celém Libanonu v rukou a po kapsách</title>
-      <description>Bomba týden, který zažívají teroristé z hnutí Hizballáh v Libanonu je výbornou příležitostí, proč se podívat na to, jak fungují zařízení, která se po několika desetiletích díky němu vrátila do popředí veřejného zájmu: pagery. Proč se pagery příliš neuchytily v České republice a proč jsou naopak oblíbené mezi teroristy. Tedy, spíše byly, dá se očekávat, že nyní jejich popularita v těchto kruzích poněkud opadne.</description>
-      <link>https://tech.hn.cz/c7-67384730-hdq8q-cb8aa8935c27efe</link>
-      <author>Michal Altair Valášek</author>
-      <category>Bezpečnost</category>
-      <pubDate>2024-09-20T00:00:00</pubDate>
     </item>
   </channel>
 </rss>

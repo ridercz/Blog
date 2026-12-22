@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67976210-vnitro-hacknuli-pres-12-let-stary-server-odboraru-o-pristupu-statu-ke-kyberbezpecnosti-to-rika-vse-co-musite-vedet</guid>
+      <title>Vnitro hacknuli přes 12 let starý server odborářů. O přístupu státu ke kyberbezpečnosti to říká vše, co musíte vědět</title>
+      <description>Existuje neoficiální, leč oblíbená ajťácká metrika popisující, jak moc je něco v háji. Je to počet výkřiků WTF za minutu. Když jsem sledoval pondělní tiskovou konferenci ministerstva vnitra a úterní po jednání bezpečnostní rady státu ohledně kybernetického útoku na jeho systémy, dosahovala takových hodnot, že se moje vlčanda zvedla z pelechu a šla si mě starostlivě prohlédnout, proč tak nadávám.</description>
+      <link>https://tech.hn.cz/c1-67976210-vnitro-hacknuli-pres-12-let-stary-server-odboraru-o-pristupu-statu-ke-kyberbezpecnosti-to-rika-vse-co-musite-vedet</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-20T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.altair.blog/2026/12/skoleni</guid>
       <title>NEPROPADEJTE PANICE! Anebo možná trochu ano... - pozvánka na seminář</title>
       <description>Závěr roku přináší překvapivý vývoj v oblasti kryptografie. Frontier AI modely nalezly zranitelnosti v tradičních algoritmech a největší společnosti světa i vlády mnoha zemí (s USA v čele) vyzývají k co nejrychlejšímu přechodu na post-kvantové algoritmy. Připravil jsem pro vás seminář, jak se s těmito změnami vyrovnat a připravit se na budoucnost.</description>
@@ -133,15 +142,6 @@
       <author>Michal Altair Valášek</author>
       <category>IT</category>
       <pubDate>2026-03-26T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2026/03/taghelpers</guid>
-      <title>Altairis Tag Helpers: nová verze knihovny</title>
-      <description>Altairis Tag Helpers je knihovna pro ASP.NET MVC a Razor Pages, která rozšiřuje Razor o sadu užitečných tag helperů pro běžné scénáře. Jejím cílem je zkrátit opakující se kód ve views, zpřehlednit šablony a sjednotit chování UI prvků.</description>
-      <link>https://www.altair.blog/2026/03/taghelpers</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <pubDate>2026-03-18T00:00:00</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,9 @@
+<!-- dcterms:title = Vnitro hacknuli přes 12 let starý server odborářů. O přístupu státu ke kyberbezpečnosti to říká vše, co musíte vědět -->
+<!-- dcterms:abstract = Existuje neoficiální, leč oblíbená ajťácká metrika popisující, jak moc je něco v háji. Je to počet výkřiků WTF za minutu. Když jsem sledoval pondělní tiskovou konferenci ministerstva vnitra a úterní po jednání bezpečnostní rady státu ohledně kybernetického útoku na jeho systémy, dosahovala takových hodnot, že se moje vlčanda zvedla z pelechu a šla si mě starostlivě prohlédnout, proč tak nadávám. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-12-20 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/logo-hn.svg -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://tech.hn.cz/c1-67976210-vnitro-hacknuli-pres-12-let-stary-server-odboraru-o-pristupu-statu-ke-kyberbezpecnosti-to-rika-vse-co-musite-vedet -->
