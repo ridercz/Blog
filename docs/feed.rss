@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67977540-vanocni-pohadka-o-ministerstvu-ktere-k-nestesti-prislo-o-divnem-krali-a-saskovi-ktery-to-odskakal</guid>
+      <title>Vánoční pohádka o ministerstvu, které k neštěstí přišlo, o divném králi a šaškovi, který to odskákal</title>
+      <description>Za devatero horami a devatero řekami žilo, bylo jedno malé království. Uprostřed hlavního města stála veliká budova, obložená bílými kachličkami. V té budově sídlilo ministerstvo. Ministerstvo to bylo velmi důležité, jedno z nejdůležitějších, jaké v království měli: nejenom že řídilo všechny písaře a další královské úředníky, ale mělo na starosti i všechny biřice, kteří v zemi udržovali pořádek. A tomu ministerstvu se, milé děti, přihodila veliká polízanice.</description>
+      <link>https://tech.hn.cz/c1-67977540-vanocni-pohadka-o-ministerstvu-ktere-k-nestesti-prislo-o-divnem-krali-a-saskovi-ktery-to-odskakal</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-24T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://tech.hn.cz/c1-67976210-vnitro-hacknuli-pres-12-let-stary-server-odboraru-o-pristupu-statu-ke-kyberbezpecnosti-to-rika-vse-co-musite-vedet</guid>
       <title>Vnitro hacknuli přes 12 let starý server odborářů. O přístupu státu ke kyberbezpečnosti to říká vše, co musíte vědět</title>
       <description>Existuje neoficiální, leč oblíbená ajťácká metrika popisující, jak moc je něco v háji. Je to počet výkřiků WTF za minutu. Když jsem sledoval pondělní tiskovou konferenci ministerstva vnitra a úterní po jednání bezpečnostní rady státu ohledně kybernetického útoku na jeho systémy, dosahovala takových hodnot, že se moje vlčanda zvedla z pelechu a šla si mě starostlivě prohlédnout, proč tak nadávám.</description>
@@ -13,6 +22,15 @@
       <author>Michal Altair Valášek</author>
       <category>Bezpečnost</category>
       <pubDate>2026-12-20T00:00:00</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="true">https://zpravy.aktualne.cz/zahranici/bud-jsou-blbi-nebo-navedeni-expert-popisuje-co-podle-nej-ministerstvo-vnitra-udelalo-spatne/r~aaa297847080fc78135e3f5d4d66c623/</guid>
+      <title>„Buď jsou blbí, nebo navedení.“ Expert popisuje, co podle něj ministerstvo vnitra udělalo špatně</title>
+      <description>Co všechno mohl hacker během kybernetického útoku na systémy ministerstva vnitra napáchat? A jaké stopy mohou prozradit, kdo za ním stojí? Expert na IT a kyberbezpečnost Michal Altair Valášek pro Aktuálně.cz popisuje nejhorší možný scénář, vysvětluje, proč bude obnova systémů tak složitá, a nešetří ani kritikou těch, kteří jsou za jejich zabezpečení zodpovědní.</description>
+      <link>https://zpravy.aktualne.cz/zahranici/bud-jsou-blbi-nebo-navedeni-expert-popisuje-co-podle-nej-ministerstvo-vnitra-udelalo-spatne/r~aaa297847080fc78135e3f5d4d66c623/</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-18T00:00:00</pubDate>
     </item>
     <item>
       <guid isPermaLink="true">https://www.altair.blog/2026/12/skoleni</guid>
@@ -123,25 +141,6 @@
       <author>Michal Altair Valášek</author>
       <category>IT</category>
       <pubDate>2026-06-18T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2026/03/routery</guid>
-      <title>Americký zákaz cizích routerů: dobrý začátek, který ale sám o sobě nic neřeší</title>
-      <description>Americká FCC dne 23. března zakázala schvalování nových domácích routerů z dovozu, s odkazem na to, že představují neúnosné riziko kompromitace dodavatelského řetězce a hrozbu pro národní bezpečnost. Rozhodnutí i jeho důvody jsou poněkud kontroverzní, ale jisté meritum jim nelze upřít. Přesto jde v důsledku spíš o prázdné gesto než co jiného.</description>
-      <link>https://www.altair.blog/2026/03/routery</link>
-      <author>Michal Altair Valášek</author>
-      <category>Bezpečnost</category>
-      <category>IT</category>
-      <pubDate>2026-03-28T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.altair.blog/2026/03/migrace-sln</guid>
-      <title>Dávková konverze solution souborů na formát SLNX</title>
-      <description>Visual Studio 2026 přináší kromě jiného i nový formát solution souborů. Jsou ve formátu XML a jsou výrazně jednodušší, než ten původní textový formát. Proto je chci hromadně začít používat kde to jenom jde, včetně příkladů a podobně. Jedná se ale o velké množství projektů. Proto jsem napsal skript, který umí celý proces migrace automatizovat.</description>
-      <link>https://www.altair.blog/2026/03/migrace-sln</link>
-      <author>Michal Altair Valášek</author>
-      <category>IT</category>
-      <pubDate>2026-03-26T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
