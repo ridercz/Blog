@@ -4,7 +4,7 @@
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-04-05 -->
-<!-- x4w:pictureUrl = /perex-pictures/20190405-prusacam.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190405-prusacam.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://josefprusa.cz/jak-na-casosbery-3d-tisku-s-pomoci-mobilu/ -->

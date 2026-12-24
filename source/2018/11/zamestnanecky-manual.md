@@ -4,7 +4,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:created = 2018-07-07 -->
 <!-- dcterms:date = 2018-11-08 -->
-<!-- x4w:pictureUrl = /perex-pictures/20181108-zamestnanecky-manual.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181108-zamestnanecky-manual.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Leo Prieto via Flickr, CC BY-NC-ND-->

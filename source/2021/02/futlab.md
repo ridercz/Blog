@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak to dopadlo s informačním systémem FutLabu? -->
 <!-- dcterms:abstract = Před časem jsem udělal sérii webcastů o vývoji informačního systému pro otevřenou dílnu FutLab. Šlo o jednoduchou (ale ne triviální) aplikaci pro .NET 5. Jak to dopadlo? Operace dopadla úspěšně, pacient zemřel. Aplikaci jsem sice úspěšně dokončil, ale než došlo k jejímu nasazení, FutLab v podobě otevřené dílny v důsledku vládních opatření skončil. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20201115-futlabis-1.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201115-futlabis-1.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20201115-futlabis-1.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20201115-futlabis-1.jpg -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = ReP -->
 <!-- dcterms:date = 2021-02-14 -->

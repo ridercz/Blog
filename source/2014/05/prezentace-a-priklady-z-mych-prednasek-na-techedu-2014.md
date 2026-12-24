@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-05-25T18:40:52+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140525-prezentace-a-priklady-z-mych-prednasek-na-techedu-2014.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140525-prezentace-a-priklady-z-mych-prednasek-na-techedu-2014.jpg -->
 
 Pokud jste se zúčastnili mých přednášek na TechEdu, mohly by se vám hodit příklady a prezentace, které jsem tam ukazoval. Záznam je jenom z jedné přednášky, o ASP.NET Identity. U ostatních přednášek, kde je uveden, vede odkaz na záznam jiné mé přednášky s podobným tématem.
 

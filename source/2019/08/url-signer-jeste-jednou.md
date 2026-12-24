@@ -1,10 +1,10 @@
 <!-- dcterms:title = Podepisování URL ještě jednou -->
 <!-- dcterms:abstract = Nedalo mi to a ještě jednou jsem se podíval na podepisování URL, které bylo tématem včerejšího článku. Přidal jsem (částečnou) ochranu proti replay útokům a vše vyčlenil do samostatné knihovny a NuGet balíčku. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190804-url-signer-jeste-jednou.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190804-url-signer-jeste-jednou.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190804-url-signer-jeste-jednou.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190804-url-signer-jeste-jednou.jpg -->
 <!-- x4w:coverCredits = Aron Visuals via unsplash.com -->
 <!-- x4w:category = Bezpečnost -->
 <!-- x4w:category = IT -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-05-06T08:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130506-windows-azure-storage-a-shared-access-signatures.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130506-windows-azure-storage-a-shared-access-signatures.png -->
 
 Původně úložiště Windows Azure Storage neumožňovalo příliš jemné nastavení přístupových práv: data mohla být buďto veřejná, takže k nim mohl kdokoliv, nebo soukromá, takže k nim nemohl nikdo, kdo neznal klíč k úložišti. A zase pokud ho znal, mohl s ním dělat cokoliv. Již zhruba rok nicméně Azure umí takzvané Shared Access Signatures, tedy technologii, která umí přístup omezit operacemi nebo časově.
 

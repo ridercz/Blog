@@ -1,7 +1,7 @@
 <!-- dcterms:title = Pozvánka na odpolední online školení .NET 5 pro web (ASP.NET) -->
 <!-- dcterms:abstract = Více než po roce jsem se rozhodl uspořádat další běh svých odpoledních školení .NET 5 pro web (ASP.NET Core)Máte půl dne času? Zvu vás na komplexní online školení ASP.NET Core. Tedy, pokud budete mít půl dne času dva týdny. Speciální formát školení zařídí, že účastníci nebudou vyřazeni z provozu na příliš dlouho. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200716-odpoledni-skoleni.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200716-odpoledni-skoleni.jpg -->
 <!-- x4w:coverCredits = Charles Deluvio via Unsplash.com -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-dotnet.svg -->
 <!-- x4w:pictureWidth = 150 -->

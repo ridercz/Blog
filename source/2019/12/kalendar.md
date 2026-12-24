@@ -3,8 +3,8 @@
 <!-- x4w:category = Bastlení -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-12-26 -->
-<!-- x4w:coverUrl = /cover-pictures/20191226-kalendar.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20191226-kalendar.png -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191226-kalendar.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191226-kalendar.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

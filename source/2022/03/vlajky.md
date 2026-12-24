@@ -4,10 +4,10 @@
 <!-- x4w:category = Vexilologie -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-18 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220318-vlajky.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220318-vlajky.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220318-vlajky.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220318-vlajky.jpg -->
 <!-- x4w:coverCredits = Samuel Branch via Unsplash.com -->
 
 V souvislosti s válkou na Ukrajině se ve veřejném prostoru množí vlajky - české, ukrajinské, občas i ruské. Ne vždy jsou použité správně, což mne dráždí, neboť se zde potkává můj specifický vztah k symbolům obecně (daný mými sociopatickými sklony), vlajkám zejména (jedním z mých mnoha low-key koníčků je vexilologie, tedy nauka o vlajkách) a obecná mírná OCD. Jak s vlajkou coby symbolem správně nakládat?

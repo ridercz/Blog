@@ -1,8 +1,8 @@
 <!-- dcterms:title = Prezentace a příklady z TechEdu 2023 -->
 <!-- dcterms:abstract = V tomto týdnu se konal TechEd 2023 a já na něm měl sedm přednášek. Nabízím vám ke stažení prezentace, příklady a odkazy. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230525-teched.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230525-teched.png -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230525-teched.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230525-teched.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-09-19T08:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110919-zdrojaky-noveho-projektu-geekcore-zverejneny.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110919-zdrojaky-noveho-projektu-geekcore-zverejneny.png -->
 
 Když jsem před lety rozjížděl kalendář na webu *akce.altairis.cz*, bylo mým záměrem udělat jednoduchý systém pro sérii pěti seminářů o novinkách v ASP.NET 2.0 (to ten čas letí, co?), který jsme pořádali s dnes již neexistující <span style="text-decoration: line-through;">Windows User Group</span> .NET Group. Nenapadlo mne, že během pár let získá skoro 3000 uživatelů a že se stane faktickým centrem komunitních akcí pro geeky na Microsoft platformě. Jako každý systém, i tento (postavený na ASP.NET 2.0 a SQL 2005) postupem času zastaral a bylo třeba vydat novou verzi. 
 

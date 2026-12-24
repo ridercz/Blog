@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2015-09-12T15:27:54+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20150912-jake-aplikace-pro-windows-phone-pouzivam.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2015/20150912-jake-aplikace-pro-windows-phone-pouzivam.png -->
 
 Čas od času se mne lidé [ptají na různé divné věci](http://ask.fm/ridercz). Mimo jiné i na to, jaké používám aplikace pro Windows Phone. Tak jsem se to rozhodl sepsat, protože odpověď bude trochu delší.
 

@@ -1,9 +1,9 @@
 <!-- dcterms:title = Sqlite: Databáze pro menší projekty -->
 <!-- dcterms:abstract = Když se před .NET vývojářem řekne "databáze", zpravidla si představí Microsoft SQL Server. Nicméně nejpoužívanější relační databází na světě je něco jiného: embedded databáze Sqlite. A ta má přímo od Microsoftu velmi dobrou podporu i v .NETu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200713-bacpac.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200713-bacpac.jpg -->
 <!-- x4w:coverCredits = @jankolario via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200713-bacpac.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200713-bacpac.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

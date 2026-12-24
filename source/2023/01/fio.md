@@ -1,7 +1,7 @@
 <!-- dcterms:title = API klient pro Fio banku -->
 <!-- dcterms:abstract = Napsal jsem C#/.NET klienta pro načítání seznamu plateb z Fio banky přes její API. Je k dispozici jako open source na GitHubu a NuGetu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230123-fio.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230123-fio.jpg -->
 <!-- x4w:coverCredits = Midjourney AI -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-fio.svg -->
 <!-- x4w:pictureWidth = 150 -->

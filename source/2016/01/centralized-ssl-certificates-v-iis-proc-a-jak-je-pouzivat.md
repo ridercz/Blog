@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2016-01-31T00:00:00+01:00 -->
 <!-- x4w:pictureWidth = 149 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20160131-centralized-ssl-certificates-v-iis-proc-a-jak-je-pouzivat.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2016/20160131-centralized-ssl-certificates-v-iis-proc-a-jak-je-pouzivat.jpg -->
 
 Často se mluví o “HTTPS Everywhere” a jedním z pozitivních trendů dnešní doby je snaha maximálně využívat HTTPS pokud možno všude a pokud možno by default. IIS od verze 8.0 (Windows 2012) disponuje funkcí Centralized SSL Certificates, která dovoluje práci s certifikáty velice výrazně usnadnit. V tomto článku vám ukážu postup krok za krokem, jak tuto funkci nastavit a používat.
 

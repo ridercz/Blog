@@ -1,8 +1,8 @@
 <!-- dcterms:title = Hyper-V: Velmi jemný úvod do virtualizace na Windows -->
 <!-- dcterms:abstract = Většina serverů jejichž služby využíváte je nejspíš virtualizovaná. Jejich software neběží přímo na hardware, ale ve virtuálním, emulovaném počítači, který umožňuje na jednom fyzickém hardware provozovat několik logických serverů. Děje se tak z důvodu snazší správy i z důvodů ekonomických, umožňuje to lépe využívat dostupný výpočetní výkon. Na Z-TECHu jsem pro vás připravil seriál o virtualizační platformě Hyper-V, která je součástí Windows. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20221120-hyperv.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20221120-hyperv.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20221120-hyperv.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20221120-hyperv.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

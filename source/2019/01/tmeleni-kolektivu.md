@@ -3,7 +3,7 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-01-14 -->
-<!-- x4w:pictureUrl = /perex-pictures/20190114-tmeleni-kolektivu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190114-tmeleni-kolektivu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Eddy Van 3000 via Flickr, CC BY-SA -->

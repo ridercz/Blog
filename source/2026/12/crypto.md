@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-12-16 -->
 <!-- x4w:category = Bezpečnost -->
-<!-- x4w:pictureUrl = /perex-pictures/20261216-crypto.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261216-crypto.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://ekonom.cz/c1-67974060-v-kryptografii-je-rusno-a-to-neni-dobre-znameni -->

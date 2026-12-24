@@ -3,8 +3,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-03-26 -->
 <!-- x4w:category = IT -->
-<!-- x4w:pictureUrl = /perex-pictures/20260326-migrace-svn.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20260326-migrace-svn.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20260326-migrace-svn.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20260326-migrace-svn.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

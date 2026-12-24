@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-10-17T14:23:21+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20131017-visual-studio-2013-rtw.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20131017-visual-studio-2013-rtw.png -->
 
 Microsoft právě uvedl finální verzi <strong abp="330">Visual Studia 2013** a s ním související <strong abp="331">ASP.NET Web Tools** a <strong abp="332">.NET Framework 4.5.1**.
 

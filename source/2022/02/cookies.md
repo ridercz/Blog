@@ -1,10 +1,10 @@
 <!-- dcterms:title = Cookies: Všechno co jste o nich kdy chtěli vědět a ještě něco navíc -->
 <!-- dcterms:abstract = HTTP cookies jsou jedním ze základních stavebních kamenů současného webu. Občas jsou prezentovány jako symbol zla a ohrožení soukromí, ale ve skutečnosti problém se soukromím leží poněkud jinde a cookies jsou skutečně jenom symbolem. Připravil jsem pro vás šestidílný seriál, ve kterém vám ukážu, jak obecně fungují a jak s nimi pracovat v ASP.NET. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220120-cookies-uvod.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220120-cookies-uvod.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220120-cookies-uvod.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220120-cookies-uvod.jpg -->
 <!-- x4w:coverCredits = Ali Jouyandeh  via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

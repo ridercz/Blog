@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-08-04T02:42:17+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20170804-budoucnost-asp-net.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20170804-budoucnost-asp-net.jpg -->
 
 Platforma .NET Framework letos slaví patnáct let své existence. A pokud jste někdy nějakou aplikaci vyvíjeli patnáct let, jistě mi dáte za pravdu, že to je spousta času. Že i pokud aplikace byla od začátku navržena a napsána dokonale (a že málokterá se tomu byť jenom blíží), po tak dlouhé době je dobré "začít znovu a lépe", vytvořit novou verzi, postavenou na modernějších principech. A přesně v té fázi se dnes nachází platforma .NET.
 

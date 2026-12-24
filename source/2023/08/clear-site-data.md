@@ -1,8 +1,8 @@
 <!-- dcterms:title = HTTP hlavička Clear-Site-Data -->
 <!-- dcterms:abstract = Méně známá HTTP hlavička "Clear-Site-Data" dokáže být velmi užitečná. Umí totiž prohlížeči přikázat, aby smazal všechny stopy po návštěvě daného webu. To se hodí zejména při odhlášení uživatele. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230803-clear-site-data.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230803-clear-site-data.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230803-clear-site-data.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230803-clear-site-data.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

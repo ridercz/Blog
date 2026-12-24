@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-11-12T08:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 143 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101112-reknete-microsoftu-co-si-o-nem-myslite-na-aspnet-cz.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101112-reknete-microsoftu-co-si-o-nem-myslite-na-aspnet-cz.png -->
 
 Několik webů, mezi nimi i ASPNET .CZ, hostuje pro Microsoft anketu MiniPulse. Jejím prostřednictvím chce Microsoft zjistit, co si o něm vývojáři myslí a jak by se měl zlepšit.  Vzhledem k tomu, že je – pokud je mi známo – česká pobočka hodnocena mimo jiné i podle jejích výsledků, můžete si být jisti, že vaše reakce padnou na úrodnou půdu.
 

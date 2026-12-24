@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2011-01-24T00:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110124-altairis-web-security-toolkit-nova-verze-2-2-0-ke-stazeni.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110124-altairis-web-security-toolkit-nova-verze-2-2-0-ke-stazeni.png -->
 
 Vydal jsem novou verzi své knihovny Altairis Web Security Toolkit (dříve Simple ASP.NET SQL Providers), kterí se stala vcelku populární. Přináší oproti minulé verzi řadu vylepšení a nově také nezávislost na databází a ověřenou kompatibilitu s novým SQL Serverem Compact Edition.
 

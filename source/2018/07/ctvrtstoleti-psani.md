@@ -1,7 +1,7 @@
-﻿<!-- dcterms:title = Čtvrtstoletí psaní -->
+<!-- dcterms:title = Čtvrtstoletí psaní -->
 <!-- dcterms:abstract = Všechno to začalo tak nevinně: jedním z mnoha marných pokusů mých rodičů zajistit, abych si vydělal nějaké peníze poctivou prací. Místo abych jako kolportér prodával noviny na ulici, začal jsem do nich psát. A následujícího čtvrt století nepřestal. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20120116-sest-novorocnich-predsevzeti-pro-sefy-vyvojaru.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120116-sest-novorocnich-predsevzeti-pro-sefy-vyvojaru.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Koně -->

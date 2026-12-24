@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-10-03T22:22:19.717+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101003-padding-oracle-chyba-v-asp-net-o-co-vlastne-slo.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101003-padding-oracle-chyba-v-asp-net-o-co-vlastne-slo.png -->
 
 Myšlenky těch zodpovědnějších ASP.NET programátorů a správců serverů v uplynulých dnech okupovala první pořádná bezpečnostní díra v ASP.NET. [Upozorňoval jsem na ni](http://www.aspnet.cz/articles/298-kriticka-bezpecnostni-chyba-v-asp-net) i na tomto webu a nabízel i [workaround](http://www.aspnet.cz/articles/299-modul-pro-jednoduchy-workaround-bezpecnostni-chyby-v-asp-net). Microsoft již vydal i [oficiální záplatu](http://weblogs.asp.net/scottgu/archive/2010/09/28/asp-net-security-update-now-available.aspx), nově [dostupnou přes Windows Update](http://weblogs.asp.net/scottgu/archive/2010/09/30/asp-net-security-fix-now-on-windows-update.aspx). V tomto článku se pokusím vysvětlit, o co vlastně šlo. V čem daný problém spočívá, kde je problém v ASP.NET implementaci a jak se tomuto mechanismu vyhnout při tvorbě vlastních aplikací. 
 

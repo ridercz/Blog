@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2025-12-24 -->
 <!-- x4w:category = BDSM -->
-<!-- x4w:pictureUrl = /perex-pictures/20251224-zazraky-do-tri-dnu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20251224-zazraky-do-tri-dnu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2025/12/zazraky-do-tri-dnu -->

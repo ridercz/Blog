@@ -1,8 +1,8 @@
 <!-- dcterms:title = Pooka: Automatické vypnutí počítače při odchodu -->
 <!-- dcterms:abstract = Stihnete vypnout počítač, když vám zásahovka vyrazí dveře? Nebo ho jenom zapomínáte zamknout, když jdete na oběd? V obou případech vám pomůže trocha hardware a pomocník jménem Pooka. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20231031-pooka.png -->
-<!-- x4w:coverUrl = /cover-pictures/20231031-pooka.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20231031-pooka.png -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20231031-pooka.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-08-29T22:35:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120829-novinky-v-asp-net-4-5-novy-pristup-k-praci-s-javascriptem-a-css-zaznam-a-priklady.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120829-novinky-v-asp-net-4-5-novy-pristup-k-praci-s-javascriptem-a-css-zaznam-a-priklady.jpg -->
 
 Dnes se v Praze konal další ze seminářů o novinkách v ASP.NET 4.5, tentokrát věnovaný nové funkci bundling & minification, která zjednodušuje a zrychluje práci se styly a skripty. Nabízím vám záznam z něj, příklady a prezentace.
 

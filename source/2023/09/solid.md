@@ -1,8 +1,8 @@
 <!-- dcterms:title = Co jsou SOLID principy v .NET a proč by vás měly zajímat? -->
 <!-- dcterms:abstract = SOLID je sada pěti principů používaných při psaní objektově orientovaného kódu. Pro .NET programátory je podstatná především proto, že ji dodržuje samotný .NET. A proto ji musíte znát, i kdybyste ji nechtěli sami dodržovat. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230927-solid.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230927-solid.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230927-solid.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230927-solid.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

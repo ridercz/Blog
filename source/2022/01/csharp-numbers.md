@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak se uchovávají čísla v C# a jak to souvisí s chybou v Exchange serveru -->
 <!-- dcterms:abstract = I úplní počítačoví laici vědí, že počítače počítají ve dvojkové soustavě - že přemýšlejí v jedničkách a nulách. Pojďme se podívat na to, jak je to doopravdy a jak funguje ukládání celých čísel se znaménkem i bez znaménka v jazyce C# a prostředí .NET. A jak to souvisí s tím, že mnoho Microsoft Exchange serverů přestalo na Nový rok 2022 úderem půlnoci doručovat poštu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220106-csharp-cisla.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220106-csharp-cisla.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220106-csharp-cisla.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220106-csharp-cisla.jpg -->
 <!-- x4w:coverCredits = Alexander Sinn via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

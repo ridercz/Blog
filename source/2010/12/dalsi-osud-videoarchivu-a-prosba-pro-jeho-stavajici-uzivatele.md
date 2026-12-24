@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-12-06T22:09:57.56+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101206-dalsi-osud-videoarchivu-a-prosba-pro-jeho-stavajici-uzivatele.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101206-dalsi-osud-videoarchivu-a-prosba-pro-jeho-stavajici-uzivatele.png -->
 
 Dosti často jsem tázán na osud serveru **videoarchiv.altairis.cz**, zda běží a poběží. Smutnou skutečností je, že sám nevím a potřebuju vaši pomoc.
 

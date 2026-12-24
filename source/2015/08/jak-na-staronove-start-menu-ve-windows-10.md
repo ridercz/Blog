@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2015-08-01T00:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20150801-jak-na-staronove-start-menu-ve-windows-10.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2015/20150801-jak-na-staronove-start-menu-ve-windows-10.png -->
 
 Microsoft uvedl Windows 10, které mají staronový koncept nabídky Start. Pokud přemýšlíte, jak se s ním vyrovnat, nabízím pro inspiraci své osvědčené a léty prověřené řešení. Popisovaný přístup používám již od Windows 7 a jeho principy jsou ještě starší.
 

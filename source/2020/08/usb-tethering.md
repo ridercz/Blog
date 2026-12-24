@@ -1,9 +1,9 @@
 <!-- dcterms:title = Zkuste to s drátem: USB tethering na Androidu -->
 <!-- dcterms:abstract = Že se z telefonu z Androidem dá udělat Wi-Fi přístupový bod a připojit se z jiného zařízení, třeba PC, je všeobecně známo. Ale pomocí funkce USB Tethering, která je v Androidu standardně od verze 9.0, lze počítač připojit i pomocí USB kabelu, což má mnohé výhody. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200814-usb-tethering.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200814-usb-tethering.jpg -->
 <!-- x4w:coverCredits = Lucian Alexe via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200814-usb-tethering.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200814-usb-tethering.jpg -->
 <!-- x4w:pictureCredits = Lucian Alexe via Unsplash.com -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

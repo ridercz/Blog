@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-huawei.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190318-ex-oriente-lux.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190318-ex-oriente-lux.jpg -->
 <!-- x4w:coverCredits = Anton Strogonoff via Flickr, CC BY -->
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:date = 2019-03-18 -->

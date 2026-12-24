@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-09-21T03:27:03.977+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100921-kriticka-bezpecnostni-chyba-v-asp-net.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100921-kriticka-bezpecnostni-chyba-v-asp-net.png -->
 
 V pátek byla zveřejněna kritická bezpečnostní chyba ve **všech verzích ASP.NET**, od 1.0 po 4.0 včetně. Dosud na ni neexistuje patch, jenom workaround, a ten je bohužel dosti pracný.
 

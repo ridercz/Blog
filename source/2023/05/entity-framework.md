@@ -1,8 +1,8 @@
 <!-- dcterms:title = Entity Framework Core 7.0: Novinky, tipy, triky -->
 <!-- dcterms:abstract = Entity Framework je nejpoužívanější object/relational mapper pro .NET. Připravil jsem pro vás seriál videí o novinkách v aktuální verzi 7.0, ale i s různými tipy a triky, které sice nejsou vždy úplně nové, ale hodí se je znát. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230502-entity-framework.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230502-entity-framework.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230502-entity-framework.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230502-entity-framework.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

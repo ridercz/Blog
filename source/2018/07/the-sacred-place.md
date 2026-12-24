@@ -4,7 +4,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:created = 2003-10-08 -->
 <!-- dcterms:date = 2018-07-23 -->
-<!-- x4w:pictureUrl = /perex-pictures/20180723-the-sacred-place.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180723-the-sacred-place.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Photo by Roman Boed via Flickr, CC-BY -->

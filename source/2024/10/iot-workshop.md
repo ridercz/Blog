@@ -1,8 +1,8 @@
 <!-- dcterms:title = Zvu vás na druhý běh IoT workshopu pro .NET programátory -->
 <!-- dcterms:abstract = IoT hype je za námi a je tedy čas se jím začít seriózně zabývat. Připravil jsem pro vás workshop o programování mikrokontrolerů, ale hlavně o tom, jak je využít v běžné praxi a propojit je s "velkými" .NET aplikacemi. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20240604-iot-workshop.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20240604-iot-workshop.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2024/20240604-iot-workshop.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240604-iot-workshop.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->
@@ -39,7 +39,7 @@ Pak se podíváme na to, jak propojit mikrokontroler s PC nebo serverovou aplika
 **V ceně workshopu dostanete M5Stack Core S3 a ENVIII senzor.** To obsahuje procesor (lépe řečeno SoC, system on chip) ESP32-S3. 
 
 <figure>
-    <img src="/cover-pictures/20240604-iot-workshop.jpg" alt="M5Stack Core S3 a ENVIII senzor" />
+    <img src="/cover-pictures/2024/20240604-iot-workshop.jpg" alt="M5Stack Core S3 a ENVIII senzor" />
     <figcaption>M5Stack Core S3 a ENVIII senzor</figcaption>
 </figure>
 

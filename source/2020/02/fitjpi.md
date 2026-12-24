@@ -1,8 +1,8 @@
 <!-- dcterms:title = Fuck that, I'll just print it! -->
 <!-- dcterms:abstract = Asi nejlepší by bylo přeložit název této facebookové skupiny jako "kašlu na to, prostě si to vytisknu". Popisuje stav, do které ho se začasté dostávají majitelé 3D tiskáren. Řadu problémů a drobných každodenních prud lze vyřešit pomocí pár minut modelování a pár desítek minut tisku. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200212-fitjpi.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200212-fitjpi.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200212-fitjpi.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200212-fitjpi.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->
@@ -24,6 +24,6 @@ Přísavku jsem použil stejnou jako pro [držáky do sprchy](https://www.thingi
 
 Instalace byla otázkou okamžiku. Během další hodiny někdo na držák nalepil samolepku s gopasím logem, čímž celé dílo učinil oficiálním.
 
-![](/cover-pictures/20200212-fitjpi.jpg)
+![](/cover-pictures/2020/20200212-fitjpi.jpg)
 
 Některé problémy prostě mají snadná a jednoduchá řešení.

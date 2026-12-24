@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-10-07T20:56:20+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20131007-pozvanka-na-ms-fest-2013.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20131007-pozvanka-na-ms-fest-2013.png -->
 
 Po roce opět staré známé firmy pořádají konferenci MS Fest (letos jde už o osmý ročník). A pokud mne paměť neklame, tak se letos vůbec poprvé bude konat nejenom v Praze, ale I v Brně a Ostravě. 
 

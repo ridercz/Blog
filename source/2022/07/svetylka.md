@@ -1,8 +1,8 @@
 <!-- dcterms:title = Výroba vodotěsných LED lampiček za pár korun -->
 <!-- dcterms:abstract = Začaly prázdniny a možná by se vám hodily jednoduché LED lampičky, které jsou navíc vodotěsné. Ukážu vám jak takové vyrobit s pomocí dózy od žvýkaček, CR2032 baterie, svítivé diody a (volitelně) trochy 3D tisku. Výrobu zvládnou i děti. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20220712-svetylka.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20220712-svetylka.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220712-svetylka.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220712-svetylka.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

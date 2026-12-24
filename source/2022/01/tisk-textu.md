@@ -4,10 +4,10 @@
 <!-- x4w:category = Z-TECH -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-01-18 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220118-tisk-textu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220118-tisk-textu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220118-tisk-textu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220118-tisk-textu.jpg -->
 
 Vymodelovat text v OpenSCADu je snadné. Ale jak ho tisknout? Vypadá lépe extrudovaný nebo embosovaný? Tisknutý na horní, spodní nebo boční stranu? Vyplatí se používat ironing?
 

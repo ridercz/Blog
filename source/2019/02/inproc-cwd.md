@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak na aktuální adresář v InProcess režimu ASP.NET Core 2.2 -->
 <!-- dcterms:abstract = ASP.NET Core 2.2 přinesl novinku: InProcess režim běhu webových aplikací. Došlo tam ovšem k jedné potenciálně breaking change, a to ke změně pracovního adresáře. Třeba EF migrace proti SQLite to nepřijaly úplně s nadšením. Náprava je naštěstí snadná. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190221-inproc-cwd.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190221-inproc-cwd.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190221-inproc-cwd.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190221-inproc-cwd.jpg -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = Tipy, triky -->
 <!-- dcterms:date = 2019-02-21T01:00:00 -->

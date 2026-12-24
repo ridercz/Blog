@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-03-28T20:30:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120328-windows-8-po-mesici.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120328-windows-8-po-mesici.png -->
 
 Už je tomu zhruba měsíc, co jsem si nainstaloval Windows 8 Consumer Preview. Své první dojmy jsem popsal v [předchozím článku](http://www.aspnet.cz/articles/371-windows-8-visual-studio-11-prvni-dojmy), v jeho pokračování se pokusím zamyslet podrobněji nad konkrétními věcmi, se kterými jsem se potkal. Stále se nejedná o nějaký kompletní review, ten systém normálně používám pro každodenní práci, nehledám  plánovaně, co je v něm nového.
 

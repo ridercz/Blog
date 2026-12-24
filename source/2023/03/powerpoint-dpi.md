@@ -1,7 +1,7 @@
 <!-- dcterms:title = Jak nastavit rozlišení pro obrázky exportované z PowerPointu -->
 <!-- dcterms:abstract = PowerPoint umí snímky z prezentace uložit jako obrázky ve formátech PNG, JPEG nebo TIFF, což se občas hodí. Výchozí nastavení je ale generuje v příliš malém rozlišení (1280 × 720) a v GUI není způsob, jak to změnit. Naštěstí stačí jednoduchý zásah do registrů. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230319-powerpoint-dpi.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230319-powerpoint-dpi.jpg -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-powerpoint.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-08-05T20:07:12+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130805-predstavuji-net-klienta-pro-fakturoid-api.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130805-predstavuji-net-klienta-pro-fakturoid-api.png -->
 
 Léta jsem používal pro vystavování faktur a související činnosti vlastní webovou aplikaci. Teď jsem našel službu [Fakturoid](http://www.fakturoid.cz/), která dělá totéž lépe a umí skoro všechno, co ta moje. A co neumí, to se dá napsat pomocí jejího API, pro které jsem napsal .NET klienta, kterého tímto dávám jako open source k dispozici.
 

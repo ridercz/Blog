@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-06-08T02:49:17.84+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 130 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100608-altairis-mail-toolkit-mailovani-z-webovych-aplikaci-snadno-a-korektne.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100608-altairis-mail-toolkit-mailovani-z-webovych-aplikaci-snadno-a-korektne.png -->
 
 Poslat e-mail z .NET aplikace není žádná velká věda. Stačí zavolat *System.Net.Mail.SmtpMail.Send*. Ale posílat maily způsobem korektním a dlouhodobě udržitelným, to je větší oříšek. Zveřejnil jsem proto open source knihovnu, která řeší obvyklé problémy s tím spojené.
 

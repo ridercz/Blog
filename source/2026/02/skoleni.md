@@ -1,10 +1,10 @@
 <!-- dcterms:title = Pozvánka na komplexní školení ASP.NET Core 10 -->
 <!-- dcterms:abstract = Aktuální verze .NET 10 je už nějakou dobu venku a nadešel čas se mu pořádně podívat na kloub. Proto jsem připravil zcela novou verzi školení, která vás naučí mu doopravdy porozumět. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20250427-data.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20250427-data.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20250427-data.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2025/20250427-data.jpg -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2026-02-20 -->

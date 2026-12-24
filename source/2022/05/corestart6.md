@@ -1,10 +1,10 @@
 <!-- dcterms:title = Materiály z konference CoreStart 6.0 a nová videa o C# -->
 <!-- dcterms:abstract = Nabízím vám ke stažení prezentace a příklady z konference CoreStart 6.0, která se konala minulý týden, a videa s demy, která se mi už na konferenci nevešla. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220505-corestart6.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220505-corestart6.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220505-corestart6.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220505-corestart6.jpg -->
 <!-- x4w:coverCredits = Jindřich Pergler -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

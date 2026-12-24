@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2025-11-10 -->
 <!-- x4w:category = BDSM -->
-<!-- x4w:pictureUrl = /perex-pictures/20251110-hubertuv-soud.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20251110-hubertuv-soud.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2025/11/hubertuv_soud -->

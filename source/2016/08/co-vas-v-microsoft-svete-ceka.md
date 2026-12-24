@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2016-08-12T03:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20160812-co-vas-v-microsoft-svete-ceka.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2016/20160812-co-vas-v-microsoft-svete-ceka.png -->
 
 Microsoft připravuje pro nejbližší období spoustu novinek, a to mnohdy zásadních. Ačkoliv nás čekají velké koncepční změny, komunikace k vývojářům tomu úplně neodpovídá. Proto se "obvyklí podezřelí" rozhodli na vlastní triko příští týden uspořádat třídenní konferenci CORESTART, na které vám ukážeme, co se na vás chystá.
 

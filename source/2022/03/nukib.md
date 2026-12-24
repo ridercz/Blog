@@ -4,7 +4,7 @@
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-23 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220130-nukib-cina.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220130-nukib-cina.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c7-67048200-psms7-c7d330d6e75e0b6 -->

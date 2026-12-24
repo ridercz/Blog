@@ -1,7 +1,7 @@
 <!-- dcterms:title = Nový build systém pro OpenSCAD -->
 <!-- dcterms:abstract = Pro vytváření 3D modelů používám program OpenSCAD. Nyní jsem k němu napsal build systém, který umí snadno a jednoduše vygenerovat více variant z jednoho souboru a má podporu pro vícebarevný, resp. vícemateriálový tisk. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181227-osbs.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181227-osbs.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

@@ -3,9 +3,9 @@
 <!-- x4w:category = Bastlení -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2020-01-03 -->
-<!-- x4w:coverUrl = /cover-pictures/20200103-screenly-shutdown.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200103-screenly-shutdown.jpg -->
 <!-- x4w:coverCredits = Aleksandar Cvetanovic (@lemonzandtea) via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200103-screenly-shutdown.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200103-screenly-shutdown.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

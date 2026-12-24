@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak zastavit robotické depo Zásilkovny: Představení projektu -->
 <!-- dcterms:abstract = Zásilkovna nedávno otevřela své první robotické depo, kde zásilky místo lidí třídí roboti - nebo alespoň proti lidem hrají přesilovku. Ukážeme si, jak takové depo funguje a také jaký bude můj konstruktérský úkol: vyrobit tlačítko, které ho dokáže celé zastavit. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211118-robodepo-1.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211118-robodepo-1.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211118-robodepo-1.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211118-robodepo-1.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = Robotické depo -->

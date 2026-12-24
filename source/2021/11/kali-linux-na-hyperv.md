@@ -1,10 +1,10 @@
 <!-- dcterms:title = Instalace a konfigurace Kali Linuxu na Hyper-V -->
 <!-- dcterms:abstract = Kali je speciální distribuce Linuxu pro bezpečnostní účely, penetrační testy a další bohulibé aktivity. Přináším návod, jak ji nainstalovat na Hyper-V a jak ji zkonfigurovat pro účely dema/labu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181007-kali-linux-na-hyperv.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181007-kali-linux-na-hyperv.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211127-kali-linux-na-hyperv.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211127-kali-linux-na-hyperv.jpg -->
 <!-- x4w:category = Bezpečnost -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = Software -->

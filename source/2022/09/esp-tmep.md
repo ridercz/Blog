@@ -1,8 +1,8 @@
 <!-- dcterms:title = Jak ze tří součástek vyrobit internetový teploměr -->
 <!-- dcterms:abstract = Twitter zaplavily fotky domácích teploměrů. Teplota v místnosti je nová rouška. Ať už doma ve jmému úspor a boje proti Putinovi mrznete při patnácti nebo se naopak potíte při třiceti stupních a chcete to sdělit světu, technika vám s virtue signallingem může pomoci. Ukážu vám, jak si ze tří součástek můžete postavit teploměr, který naměřená data odesílá do české služby TMEP.CZ. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20220927-esp-tmep.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20220927-esp-tmep.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220927-esp-tmep.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220927-esp-tmep.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

@@ -19,14 +19,14 @@
     <meta name="twitter:site" content="@ridercz" />
     <meta name="twitter:title" content="C# pro mírně pokročilé: IEquatable, IComparable a operátory" />
     <meta name="twitter:description" content="Dnešní video o C# pro mírně pokročilé se zabývá rozhraními IEquatable, IComparable, operátory a type cast operátory. Všechny tyto věci se hodí, když chcete vytvořit třídu, reprezentující nějaký &quot;reálný&quot; fenomén a chcete s ní pohodlně pracovat. Zde budeme vytvářet třídu pro reprezentaci hodnoty úhlu." />
-    <meta name="twitter:image" content="https://www.altair.blog/cover-pictures/20211216-csharp-oper.jpg" />
+    <meta name="twitter:image" content="https://www.altair.blog/content/images/preview-1200.jpg" />
     <meta property="article:published_time" content="2021-12-16" />
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="ALTAIR.blog" />
     <meta name="author" content="Michal Altair Valášek" />
     <meta name="title" property="og:title" content="C# pro mírně pokročilé: IEquatable, IComparable a operátory" />
     <meta name="description" property="og:description" content="Dnešní video o C# pro mírně pokročilé se zabývá rozhraními IEquatable, IComparable, operátory a type cast operátory. Všechny tyto věci se hodí, když chcete vytvořit třídu, reprezentující nějaký &quot;reálný&quot; fenomén a chcete s ní pohodlně pracovat. Zde budeme vytvářet třídu pro reprezentaci hodnoty úhlu." />
-    <meta name="image" property="og:image" content="https://www.altair.blog/cover-pictures/20211216-csharp-oper.jpg" />
+    <meta name="image" property="og:image" content="https://www.altair.blog/content/images/preview-1200.jpg" />
     <meta property="og:locale" content="cs_CZ" />
     <meta property="og:url" content="https://www.altair.blog/2021/12/csharp-oper" />
     <script>
@@ -46,7 +46,7 @@
     <meta name="robots" content="index, follow" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.4.0/styles/default.min.css" integrity="sha512-hasIneQUHlh06VNBe7f6ZcHmeRTLIaQWFd43YriJ0UND19bvYRauxthDg8E4eVNPm9bRUhr5JGeqH7FRFXQu5g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   </head>
-  <body class="hascover" style="background-image: url(/cover-pictures/20211216-csharp-oper.jpg)">
+  <body>
     <header>
       <div>
         <a href="/">
@@ -136,27 +136,39 @@
         </div>
       </aside>
       <section class="article-text">
-        <p>Dnešní video o C# pro mírně pokročilé se zabývá rozhraními <code>IEquatable</code>, <code>IComparable</code>, operátory a type cast operátory. Všechny tyto věci se hodí, když chcete vytvořit třídu, reprezentující nějaký &quot;reálný&quot; fenomén a chcete s ní pohodlně pracovat. Zde budeme vytvářet třídu pro reprezentaci hodnoty úhlu.</p>
+        <!-- x4w:coverUrl = /cover-pictures/2021/20211216-csharp-oper.jpg>
+Dnešní video o C# pro mírně pokročilé se zabývá rozhraními `IEquatable`, `IComparable`, operátory a type cast operátory. Všechny tyto věci se hodí, když chcete vytvořit třídu, reprezentující nějaký "reálný" fenomén a chcete s ní pohodlně pracovat. Zde budeme vytvářet třídu pro reprezentaci hodnoty úhlu.
+
 <div style="position:relative;padding-top:56.25%;">
   <iframe src="https://www.youtube-nocookie.com/embed/0Qn_S9sCR4g" frameborder="0" allowfullscreen allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
 </div>
-<h2 id="rozhrani-iequatable">Rozhraní IEquatable</h2>
-<p>Rozhraní <code>IEquatable</code> a jeho generická varianta <code>IEquatable&lt;T&gt;</code> definují různé overloady metody <code>Equals</code>, která umožňuje rozhodnout, zda jsou si dvě různé instance téže třídy rovny. Nikoliv z hlediska C# a .NET (např. zda se jedná o tutéž instanci nebo zda mají jejich vlastnosti tutéž hodnotu), ale z hlediska vnitřní logiky oné třídy samé.</p>
-<blockquote>
-<p>Řeč je z krátkosti jenom o třídách, ale i <code>struct</code> nebo <code>record</code> může implementovat interface a článek se na ně vztahuje také.</p>
-</blockquote>
-<p>Například naše třída <code>Angle</code>, reprezentující rovinný úhel, může být zadána několika způsoby. V desetinných stupních, minutách nebo vteřinách, případně v radiánech. Platí tedy, že <em>12,5°</em> a <em>12°30'</em> nebo <em>90°</em> a <em>π / 2 rad</em> reprezentují tytéž hodnoty a toto rozhraní to dokáže postihnout.</p>
-<h2 id="rozhrani-icomparable">Rozhraní IComparable</h2>
-<p>I rozhraní <code>IComparable</code> má generickou variantu <code>IComparable&lt;T&gt;</code> a je o něco schopnější, než to předchozí. Metoda <code>CompareTo</code> dokáže porovnat dvě instance téže třídy a vrátit <code>-1</code>, <code>0</code> nebo <code>1</code> podle toho, která z nich je větší. Opět platí, že co je <em>větší</em> a co <em>menší</em> rozhoduje vnitřní logika dané třídy.</p>
-<p>Implementace metod rozhraní <code>IEquatable</code> a <code>IComparable</code> umožňuje jednoduše a abstraktně pracovat s &quot;hodnotovými&quot; třídami pomocí univerzálních metod. Lze je příkladmo řadit a podobně.</p>
-<h2 id="operatory">Operátory</h2>
-<p>Pomocí klíčového slova <code>operator</code> lze definovat vlastní operátory. Ty mohou být porovnávací (<code>==</code>, <code>!=</code>, <code>&lt;</code>, <code>&lt;=</code>...) tak matematické (<code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>%</code>). Implementace těch prvních je obecně vhodná ve chvíli, kdy implementujete shora uvedená rozhraní, aby <code>a.Equals(b)</code> dávalo tentýž výsledek jako <code>a == b</code>. Matematické operátory je vhodné implementovat pokud hrozí, že s instancemi třídy budete chtít počítat. Což se u úhlu docela hodí, protože sečíst či odečíst dva úhly nebo násobit a dělit úhel konstantou může být užitečné.</p>
-<p>Poslední skupinou jsou operátory pro přetypování (<em>type cast</em> operátory). Ty umožňují implicitně nebo explicitně přetypovat třídu na jiný typ. Implicitní operátory by se měly používat tam, kde přetypováním nedochází ke ztrátě informace a jejich použití je extrémně jednoduché. Díky nim lze například použít naši třídu <code>Angle</code> kdekoliv, kde se jinak používá typ <code>double</code>. To, mimo jiné, činí z implementace předchozích rozhraní a operátorů akademické cvičení, protože k dosažení téžě funkčnosti v tomto případě stačí přetypování. Explicitní operátor pro přetypování vyžaduje výslovnou konstrukci (např. <code>var b = (NovyTyp)a</code>) a používá se tehdy, pokud konverze může způsobit ztrátu nějaké informace.</p>
-<h2 id="zdrojovy-kod-tridy-angle">Zdrojový kód třídy Angle</h2>
-<blockquote>
-<p>Pokud vás zajímá pozadí metody <code>ToString</code> a rozhraní <code>IFormattable</code>, vytvořil jsem o něm již dříve <a href="https://www.altair.blog/2021/09/csharp-format">separátní článek a video</a>.</p>
-</blockquote>
-<pre><code class="language-csharp">using System;
+
+## Rozhraní IEquatable
+
+Rozhraní `IEquatable` a jeho generická varianta `IEquatable<T>` definují různé overloady metody `Equals`, která umožňuje rozhodnout, zda jsou si dvě různé instance téže třídy rovny. Nikoliv z hlediska C# a .NET (např. zda se jedná o tutéž instanci nebo zda mají jejich vlastnosti tutéž hodnotu), ale z hlediska vnitřní logiky oné třídy samé.
+
+> Řeč je z krátkosti jenom o třídách, ale i `struct` nebo `record` může implementovat interface a článek se na ně vztahuje také.
+
+Například naše třída `Angle`, reprezentující rovinný úhel, může být zadána několika způsoby. V desetinných stupních, minutách nebo vteřinách, případně v radiánech. Platí tedy, že _12,5°_ a _12°30'_ nebo _90°_ a _&pi; / 2 rad_ reprezentují tytéž hodnoty a toto rozhraní to dokáže postihnout.
+
+## Rozhraní IComparable
+
+I rozhraní `IComparable` má generickou variantu `IComparable<T>` a je o něco schopnější, než to předchozí. Metoda `CompareTo` dokáže porovnat dvě instance téže třídy a vrátit `-1`, `0` nebo `1` podle toho, která z nich je větší. Opět platí, že co je _větší_ a co _menší_ rozhoduje vnitřní logika dané třídy.
+
+Implementace metod rozhraní `IEquatable` a `IComparable` umožňuje jednoduše a abstraktně pracovat s "hodnotovými" třídami pomocí univerzálních metod. Lze je příkladmo řadit a podobně.
+
+## Operátory
+
+Pomocí klíčového slova `operator` lze definovat vlastní operátory. Ty mohou být porovnávací (`==`, `!=`, `<`, `<=`...) tak matematické (`+`, `-`, `*`, `/`, `%`). Implementace těch prvních je obecně vhodná ve chvíli, kdy implementujete shora uvedená rozhraní, aby `a.Equals(b)` dávalo tentýž výsledek jako `a == b`. Matematické operátory je vhodné implementovat pokud hrozí, že s instancemi třídy budete chtít počítat. Což se u úhlu docela hodí, protože sečíst či odečíst dva úhly nebo násobit a dělit úhel konstantou může být užitečné.
+
+Poslední skupinou jsou operátory pro přetypování (_type cast_ operátory). Ty umožňují implicitně nebo explicitně přetypovat třídu na jiný typ. Implicitní operátory by se měly používat tam, kde přetypováním nedochází ke ztrátě informace a jejich použití je extrémně jednoduché. Díky nim lze například použít naši třídu `Angle` kdekoliv, kde se jinak používá typ `double`. To, mimo jiné, činí z implementace předchozích rozhraní a operátorů akademické cvičení, protože k dosažení téžě funkčnosti v tomto případě stačí přetypování. Explicitní operátor pro přetypování vyžaduje výslovnou konstrukci (např. `var b = (NovyTyp)a`) a používá se tehdy, pokud konverze může způsobit ztrátu nějaké informace.
+
+## Zdrojový kód třídy Angle
+
+> Pokud vás zajímá pozadí metody `ToString` a rozhraní `IFormattable`, vytvořil jsem o něm již dříve [separátní článek a video](https://www.altair.blog/2021/09/csharp-format).
+
+```csharp
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Runtime.Serialization;
@@ -165,21 +177,21 @@ using System.Threading.Tasks;
 using static System.Math;
 
 namespace OperatorsDemo {
-    public struct Angle : IFormattable, IEquatable&lt;Angle&gt;, IComparable, IComparable&lt;Angle&gt; {
+    public struct Angle : IFormattable, IEquatable<Angle>, IComparable, IComparable<Angle> {
 
         // Properties
 
         public double Degrees { get; }
 
-        public int WholeDegrees =&gt; (int)this.Degrees;
+        public int WholeDegrees => (int)this.Degrees;
 
-        public double Minutes =&gt; (Abs(this.Degrees) - (double)Abs(this.WholeDegrees)) * 60d;
+        public double Minutes => (Abs(this.Degrees) - (double)Abs(this.WholeDegrees)) * 60d;
 
-        public int WholeMinutes =&gt; Abs((int)this.Minutes);
+        public int WholeMinutes => Abs((int)this.Minutes);
 
-        public double Seconds =&gt; (Abs(this.Minutes) - Abs(this.WholeMinutes)) * 60d;
+        public double Seconds => (Abs(this.Minutes) - Abs(this.WholeMinutes)) * 60d;
 
-        public int WholeSeconds =&gt; (int)this.Seconds;
+        public int WholeSeconds => (int)this.Seconds;
 
         // Constructors
 
@@ -188,54 +200,54 @@ namespace OperatorsDemo {
         }
 
         public Angle(int deg, double min) {
-            if (min &lt; 0 || min &gt;= 60) throw new ArgumentOutOfRangeException(nameof(min));
+            if (min < 0 || min >= 60) throw new ArgumentOutOfRangeException(nameof(min));
 
             this.Degrees = deg + min / 60d;
         }
 
         public Angle(int deg, int min, double sec) {
-            if (min &lt; 0 || min &gt;= 60) throw new ArgumentOutOfRangeException(nameof(min));
-            if (sec &lt; 0 || sec &gt;= 60) throw new ArgumentOutOfRangeException(nameof(sec));
+            if (min < 0 || min >= 60) throw new ArgumentOutOfRangeException(nameof(min));
+            if (sec < 0 || sec >= 60) throw new ArgumentOutOfRangeException(nameof(sec));
 
             this.Degrees = deg + min / 60d + sec / 3600d;
         }
 
         // General methods
 
-        public Angle Add(Angle a) =&gt; new(this.Degrees + a.Degrees);
+        public Angle Add(Angle a) => new(this.Degrees + a.Degrees);
 
-        public Angle Subtract(Angle a) =&gt; new(this.Degrees - a.Degrees);
+        public Angle Subtract(Angle a) => new(this.Degrees - a.Degrees);
 
-        public Angle ToNominal() =&gt; new(this.Degrees % 360);
+        public Angle ToNominal() => new(this.Degrees % 360);
 
         // Radian conversions
 
-        public double ToRadians() =&gt; this.Degrees * PI / 180;
+        public double ToRadians() => this.Degrees * PI / 180;
 
-        public static Angle FromRadians(double rad) =&gt; new(rad * 180 / PI);
+        public static Angle FromRadians(double rad) => new(rad * 180 / PI);
 
-        // ToString &amp; IFormattable
+        // ToString & IFormattable
 
         public string ToString(string format, IFormatProvider formatProvider) {
-            format ??= &quot;S&quot;;
+            format ??= "S";
 
             // double formatting helper functions
-            string formatComponent(double value, string format = &quot;F0&quot;) =&gt; (value &lt; 10 ? &quot;0&quot; : string.Empty) + value.ToString(format.Length == 1 ? &quot;F&quot; : &quot;F&quot; + format[1..], formatProvider);
+            string formatComponent(double value, string format = "F0") => (value < 10 ? "0" : string.Empty) + value.ToString(format.Length == 1 ? "F" : "F" + format[1..], formatProvider);
 
             // Integer fomatting
-            if (format == &quot;D&quot;) return $&quot;{this.Degrees.ToString(&quot;F0&quot;, formatProvider)}°&quot;;
-            if (format == &quot;M&quot;) return $&quot;{this.WholeDegrees}°{formatComponent(this.Minutes)}'&quot;;
-            if (format == &quot;S&quot;) return $&quot;{this.WholeDegrees}°{formatComponent(this.WholeMinutes)}'{formatComponent(this.Seconds)}\&quot;&quot;;
+            if (format == "D") return $"{this.Degrees.ToString("F0", formatProvider)}°";
+            if (format == "M") return $"{this.WholeDegrees}°{formatComponent(this.Minutes)}'";
+            if (format == "S") return $"{this.WholeDegrees}°{formatComponent(this.WholeMinutes)}'{formatComponent(this.Seconds)}\"";
 
             // Decimal formatting
-            if (format.StartsWith(&quot;d&quot;)) return $&quot;{this.Degrees.ToString(&quot;F&quot;, formatProvider)}°&quot;;
-            if (format.StartsWith(&quot;m&quot;)) return $&quot;{this.WholeDegrees}°{formatComponent(this.Minutes, format)}'&quot;;
-            if (format.StartsWith(&quot;s&quot;)) return $&quot;{this.WholeDegrees}°{formatComponent(this.WholeMinutes)}'{formatComponent(this.Seconds, format)}\&quot;&quot;;
+            if (format.StartsWith("d")) return $"{this.Degrees.ToString("F", formatProvider)}°";
+            if (format.StartsWith("m")) return $"{this.WholeDegrees}°{formatComponent(this.Minutes, format)}'";
+            if (format.StartsWith("s")) return $"{this.WholeDegrees}°{formatComponent(this.WholeMinutes)}'{formatComponent(this.Seconds, format)}\"";
 
             throw new FormatException();
         }
 
-        public override string ToString() =&gt; this.ToString(&quot;S&quot;, null);
+        public override string ToString() => this.ToString("S", null);
 
         // IEquatable
 
@@ -244,9 +256,9 @@ namespace OperatorsDemo {
             return obj is Angle a ? this.Degrees.Equals(a.Degrees) : throw new ArgumentException(null, nameof(obj));
         }
 
-        public bool Equals(Angle other) =&gt; this.Degrees.Equals(other.Degrees);
+        public bool Equals(Angle other) => this.Degrees.Equals(other.Degrees);
 
-        public override int GetHashCode() =&gt; this.Degrees.GetHashCode();
+        public override int GetHashCode() => this.Degrees.GetHashCode();
 
         // IComparable
 
@@ -255,41 +267,41 @@ namespace OperatorsDemo {
             return obj is Angle a ? this.Degrees.CompareTo(a.Degrees) : throw new ArgumentException(null, nameof(obj));
         }
 
-        public int CompareTo(Angle other) =&gt; this.Degrees.CompareTo(other.Degrees);
+        public int CompareTo(Angle other) => this.Degrees.CompareTo(other.Degrees);
 
         // Arithmetic operators
 
-        public static Angle operator +(Angle a1, Angle a2) =&gt; a1.Add(a2);
+        public static Angle operator +(Angle a1, Angle a2) => a1.Add(a2);
 
-        public static Angle operator -(Angle a1, Angle a2) =&gt; a1.Subtract(a2);
+        public static Angle operator -(Angle a1, Angle a2) => a1.Subtract(a2);
 
-        public static Angle operator *(Angle a, double factor) =&gt; new(a.Degrees * factor);
+        public static Angle operator *(Angle a, double factor) => new(a.Degrees * factor);
 
-        public static Angle operator /(Angle a, double factor) =&gt; new(a.Degrees / factor);
+        public static Angle operator /(Angle a, double factor) => new(a.Degrees / factor);
 
         // Compare operators
 
-        public static bool operator ==(Angle a1, Angle a2) =&gt; a1.Degrees == a2.Degrees;
+        public static bool operator ==(Angle a1, Angle a2) => a1.Degrees == a2.Degrees;
 
-        public static bool operator !=(Angle a1, Angle a2) =&gt; a1.Degrees != a2.Degrees;
+        public static bool operator !=(Angle a1, Angle a2) => a1.Degrees != a2.Degrees;
 
-        public static bool operator &lt;(Angle a1, Angle a2) =&gt; a1.Degrees &lt; a2.Degrees;
+        public static bool operator <(Angle a1, Angle a2) => a1.Degrees < a2.Degrees;
 
-        public static bool operator &gt;(Angle a1, Angle a2) =&gt; a1.Degrees &gt; a2.Degrees;
+        public static bool operator >(Angle a1, Angle a2) => a1.Degrees > a2.Degrees;
 
-        public static bool operator &lt;=(Angle a1, Angle a2) =&gt; a1.Degrees &lt;= a2.Degrees;
+        public static bool operator <=(Angle a1, Angle a2) => a1.Degrees <= a2.Degrees;
 
-        public static bool operator &gt;=(Angle a1, Angle a2) =&gt; a1.Degrees &gt;= a2.Degrees;
+        public static bool operator >=(Angle a1, Angle a2) => a1.Degrees >= a2.Degrees;
 
         // Type cast operators (make arithmetic and compare operators unnecessary)
 
-        public static implicit operator double(Angle a) =&gt; a.Degrees;
+        public static implicit operator double(Angle a) => a.Degrees;
 
-        public static implicit operator Angle(double d) =&gt; new(d);
+        public static implicit operator Angle(double d) => new(d);
 
     }
 }
-</code></pre>
+```
 
       </section>
       <section class="issues">

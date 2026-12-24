@@ -1,11 +1,11 @@
 <!-- dcterms:title = Jak se na Praze 7 dopravně experimentuje -->
 <!-- dcterms:abstract = Praha 7 je od minulého volebního období výkladní skříní a vzorem všech omezovačů dopravy. Máme tu všechno: nesmyslnou "zónu 30", zákaz vjezdu Segwayů, rušení parkovacích míst, nevyužívané a nebezpečné cyklopruhy... prostě obvyklé znaky dopravního džihádu. A nejnovější experiment - zúžení v Korunovační ulici. Pojďme se podívat na profesionalismus, s jakým MČ k dopravě přistupuje. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181225-dopravni-experimenty.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181225-dopravni-experimenty.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = tanja van den berg-niggendijker via Flickr, CC BY -->
-<!-- x4w:coverUrl = /cover-pictures/20181225-dopravni-experimenty.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2018/20181225-dopravni-experimenty.jpg -->
 <!-- x4w:coverCredits = Daniel Lobo via Flickr, CC BY -->
 <!-- x4w:category = Politika -->
 <!-- dcterms:date = 2018-12-25 -->

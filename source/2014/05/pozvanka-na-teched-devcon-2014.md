@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-05-12T16:44:02+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140512-pozvanka-na-teched-devcon-2014.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140512-pozvanka-na-teched-devcon-2014.png -->
 
 Jako obvykle vás zvu na **TechEd DevCon 2014**, který se bude konat od 20. do 23. května 2014 v Praze a nabízím přehled svých přednášek tamtéž. Zároveň nabízím tipy na další přednášky, kterých se chci pokud možno zúčastnit.
 

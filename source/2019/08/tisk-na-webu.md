@@ -1,10 +1,10 @@
 <!-- dcterms:title = Tisk z webové aplikace na lokální tiskárně: jak na to? -->
 <!-- dcterms:abstract = Svatý grál tisku z webových aplikací: uživatel klepne na tlačítko na webu a z tiskárny okamžitě, bez dalšího dialogu, začne lézt dokument, přesně tak, jak si ho programátor vysnil. Problém je, že to na webu nejde. Nebo ano? -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190805-tisk-na-webu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190805-tisk-na-webu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190805-tisk-na-webu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190805-tisk-na-webu.jpg -->
 <!-- x4w:coverCredits = Nimalan Tharmalingam via freeimages.com -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2019-08-05 -->

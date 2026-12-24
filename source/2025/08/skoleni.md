@@ -1,10 +1,10 @@
 <!-- dcterms:title = AI pro programátory bez buzzwordů a Přístup k datům nejen z ASP.NET Core - pozvánka -->
 <!-- dcterms:abstract = Připravil jsem pro vás dvě nové, prakticky zaměřená online školení o přístupu k datům a AI pro programátory. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20250427-data.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20250427-data.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20250427-data.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2025/20250427-data.jpg -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2025-08-12 -->

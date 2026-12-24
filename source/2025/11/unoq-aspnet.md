@@ -2,7 +2,7 @@
 <!-- dcterms:abstract = Značku Arduino máme tradičně spojenou s mikrokontrolery a na nich ASP.NET neběží. Ale novinka Uno Q kombinuje mikrokontroler s linuxovým mikropočítačem a já vás naučím, jak na tomto mikropočítači .NET a ASP.NET rozjet. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2025-11-24 -->
-<!-- x4w:coverUrl = /cover-pictures/20251114-unoq.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2025/20251114-unoq.jpg -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-arduino.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

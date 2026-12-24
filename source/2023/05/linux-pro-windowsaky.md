@@ -1,8 +1,8 @@
 <!-- dcterms:title = Co by měli windowsáci vědět o Linuxu -->
 <!-- dcterms:abstract = Windows a Linux. Oheň a voda. Microsoft a open source. Dva nesmiřitelní soupeři. Anebo ne? Přijde mi, že ta animozita je hlavně směrem od linuxáků k Windows; naopak je to spíš že jsme jako uživatelé Windows Linux k ničemu nepotřebovali. Nicméně, s multiplatformností .NETu se situace poněkud mění. Proto jsem připravil seriál o Linuxu pro Windowsáky. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230504-linux-pro-windowsaky.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230504-linux-pro-windowsaky.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230504-linux-pro-windowsaky.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230504-linux-pro-windowsaky.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

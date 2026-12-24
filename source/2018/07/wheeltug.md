@@ -1,7 +1,7 @@
-﻿<!-- dcterms:title = Divný hardware z mojí dílny - ovládání HDMI switche a kvadrátoru-->
+<!-- dcterms:title = Divný hardware z mojí dílny - ovládání HDMI switche a kvadrátoru-->
 <!-- dcterms:abstract = Po většinu své programátorské kariéry píšu "divné programy" - obvykle různé bezpečnostní podivnosti, na které si běžní smrtelníci netroufají. Na stará kolena jsem začal tvočit i "divný hardware" - různé specialitky, které se nedají koupit nebo velmi draho. Do téhle kategorie patří i ovládání HDMI switche pro projekt leteckého simulátoru. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20180719-wheeltug.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180719-wheeltug.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Arduino -->

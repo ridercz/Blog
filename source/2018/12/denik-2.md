@@ -3,7 +3,7 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2018-12-12 -->
-<!-- x4w:pictureUrl = /perex-pictures/20181212-denik-2.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181212-denik-2.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Ingolf via Flickr, CC BY-NC -->

@@ -5,8 +5,8 @@
 <!-- x4w:category = Recenze -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-05-11 -->
-<!-- x4w:coverUrl = /cover-pictures/20190511-magneticke-kabely.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20190511-magneticke-kabely.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190511-magneticke-kabely.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190511-magneticke-kabely.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

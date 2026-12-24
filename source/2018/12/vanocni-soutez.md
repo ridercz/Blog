@@ -1,7 +1,7 @@
 <!-- dcterms:title = Novoročenka a vánoční soutěž -->
 <!-- dcterms:abstract = Vytvořil jsem naprosto nevinnou novoročenku. A lidé, kteří mě znají, začali pátrat po jejích skrytých významech. Tak jsem vytvořil vánoční soutež, která tyto nedůvěřivé povahy zaměstná. Vítěz ode mne dostane vánoční dárkový balíček. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181222-vanocni-soutez.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181222-vanocni-soutez.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

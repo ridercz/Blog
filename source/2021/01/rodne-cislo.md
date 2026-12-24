@@ -1,8 +1,8 @@
 <!-- dcterms:title = Validace rodného čísla v Altairis Validation Toolkitu -->
 <!-- dcterms:abstract = Abych jenom nekritizoval, rozhodl jsem se ukázat, jak se tedy ta validace rodného čísla dělá správně. Do knihovny Altairis Validation Toolkit jsem doprogramoval nový atribut [RodneCislo], který umí číslo zvalidovat a ještě něco navíc. A to všechno živě v rámci live codingu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210118-rodne-cislo.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20210118-rodne-cislo.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210118-rodne-cislo.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210118-rodne-cislo.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

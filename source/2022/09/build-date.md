@@ -1,9 +1,9 @@
 <!-- dcterms:title = Jak získat datum a čas buildu ASP.NET Core aplikace -->
 <!-- dcterms:abstract = Můj oblíbený systém automatického verzování podle datumu a času není kompatibilní s novými funkcemi .NETu pro snazší vývoj, jako je hot reload částečná kompilace. Proto jsem musel přijít s jiným způsobem, jak zjistit datum a čas buildu aplikace. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20220909-build-date.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220909-build-date.jpg -->
 <!-- x4w:coverCredits = Lucas Santos via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20220909-build-date.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220909-build-date.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-isds.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210501-zakazpdz.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210501-zakazpdz.jpg -->
 <!-- x4w:coverCredits = Waldemar Brandt via Unsplash.com -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2021-05-01 -->

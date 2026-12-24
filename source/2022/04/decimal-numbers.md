@@ -1,10 +1,10 @@
 <!-- dcterms:title = Desetinná čísla v C# a .NET -->
 <!-- dcterms:abstract = Ve starším článku a videu jsem se zabýval tím, jak jsou v .NETu ukládána celá čísla se znaménkem i bez něj. Logický dotaz byl jak jsou ukládána čísla desetinná. V .NETu na to máme čtyři datové typy a je s tím spousta zábavy. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220106-csharp-cisla.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220106-csharp-cisla.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220106-csharp-cisla.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220106-csharp-cisla.jpg -->
 <!-- x4w:coverCredits = Alexander Sinn via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

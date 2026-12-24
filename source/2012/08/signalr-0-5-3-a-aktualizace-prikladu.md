@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-08-24T17:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120824-signalr-0-5-3-a-aktualizace-prikladu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120824-signalr-0-5-3-a-aktualizace-prikladu.png -->
 
 Dnes vyšla aktualizace knihovny [SignalR](http://www.signalr.net) na verzi 0.5.3. Kompletní přehled novinek najdete na [blogu web tools týmu](http://blogs.msdn.com/b/webdev/archive/2012/08/22/announcing-the-release-of-signalr-0-5-3.aspx). Kromě odstranění několika chyb bylo přidáno lepší ošetření výjimek a poněkud změněn způsob práce s huby v jQuery klientovi. 
 

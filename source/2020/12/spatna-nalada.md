@@ -3,7 +3,7 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2020-12-24 -->
-<!-- x4w:pictureUrl = /perex-pictures/20201224-spatna-nalada.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201224-spatna-nalada.jpg -->
 <!-- x4w:pictureCredits = Nyemi -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

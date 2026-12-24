@@ -1,10 +1,10 @@
 <!-- dcterms:title = Záznam live codingu aplikace v .NET 5.0 a pozvánka na pokračování -->
 <!-- dcterms:abstract = Před pár dny Microsoft vydal následovníka .NET Core jménem .NET 5. První aplikace, kterou v něm píšu, bude rezervační systém pro makerspace FutLab. Nabízím vám záznam prvního streamu a pozvánku na další. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20201115-futlabis-1.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201115-futlabis-1.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20201115-futlabis-1.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20201115-futlabis-1.jpg -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = ReP -->
 <!-- dcterms:date = 2020-11-15 -->

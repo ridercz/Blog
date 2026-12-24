@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-07-01T02:20:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120701-tema-stredecni-akce-azure-vm-a-web-sites-aneb-konecne-cloud-pro-nas-ostatni.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120701-tema-stredecni-akce-azure-vm-a-web-sites-aneb-konecne-cloud-pro-nas-ostatni.png -->
 
 Jak jsem slíbil, středeční akce bude o tom, co mne nejvíc zaujalo na evropském TechEdu, který se konal od 25. do 29. června 2012 v Amsterdamu. Kandidáti jsou nakonec dva: SignalR a novinky ve Windows Azure. Volba padla na Azure, protože SignalR si chci ještě víc nastudovat, než o něm budu někde povídat.
 

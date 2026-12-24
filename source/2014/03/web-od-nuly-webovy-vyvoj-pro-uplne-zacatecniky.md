@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-03-19T15:22:46+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140319-web-od-nuly-webovy-vyvoj-pro-uplne-zacatecniky.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140319-web-od-nuly-webovy-vyvoj-pro-uplne-zacatecniky.png -->
 
 Tato akce není pro vás - ale přesto by vás mohla zajímat. Tato akce je určena pro lidi, kteří jsou sice pokročilými uživateli počítačů, ale nejsou programátoři. A chtěli by se naučit vytvářet webové stránky a aplikace. 
 

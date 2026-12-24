@@ -1,8 +1,8 @@
 <!-- dcterms:title = Prezentace a příklady z WUG Days 2023.1 v Brně -->
 <!-- dcterms:abstract = Dnes jsem měl dvě přednášky na WUG Days 2023.1 v Brně. Nabízím ke stažení prezentace a příklady z nich. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230130-wug-days.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230130-wug-days.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230130-wug-days.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230130-wug-days.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Akce a události -->

@@ -1,10 +1,10 @@
 <!-- dcterms:title = ASP.NET na Raspberry Pi: Kompilace a nasazení .NET aplikace -->
 <!-- dcterms:abstract = Ve třetím pokračování našeho seriálu se konečně dostáváme k .NET aplikaci jako takové. Ukážu vám, jak aplikaci zkompilovat a nasadit v režimu SCD (self-contained deployment) a jak nastavit, aby běžela aspoň trochu bezpečně a spouštěla se automaticky. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211028-dotnet-raspi-3.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211028-dotnet-raspi-3.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211028-dotnet-raspi-3.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211028-dotnet-raspi-3.jpg -->
 <!-- x4w:coverCredits = Louis Reed via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

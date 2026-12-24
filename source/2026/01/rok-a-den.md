@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-01-31 -->
 <!-- x4w:category = BDSM -->
-<!-- x4w:pictureUrl = /perex-pictures/20260131-rok-a-den.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20260131-rok-a-den.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2026/01/rok-a-den -->

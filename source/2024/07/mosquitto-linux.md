@@ -2,7 +2,7 @@
 <!-- dcterms:abstract = V prvním a druhém dílu seriálu o MQTT jsem používal veřejný MQTT broker. To se hodí pro demo, ale produkční systém na tom stavět nechcete. Pokud pro svůj MQTT server nechcete používat hostované řešení, můžete si rozjet vlastní server. Asi nejpoužívanějším softwarem pro tento účel je Mosquitto. Je to open source multiplatformní projekt, který funguje na Windows, Linuxu i Mac OS. Ukážu vám, jak Mosquitto nainstalovat na Linux, nastavit na něm TLS zabezpečení a WebSockets rozhraní. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-mqtt.svg -->
-<!-- x4w:coverUrl = /cover-pictures/20240702-mosquitto-linux.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240702-mosquitto-linux.jpg -->
 <!-- x4w:coverCredits = Thomas Jensen via Unsplash.com -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-10T05:13:26+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111210-font-embedding-v-asp-net-a-iis.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111210-font-embedding-v-asp-net-a-iis.png -->
 
 Nebaví vás pořád dokola používat ve svých stránkách těch několik málo fontů, které má nainstalovaný každý? Řešením je font embedding, tedy použití písma, které nemá uživatel nainstalované, ale pro účely zobrazení stránky si jej stáhne z vašeho serveru. S technikou font embeddingu přišel úplně původně Microsoft, později byla standardizována a nyní je podporována všemi běžnými prohlížeči.
 

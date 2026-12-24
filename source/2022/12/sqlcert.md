@@ -2,8 +2,8 @@
 <!-- dcterms:abstract = Upgrade ASP.NET aplikací z 6.0 na 7.0 je snadný a téměř bezpracný. Ale můžete narazit na to, že se vám po upgrade databáze odmítne připojit k databázi s poněkud kryptickou chybou. Ukážu vám, jak tento problém vyřešit hned třikrát: dvakrát rychle a jednou správně. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:coverCredits = Midjourney AI -->
-<!-- x4w:coverUrl = /cover-pictures/20221208-sqlcert.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20221208-sqlcert.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20221208-sqlcert.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20221208-sqlcert.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

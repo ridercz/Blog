@@ -4,8 +4,8 @@
 <!-- dcterms:date = 2019-05-12 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20171226-altairis-tag-helpers-pro-asp-net-core-razor-pages-a-asp-net-mvc-core.png -->
-<!-- x4w:coverUrl = /cover-pictures/20190512-nove-tag-helpery.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20171226-altairis-tag-helpers-pro-asp-net-core-razor-pages-a-asp-net-mvc-core.png -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190512-nove-tag-helpery.jpg -->
 <!-- x4w:category = Software -->
 
 Do knihovny [Altairis.TagHelpers](https://github.com/ridercz/Altairis.TagHelpers) jsem přidal několik nových tag helperů pro ASP.NET MVC Core a Razor Pages.

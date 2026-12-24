@@ -1,7 +1,7 @@
 <!-- dcterms:title = Když se řekne pečeť -->
 <!-- dcterms:abstract = Protože se zabývám kybernetickou bezpečností a kryptografií, když řeknu slovo "pečeť", většina lidí si představí pečeť elektronickou, digitální podpis, certifikáty, časová razítka... Nyní ale budu hovořit o skutečných pečetích, fyzických, evokujících dávné časy. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181101-pecet.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181101-pecet.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

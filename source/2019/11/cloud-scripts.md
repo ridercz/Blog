@@ -1,7 +1,7 @@
 <!-- dcterms:title = Skripty pro rychlé vytváření VM a App Services v Azure -->
 <!-- dcterms:abstract = Spravovat Microsoft cloud z Bashe může někomu připadat jako svatokrádež, ale mně se Azure CLI líbí moc. Rozhodně víc, než webové rozhraní, které je typická moderní webová aplikace dneška - pomalá, nespolehlivá a každý týden jiná. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20191114-cloud-scripts.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191114-cloud-scripts.jpg -->
 <!-- x4w:coverCredits = Dennis Amith via Flickr, CC by-nc -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-azure-appservices.svg -->
 <!-- x4w:pictureWidth = 150 -->

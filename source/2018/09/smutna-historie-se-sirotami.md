@@ -1,7 +1,7 @@
 <!-- dcterms:title = Smutná historie se sirotami -->
 <!-- dcterms:abstract = Pláčete-li nad cynismem české společnosti, odmítající pomoci ubohým sirotkům, zaměřte se na příčiny. Systematické působení profesionálních konatelů dobra za cizí peníze, kteří se místo sebevědomí a svobody snaží již léta imputovat pocity viny a méněcennosti jenom nese své ovoce. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20180918-smutna-historie-se-sirotami.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180918-smutna-historie-se-sirotami.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Photo by edu aguilera via Flickr, CC-BY-NC -->

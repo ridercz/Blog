@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-06-30T23:45:23+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110630-asp-net-universal-providers-blyskani-na-lepsi-casy.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110630-asp-net-universal-providers-blyskani-na-lepsi-casy.png -->
 
 Microsoft uvedl první veřejnou betaverzi nové generace providerů pro membership, role, profily a session. Na rozdíl od těch současných kromě SQL Serveru podporují i SQL Server Compact a Windows Azure. Neřeší sice všechny problémy, ale jsou docela zajímavé.
 

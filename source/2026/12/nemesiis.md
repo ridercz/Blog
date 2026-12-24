@@ -1,10 +1,10 @@
 <!-- dcterms:title = NemesIIS - ihned opravujte závažnou zranitelnost v IIS a .NET Frameworku! -->
 <!-- dcterms:abstract = Byla objevena velice závažná RCE zranitelnost v .NET Frameworku a IIS, která umožňuje široké útoky na velké množství web serverů na Windows. K dispozici je oprava, kterou je třeba neprodleně nainstalovat. Tento problém je mnohem závažnější, než nedávné objevy AI v kryptografii. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20261209-nemesiis.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261209-nemesiis.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20261209-nemesiis.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20261209-nemesiis.jpg -->
 <!-- x4w:coverCredits = Searchlight Labs, slcyber.io -->
 <!-- x4w:category = Security -->
 <!-- x4w:category = IT -->

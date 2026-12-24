@@ -1,9 +1,9 @@
 <!-- dcterms:title = Proč jsem byl komunistou a proč se dnes bojím Pirátů -->
 <!-- dcterms:abstract = "Proč nejsem komunistou" se jmenovala anketa, v níž na tuto otázku odpovídaly Ferdinandu Peroutkovi významné prvorepublikové osobnosti (asi nejznámější je odpověď Karla Čapka). Já komunistou byl. Rád bych vám řekl proč a proč se jich nyní bojím, i když si momentálně říkají různě, u nás nejčastěji Piráti. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210111-hvezdy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210111-hvezdy.jpg -->
 <!-- x4w:coverCredits = Markus Winkler via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20210111-hvezdy.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210111-hvezdy.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Politika -->

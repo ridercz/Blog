@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-08-12T04:17:15.737+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100812-pozvanka-na-microsoft-days-2010.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100812-pozvanka-na-microsoft-days-2010.png -->
 
 Společnost Microsoft se rozhodla své technické konference spojit do jednoho mega-eventu jménem Microsoft Days 2010. Bude se konat 14. až 15. září 2010 v Praze.
 

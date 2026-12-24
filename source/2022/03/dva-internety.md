@@ -4,7 +4,7 @@
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-07 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220307-dva-internety.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220307-dva-internety.jpg -->
 <!-- x4w:pictureCredits = Jordan Harrison via Unsplash.com -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

@@ -1,9 +1,9 @@
 <!-- dcterms:title = Proč už nikdy nevylezu na petřínskou rozhlednu -->
 <!-- dcterms:abstract = Na Asku se mne někdo zeptal, co už nikdy v životě neudělám. Takových věcí je hodně, ale k jedné se váže zajímavá historka, o kterou se s vámi chci podělit. Už nikdy v životě nevylezu na petřínskou rozhlednu, poté co jsem ji jednou navštívil za poněkud zvláštních okolností. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20181220-pertrinska-rozhledna.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2018/20181220-pertrinska-rozhledna.jpg -->
 <!-- x4w:coverCredits = ·júbilo·haku· via Flickr, CC BY-NC-SA -->
-<!-- x4w:pictureUrl = /perex-pictures/20181220-pertrinska-rozhledna.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181220-pertrinska-rozhledna.jpg -->
 <!-- x4w:pictureCredits = Michal Dvorak via Flickr, CC BY -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

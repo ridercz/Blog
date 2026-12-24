@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2011-04-14T13:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110414-iis-express-sql-compact-a-nuget-priklady-ke-stazeni.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110414-iis-express-sql-compact-a-nuget-priklady-ke-stazeni.png -->
 
 Microsoft nedávno uvedl tři novinky, které osloví webové, ale ve dvou případech i newebové vývojáře. Pokud jde všechno podle plánu, tak zhruba touto dobou končím v Bratislavě přednášku, která se těmito technologiemi zabývá. Jako obvykle zde publikuji ke stažení prezentaci a příklady.
 

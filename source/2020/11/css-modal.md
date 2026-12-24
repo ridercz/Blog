@@ -1,10 +1,10 @@
 <!-- dcterms:title = Modální dialog čistě pomocí CSS -->
 <!-- dcterms:abstract = Jsem stará konzerva a s radostí se obejdu bez JavaScriptu, pokud je to možné. Před časem jsem popisoval, jak pomocí CSS udělat responzivní menu. Dnes vám ukážu, jak udělat modální dialogové okno pomocí CSS. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20201117-css-modal.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201117-css-modal.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20200512-taghelpers.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200512-taghelpers.png -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2020-11-17 -->
 

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-05-01T00:47:23+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130501-pozvanka-na-teched-a-moje-prednasky.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130501-pozvanka-na-teched-a-moje-prednasky.png -->
 
 Zvu vás na letošní pražský TechEd, který se bude konat od 21. do 24. května 2013 na novém místě, v multikině Premeiere Cinemas v Hostivaři. Jako obvykle na něm mám hromadu přednášek, na které vás zvu obzvláště.
 

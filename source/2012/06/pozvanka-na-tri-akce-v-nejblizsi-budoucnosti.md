@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-06-19T04:05:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120619-pozvanka-na-tri-akce-v-nejblizsi-budoucnosti.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120619-pozvanka-na-tri-akce-v-nejblizsi-budoucnosti.jpg -->
 
 Omlouvám se všem svým věrným čtenářům za dlouhou odmlku ve svých aktivitách. Stala se spousta věcí, které mne vytěžovaly, rozjel jsem několik nových projektů, napsal knihu (byť ne o webovém programování a podobně). Ale světla ramp mi začínají chybět, pročež jsem se rozhodl znovu začít pořádat tradiční akce v Praze v Akvárku a tímto vás na ně zvu.
 

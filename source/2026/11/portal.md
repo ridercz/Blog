@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-11-30 -->
 <!-- x4w:category = Bezpečnost -->
-<!-- x4w:pictureUrl = /perex-pictures/20261130-portal.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261130-portal.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://archiv.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny -->

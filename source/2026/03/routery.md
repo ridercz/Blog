@@ -4,7 +4,7 @@
 <!-- dcterms:date = 2026-03-28 -->
 <!-- x4w:category = Bezpečnost -->
 <!-- x4w:category = IT -->
-<!-- x4w:coverUrl = /cover-pictures/20260328-routery.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20260328-routery.jpg -->
 <!-- x4w:coverCredits =  Stephen Phillips - Hostreviews.co.uk via Unsplash -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-fcc.svg -->
 <!-- x4w:pictureWidth = 150 -->

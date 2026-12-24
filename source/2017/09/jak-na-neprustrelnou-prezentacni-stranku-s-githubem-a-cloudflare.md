@@ -3,9 +3,6 @@
 <!-- x4w:category = Software -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2017-09-03 -->
-<!-- x4w:pictureWidth = 150 -->
-<!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20170903-jak-na-neprustrelnou-prezentacni-stranku-s-githubem-a-cloudflare.jpg -->
 
 Znáte to: chcete vytvořit jednoduchou prezentační stránku, pár statických souborů nebo možná jeden jediný. Osobní stránku, landing page nějakého projektu a podobně. Jenomže kam s tím? Aby to bylo bezpečné, spolehlivé a pokud možno neprůstřelné – bezpečné a kapacitně zvládající případnou vysokou zátěž nebo i DoS útoky. A to celé pokud možno zdarma… Odpovědí je kombinace dvou bezplatných služeb: GitHub Pages a CloudFlare.
 

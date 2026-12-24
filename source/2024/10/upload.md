@@ -1,8 +1,8 @@
 <!-- dcterms:title = Upload souborů v ASP.NET Core -->
 <!-- dcterms:abstract = V ASP.NET Core existují dvě hlavní cesty, jak dostat soubory z klienta na server: bufferovaný a streamovaný upload. Oba dva si ukážeme a představíme si jejich výhody a nevýhody. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20241002-upload.svg -->
-<!-- x4w:coverUrl = /cover-pictures/20241002-upload.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2024/20241002-upload.svg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20241002-upload.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

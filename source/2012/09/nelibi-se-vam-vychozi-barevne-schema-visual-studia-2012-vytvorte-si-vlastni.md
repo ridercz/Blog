@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-09-06T22:08:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120906-nelibi-se-vam-vychozi-barevne-schema-visual-studia-2012-vytvorte-si-vlastni.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120906-nelibi-se-vam-vychozi-barevne-schema-visual-studia-2012-vytvorte-si-vlastni.png -->
 
 > **Aktualizace: Prakticky současně s tímto článkem se v Extensions Gallery objevil **[**Visual Studio 2012 Color Theme Editor**](http://visualstudiogallery.msdn.microsoft.com/366ad100-0003-4c9a-81a8-337d4e7ace05)** od Matthewa Johnsona z Microsoftu.** Je uživatelsky přítulnější, než ten popisovaný níže a nabízí také větší škálu předpřipravených skinů.
 > 

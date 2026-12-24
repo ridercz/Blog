@@ -4,8 +4,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2023-01-25 -->
 <!-- x4w:pictureCredits = Midjourney AI -->
-<!-- x4w:pictureUrl = /perex-pictures/20230125-misto-gauce.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20230125-misto-gauce.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230125-misto-gauce.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230125-misto-gauce.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2023/01/misto-gauce -->

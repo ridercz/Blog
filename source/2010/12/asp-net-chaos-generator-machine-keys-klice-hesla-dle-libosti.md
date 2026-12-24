@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2010-12-31T06:24:39.92+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101231-asp-net-chaos-generator-machine-keys-klice-hesla-dle-libosti.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101231-asp-net-chaos-generator-machine-keys-klice-hesla-dle-libosti.png -->
 
 Při vývoji a nasazení aplikací potřebujeme často trochu chaosu. Tím nemyslím příspěvky našich spolupracovníků, ale náhodně generované klíče či hesla. K jejich generování lze použít řadu různých programů a online služeb, ale já osobně s nimi z různých důvodů nejsem spokojen. Takže jsem napsal a zprovoznil vlastní nástroj, který lze považovat za swiss-army knife pro všechny případy, kdy toužíme po chaosu. A zároveň může sloužit jako inspirace pro tvorbu uživatelského rozhraní pomocí jQuery UI.
 

@@ -1,7 +1,7 @@
 <!-- dcterms:title = GitHub Security Alerts nyní i pro .NET aplikace -->
 <!-- dcterms:abstract = Koncem loňského roku spustil GitHub funkci, která vás varuje v případě, že používáte závislosti se známými bezpečnostními chybami. Nyní je dostupná i pro aplikace psané v .NETu a umí vás upozornit na to, že používáte potenciálně nebezpečné verze NuGet balíčků. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181020-github-alerts.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181020-github-alerts.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bezpečnost -->

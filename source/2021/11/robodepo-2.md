@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak zastavit robotické depo Zásilkovny: Hardware -->
 <!-- dcterms:abstract = V minulém videu jsem vám představil robotické depo Zásilkovny a svůj úkol: vytvořit tlačítko, které při stisku dokáže přes Wi-Fi kontaktovat řídící backend a roboty zastavit. Ve druhém pokračování si ukážeme, jaký hardware jsem pro projekt Z-Button zvolil a proč. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211126-robodepo-2.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211126-robodepo-2.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211126-robodepo-2.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211126-robodepo-2.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = Bastlení -->

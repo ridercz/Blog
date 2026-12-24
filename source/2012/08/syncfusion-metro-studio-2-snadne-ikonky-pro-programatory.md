@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-08-24T02:05:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120824-syncfusion-metro-studio-2-snadne-ikonky-pro-programatory.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120824-syncfusion-metro-studio-2-snadne-ikonky-pro-programatory.jpg -->
 
 Prakticky každá webová aplikace (a nejen webová, samozřejmě) potřebuje nějaké ikony. V ideálním světě je vytváří grafik, potažmo UI designér. Reálně je často valná část návrhu UI nechána na programátorech, kteří vesměs nemají na hraní s ikonkami čas, schopnosti a nástroje.
 

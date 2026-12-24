@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-23T12:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111223-vtipbaze-cz-ukazkova-aplikace-v-asp-net-4-5.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111223-vtipbaze-cz-ukazkova-aplikace-v-asp-net-4-5.png -->
 
 Vzhledem k tomu, že státní smutek pokládám za pitomost principiálně a v tomhle konkrétním případě je mi [obzvláště proti srsti](http://www.weblog.rider.cz/articles/265-stat-nejsem-ja), rozhodl jsem se proti probíhající panychidě bojovat. Už delší dobu chci publikovat svou databázi vtipů, a jaká lepší příležitost k tomu, než trojdenní oficiální truchlení?
 

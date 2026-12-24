@@ -1,7 +1,7 @@
 <!-- dcterms:title = Vlastní rozumná politika hesel v ASP.NET Identity -->
 <!-- dcterms:abstract = ASP.NET Identity je nástupce Membership a Role providerů z .NET 2.0. Obecně se jedná o úkaz pozitivní, nicméně jeho výchozí politika hesel je dosti pomýlená. Naštěstí ji lze poměrně snadno změnit a dokonce si napsat vlastní, lepší. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20110103-reset-zapomenuteho-hesla-jak-to-delat-spravne.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110103-reset-zapomenuteho-hesla-jak-to-delat-spravne.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

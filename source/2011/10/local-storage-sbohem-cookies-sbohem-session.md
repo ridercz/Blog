@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-10-13T04:06:57+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111013-local-storage-sbohem-cookies-sbohem-session.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111013-local-storage-sbohem-cookies-sbohem-session.jpg -->
 
 Celá idea je ve skutečnosti velmi jednoduchá: local storage je úložiště na klientovi (ve webovém prohlížeči), kam si stránka může skriptem uložit libovolná data a potom je skriptem zase načíst. Přístup z klientského skriptu je přitom jediný možný. Data žijí jenom na klientově počítači, nepřenášejí se na server (za předpokladu, že si takový přenos sami nenaskriptujete).
 

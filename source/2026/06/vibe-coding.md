@@ -3,8 +3,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-06-18 -->
 <!-- x4w:category = IT -->
-<!-- x4w:pictureUrl = /perex-pictures/20260618-vibe-coding.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20260618-vibe-coding.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20260618-vibe-coding.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20260618-vibe-coding.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

@@ -1,8 +1,8 @@
 <!-- dcterms:title = Windows Sandbox: Vestavěný virtuální stroj pro běžné uživatele -->
 <!-- dcterms:abstract = Windows 10 a Windows 11 obsahují možnost jak spustit "virtuální počítač" s čistou instalací Windows, který je izolovaný od toho fyzického, skutečného. To můžete využít v případě, že chcete vyzkoušet něco, co na svém běžném PC dělat nechcete. Například nainstalovat nějakou aplikaci kterou nechcete používat dlouhodobě. Po vypnutí Sandboxu se totiž všechny provedené změny ztratí a vše se vrátí do původního stavu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20221109-sandbox.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20221109-sandbox.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20221109-sandbox.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20221109-sandbox.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

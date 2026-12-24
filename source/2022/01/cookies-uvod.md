@@ -1,10 +1,10 @@
 <!-- dcterms:title = Cookies: Co jsou a jak fungují? -->
 <!-- dcterms:abstract = Cookies jsou kořenem všího zla. Alespoň tedy dle všemoudré EU, jejíž zásluhou musíme nyní na každém webu odkliknout sedmnáct různých potvrzení. Jak ale fungují a co vlastně umí? A jak ohrožují (nebo neohrožují) soukromí uživatelů? -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220120-cookies-uvod.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220120-cookies-uvod.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220120-cookies-uvod.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220120-cookies-uvod.jpg -->
 <!-- x4w:coverCredits = Ali Jouyandeh  via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

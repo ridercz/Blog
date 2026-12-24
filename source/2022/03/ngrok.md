@@ -3,8 +3,8 @@
 <!-- x4w:category = IT -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-31 -->
-<!-- x4w:coverUrl = /cover-pictures/20220331-ngrok.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20220331-ngrok.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220331-ngrok.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220331-ngrok.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

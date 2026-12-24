@@ -1,11 +1,11 @@
 <!-- dcterms:title = Noční starosta: bez kvalifikace, bez pravomocí, zato se střetem zájmů -->
 <!-- dcterms:abstract = Není tomu tak dávno, co vedení Hlavního města Prahy s velkou pompou a propagací zřídilo funkci "nočního starosty", který by se měl starat o noční život v Praze. Když jsem se začal zajímat o to, kdo je ten Jan Štern, který se "nočním starostou" stal, vlastně zač, magistrát přestal být jako mávnutím kouzelného proutku sdílný. A dobře věděl proč. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190304-nocni-starosta.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190304-nocni-starosta.jpg -->
 <!-- x4w:pictureCredits = Martyn Smith via Flickr, CC-BY -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190304-nocni-starosta.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190304-nocni-starosta.jpg -->
 <!-- x4w:coverCredits = Martyn Smith via Flickr, CC-BY -->
 <!-- x4w:category = Politika -->
 <!-- dcterms:date = 2019-03-04 -->

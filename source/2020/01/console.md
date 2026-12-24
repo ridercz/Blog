@@ -1,8 +1,8 @@
 <!-- dcterms:title = Pár tipů pro konzolové aplikace -->
 <!-- dcterms:abstract = Mám rád konzolové aplikace a často je píšu. Tedy aplikace spouštěné z příkazové řádky, bez grafického rozhraní, typicky ovládané pomocí přepínačů z příkazové řádky. Je jednoduché je psát (a jednoduché psát je tak, aby fungovaly na Windows, Linuxu i Mac OS). Hodí se pro jednorázové úkoly nebo naopak pro úkoly, které se spouštějí často a fungují automaticky. Dnes bych se s vámi rád podělil o několik triků, jak konzolové aplikace psát v .NETu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200109-console.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200109-console.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200109-console.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200109-console.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

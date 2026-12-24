@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak zastavit robotické depo Zásilkovny: Software -->
 <!-- dcterms:abstract = Software pro Z-Button je ve skutečnosti docela jednoduchý, ostatně nechce se od něj nic jiného, než aby na stisk tlačítka udělal HTTP request plus nějaká konfigurační omáčka kolem. Ve skutečnosti je ta konfigurační omáčka v podstatě to nejsložitější. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211211-robodepo-4.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211211-robodepo-4.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211211-robodepo-4.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211211-robodepo-4.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = Bezpečnost -->

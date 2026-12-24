@@ -1,10 +1,10 @@
 <!-- dcterms:title = ASP.NET na Raspberry Pi: Autentizace SSH klíčem -->
 <!-- dcterms:abstract = První díl našeho seriálu o ASP.NET na Raspberry Pi jsme skončili v okamžiku vzdáleného přihlášení jménem a heslem. Místo hesla ale lze pro přihlášení přes SSH (Secure SHell) použít asymetrický klíč. To je mnohem bezpečnější a zároveň pohodlnější. Ukážeme si, jak povolit autentizaci klíčem a zakázat použití hesla. Tento návod se navíc netýká pouze Raspberry Pi, ale jakéhokoliv počítače s Linuxem. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211021-dotnet-raspi-2.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211021-dotnet-raspi-2.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211021-dotnet-raspi-2.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211021-dotnet-raspi-2.jpg -->
 <!-- x4w:coverCredits = Chunli Ju via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

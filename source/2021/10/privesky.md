@@ -1,8 +1,8 @@
 <!-- dcterms:title = Praktické modelování v OpenSCADU: číslované přívěšky -->
 <!-- dcterms:abstract = Ve své oblíbené 3D tiskařské skupině na Facebooku jsem našel zajímavý dotaz. Někdo se ptal, jak jednoduše udělat 120 modelů štítků na klíče, s čísly od 1 do 120. To je naprosto skvělé zadání pro OpenSCAD, takže jsem natočil krátké video, jak na to. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20211002-privesky.png -->
-<!-- x4w:pictureUrl = /perex-pictures/20211002-privesky.png -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211002-privesky.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211002-privesky.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

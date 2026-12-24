@@ -1,10 +1,10 @@
 <!-- dcterms:title = Aby data v Arduinu přežila restart - záznam a materiály -->
 <!-- dcterms:abstract = Data v operační paměti se ztratí ve chvíli, kdy vypnete napájení nebo zařízení restartujete. Pro trvalejší úschovu dat máte na PC k dispozici pevný disk. Ale co Arduino? Záznam živého vysílání a podklady. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190301-pameti-v-arduinu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190301-pameti-v-arduinu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190301-pameti-v-arduinu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190301-pameti-v-arduinu.jpg -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = Bastlení -->
 <!-- dcterms:date = 2019-03-05 -->

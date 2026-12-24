@@ -1,10 +1,10 @@
 <!-- dcterms:title = Dlouze běžící úlohy jako zabiják výkonu webových aplikací -->
 <!-- dcterms:abstract = Jedním z největších problémů webového vývoje jsou dlouho běžící úlohy zpracovávané na web serveru. Web servery na ně nejsou připraveny a neumí si s nimi dobře poradit. Připravil jsem seriál videí a příkladů, které radí, jak si s tímto fenoménem poradit. V tomto článku najdete souhrn všech dílů ve věcně logickém pořadí (které z různých důvodů neodpovídá pořadí, v jakém byly zveřejněny). -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220622-long-tasks.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220622-long-tasks.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220622-long-tasks.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220622-long-tasks.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2022-06-22 -->

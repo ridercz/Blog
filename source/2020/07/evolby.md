@@ -3,9 +3,9 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:creator = Vladimír Smejkal -->
 <!-- dcterms:creator = Jindřich Kodl -->
-<!-- x4w:coverUrl = /cover-pictures/20200723-evolby.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200723-evolby.jpg -->
 <!-- x4w:coverCredits = @ajaegers via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200723-evolby.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200723-evolby.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

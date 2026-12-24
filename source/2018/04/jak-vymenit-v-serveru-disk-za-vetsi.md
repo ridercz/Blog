@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2018-04-25T16:36:46+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20180425-jak-vymenit-v-serveru-disk-za-vetsi.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180425-jak-vymenit-v-serveru-disk-za-vetsi.jpg -->
 
 Byl jsem tázán na některé okolnosti výměny disku v serveru za větší. Vyzkoušel jsem si simulaci ve virtuálním počítači a říkám si, že by se popis postupu mohl hodit i někomu dalšímu.
 

@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2018-02-07T23:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20180207-byte-packer-jak-na-binarni-datove-struktury.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180207-byte-packer-jak-na-binarni-datove-struktury.png -->
 
 Jako programátoři ve vysokoúrovňovém jazyce zpravidla nemusíme řešit nízkoúrovňové formáty dat. Takové struktury řešíme na vysoké úrovni a na konci je serializujeme třeba do XML nebo JSON. Nebo, když už to jinak nejde, alespoň do CSV. Ale co když potřebujeme komunikovat s něčím, co má podstatně nižší úroveň, a potřebujeme do prostého pole bajtů uložit složitější datovou strukturu? Vytvořil jsem pomocnou třídu `BytePacker`, která vám s tím pomůže.
 

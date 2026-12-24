@@ -1,10 +1,10 @@
 <!-- dcterms:title = Raspberry Pi Imager 1.7: Jednodušší provisioning -->
 <!-- dcterms:abstract = První dva díly seriálu o ASP.NET na Raspberry Pi jsem věnoval jeho prvotnímu nastavení, nebo chcete-li provisioningu. Jak nastavit parametry Wi-Fi, autentizace, povolení SSH... Nyní je všechno mnohem jednodušší. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211104-dotnet-raspi-4.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211104-dotnet-raspi-4.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211104-dotnet-raspi-4.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211104-dotnet-raspi-4.jpg -->
 <!-- x4w:coverCredits =  Karminski-牙医 via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

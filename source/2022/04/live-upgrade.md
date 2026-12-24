@@ -4,10 +4,10 @@
 <!-- x4w:category = Z-TECH -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-04-03 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220403-live-upgrade.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220403-live-upgrade.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220403-live-upgrade.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220403-live-upgrade.jpg -->
 
 Populární verze .NET 5.0 přestane být v květnu podporována. Je proto zapotřebí upgradovat aplikace na ní běžící na aktuální verzi 6.0. Na své ukázkové aplikaci AskMe vám ukážu, jakým způsobem lze upgrade provést. 
 

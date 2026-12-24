@@ -1,10 +1,10 @@
 <!-- dcterms:title = C# pro mírně pokročilé: Code Snippets ve Visual Studiu -->
 <!-- dcterms:abstract = Striktně vzato se code snippets netýkají jazyka C#. Ale je to příliš užitečná funkce, než abych se o ní nezmínil. Umožňuje ve Visual Studiu napsat zkrácený text (zkuste třeba prop), stisknout dvakrát tabulátor a zapsané se změní na libovolně složitý kód, do kterého lze inteligentně doplňovat placeholdery. Součástí Visual Studia je sada předdefinovaných, ale můžete vytvářet i vlastní. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210930-csharp-snippets.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210930-csharp-snippets.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210930-csharp-snippets.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210930-csharp-snippets.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

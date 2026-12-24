@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-01-01T12:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140101-quo-vadis-asp-net.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140101-quo-vadis-asp-net.png -->
 
 Protože se náš prezident k ulehčení národa rozhodl, že nebude mít novoroční projev, zbylo to na mne. A protože společenskou a politickou situaci bych musel hodnotit slovy, které se nehodí užívat ve slušné společnosti, budu se zabývat ASP.NET a tím, co nás čeká. V dobrém i zlém, v nastávajících verzích, v nastávajících letech.
 

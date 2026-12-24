@@ -1,8 +1,8 @@
 <!-- dcterms:title = Modrá židle: modelování zase trochu jinak -->
 <!-- dcterms:abstract = Praktické modelování v OpenSCADu a využití 3D tisku zase trochu jinak. Často se mne ptáte, co vlastně na 3D tiskárně tisknu. Většinu tvoří různé držáky, krabičky - a náhradní díly. Tohle je ukázka toho třetího případu. A zase trochu jiné techniky modelování v OpenSCADu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200406-modra-zidle.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200406-modra-zidle.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200406-modra-zidle.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200406-modra-zidle.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

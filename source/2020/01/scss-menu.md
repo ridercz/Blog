@@ -1,8 +1,8 @@
 <!-- dcterms:title = SCSS mixin pro responzivní menu -->
 <!-- dcterms:abstract = Responzivní menu, které se na menších obrazovkách změní v rozbalovací, je běžnou funkcí webových aplikací. Je součástí každého klientského UI frameworku. Ale co když klientské UI frameworky nepoužíváte? A chcete sémantické řešení bez JavaScriptu? Stačí na to jeden SCSS mixin.  -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200102-scss-menu.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200102-scss-menu.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200102-scss-menu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200102-scss-menu.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

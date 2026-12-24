@@ -1,9 +1,9 @@
 <!-- dcterms:title = Žlutá nebo rudá -->
 <!-- dcterms:abstract = Symboly jsou pro někoho se sociopatickými sklony praktické. Lidé jim obvykle přikládají zvláštní důležitost a my, kteří nejsme nadáni empatií, se jich můžeme rozumově chytit a nahradit tak nedostatek pocitového pochopení a zahrát tu správnou roli. Z konce minulého režimu si pamatuji naprostou vyprázdněnost symbolů, které se staly důležitými až teprve v případě svatokrádeže. Jako dnes davidova hvězda s nápisem "neočkovaný". -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210111-hvezdy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210111-hvezdy.jpg -->
 <!-- x4w:coverCredits = Markus Winkler via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20210111-hvezdy.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210111-hvezdy.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Politika -->

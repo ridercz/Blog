@@ -7,7 +7,7 @@
 <!-- dcterms:modified = 2018-11-08 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20131108-jak-na-automaticke-verzovani-v-novych-verzich-net-a-vs.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20131108-jak-na-automaticke-verzovani-v-novych-verzich-net-a-vs.png -->
 
 > Obsah tohoto článku je již poněkud zastaralý. Pokud vás zajímá, jak tento problém vyřešit v aktuálním .NET Core, napsal jsem o tom [novější článek](/2018/11/automaticke-verzovani-v-core).
 

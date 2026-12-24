@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2015-07-23T19:53:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20150723-jak-na-raspberry-pi-zapnout-graficke-rozhrani-a-vzdaleny-pristup.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2015/20150723-jak-na-raspberry-pi-zapnout-graficke-rozhrani-a-vzdaleny-pristup.png -->
 
 Chcete si s Raspberry Pi pohrát víc, než jak vám nabízím v seriálu o projektu Atropa? Můžete povolit grafické rozhraní a zapnout vzdálený přístup přes RDP.
 

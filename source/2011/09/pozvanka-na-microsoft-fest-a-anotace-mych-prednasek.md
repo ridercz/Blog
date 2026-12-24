@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-09-21T08:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110921-pozvanka-na-microsoft-fest-a-anotace-mych-prednasek.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110921-pozvanka-na-microsoft-fest-a-anotace-mych-prednasek.png -->
 
 Jako každý rok, i letos pořádá smečka MVP a Student Partnerů v prostorách MFF UK podzimní akci **Microsoft Fest 2011**. Bude se konat **26. a 27. listopadu** (so, ne) a oficiální web akce najdete na [www.ms-fest.cz](http://www.ms-fest.cz). Registrace je prostřednictívm [GeekCore](http://www.geekcore.cz/events/449).
 

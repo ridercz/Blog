@@ -1,8 +1,8 @@
 <!-- dcterms:title = Magnetická spona nejen na roušku: proces vývoje a model v OpenSCADu -->
 <!-- dcterms:abstract = Jako většinu národa mne zasáhla moudrost naší vlády, která nejdřív občanům zakázala koupit si účinnou ochranu před šířením koronaviru a poté jim přikázala nosit aspoň tu neúčinnou. Protože mne štve zavazování čehokoliv a zejména když na to nevidím, rozhodl jsem se, že na tkaničky od roušky potřebuji nějakou inteligentní sponu. Výsledkem je model univerzální parametrické spony v OpenSCADu, který vám dávám k dispozici. Zároveň popíšu celý proces vzniku modelu, jako jakýsi doplněk svého nedávného online školení o modelování v OpenSCADu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200404-magclasp.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200404-magclasp.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200404-magclasp.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200404-magclasp.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

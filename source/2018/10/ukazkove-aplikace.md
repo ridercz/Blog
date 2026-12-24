@@ -1,7 +1,7 @@
 <!-- dcterms:title = AskMe a ShirtShop: ukázkové aplikace pro Razor Pages a Identity -->
 <!-- dcterms:abstract = Aktualizoval jsem dvě ukázkové aplikace, které používám na školeních a přednáškách. Ukazují možnosti využití ASP.NET Core Razor Pages 2.0 a ASP.NET Identity. Najdete je na mém GitHubu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181024-ukazkove-aplikace.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181024-ukazkove-aplikace.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

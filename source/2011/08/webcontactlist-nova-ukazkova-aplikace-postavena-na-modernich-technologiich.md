@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-08-15T11:28:18+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110815-webcontactlist-nova-ukazkova-aplikace-postavena-na-modernich-technologiich.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110815-webcontactlist-nova-ukazkova-aplikace-postavena-na-modernich-technologiich.png -->
 
 Abych si je všechny vyzkoušel a otestoval, rozhodl jsem se napsat jednoduchou aplikaci, využívající aktuální technologie a postupy ze světa ASP.NET Web Forms. Aplikace sama je vcelku triviální, je to webový seznam kontaktů, využívající dvě tabulky v databázi. Jednoduchou aplikaci jsem zvolil záměrně, abych se nemusel příliš zabývat tím, co aplikace reálně dělá, ale mohl se soustředit na technologie, použité pro její vývoj.
 

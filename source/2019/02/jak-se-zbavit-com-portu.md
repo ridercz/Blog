@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak se zbavit neaktivních COM portů? -->
 <!-- dcterms:abstract = Pokud si taky rádi hrajete s elektronikou, Arduinem a podobnými radostmi, patrně máte na svém počítači přehršel neaktivních sériových portů (COM portů) s čísly narůstajícími do pozoruhodné velikosti. Dám vám návod, jak od nich váš systém vyčistit. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190226-jak-se-zbavit-com-portu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190226-jak-se-zbavit-com-portu.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20181115-honeyesp.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2018/20181115-honeyesp.jpg -->
 <!-- x4w:category = Bastlení -->
 <!-- x4w:category = Tipy, triky -->
 <!-- dcterms:date = 2019-02-26 -->

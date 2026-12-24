@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-04-08T00:43:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130408-zivy-prenos-z-akce-30-let-osobnich-pocitacu-v-ceskoslovensku.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130408-zivy-prenos-z-akce-30-let-osobnich-pocitacu-v-ceskoslovensku.png -->
 
 Jak jsem již anoncoval prostřednictvím [GeekCore](http://www.geekcore.cz/), dnes se koná akce **30 let osobních počítačů v Československu**, podrobnější informace o které najdete na [www.30letpc.cz](http://www.30letpc.cz). 
 

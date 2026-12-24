@@ -1,8 +1,8 @@
 <!-- dcterms:title = Co všechno s sebou prosím tě pořád taháš? -->
 <!-- dcterms:abstract = Otázku zmíněnou v titulku dostávám docela často. A je pravda, že za léta častého cestování jsem sadu věcí, které s sebou pravidelně nosím, vyladil k dokonalosti. K přežití v divočině by mi asi mnoho platná nebyla, ale jako kvalitně domestikovaný valach se divočině spíš vyhýbám. Problematické situace, jejichž výskyt je u mne pravděpodobný, jsou poněkud... civilizovanějšího charakteru. Takže potřebuju spíš ten správný druh USB kabelu než křesadlo na nouzové rozdělání ohně. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200107-edc.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200107-edc.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200107-edc.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200107-edc.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Tipy, triky -->

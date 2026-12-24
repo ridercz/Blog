@@ -3,7 +3,7 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2020-01-08 -->
-<!-- x4w:pictureUrl = /perex-pictures/20200108-spoonslaves.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200108-spoonslaves.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2020/01/spoonslaves -->

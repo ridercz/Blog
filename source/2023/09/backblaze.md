@@ -1,7 +1,7 @@
 <!-- dcterms:title = Backblaze zdražuje: poslední šance předplatného za starou cenu -->
 <!-- dcterms:abstract = Moje oblíbená služba Backblaze bude od 3. října zdražovat. I tak zůstane velice výhodnou službou, ale nyní máte poslední šanci na nákup předplatného za starou cenu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230925-backblaze.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230925-backblaze.jpg -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-backblaze.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

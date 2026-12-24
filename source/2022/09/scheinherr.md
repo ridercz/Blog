@@ -1,8 +1,8 @@
 <!-- dcterms:title = Dvojí metr vládců pražského magistrátu aneb kážou vodu, pijou víno -->
 <!-- dcterms:abstract = Je to jenom pár dnů, co Twitterem prolétl obrázek auta primátora v očekávání Svobody, nešikovně zaparkovaného před přechodem. Uvidíme, zda fotografie podobně zaparkovaného služebáku náměstka proti dopravě způsobí stejné morální pohoršení v řadách odpůrců lidí v autech. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20220912-scheinherr.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20220912-scheinherr.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220912-scheinherr.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220912-scheinherr.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Politika -->

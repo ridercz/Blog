@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-24T21:32:46+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 130 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100608-altairis-mail-toolkit-mailovani-z-webovych-aplikaci-snadno-a-korektne.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100608-altairis-mail-toolkit-mailovani-z-webovych-aplikaci-snadno-a-korektne.png -->
 
 Abyste se mezi svátky nenudili, vydal jsem novou verzi své knihovny **Altairis Mail Toolkit** a aktualizované zdrojové kódy portálu **GeekCore**.
 

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-29T11:30:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111229-o-cem-byste-se-chteli-dozvedet-vice-na-pristim-techedu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111229-o-cem-byste-se-chteli-dozvedet-vice-na-pristim-techedu.png -->
 
 Na jaře 2012 se – jako každý rok – bude v Praze konat TechEd 2012. A pokud se nestane nic mimořádného, budu na něm – jako každý rok – mít svou obvyklou dávku přednášek. Teď rozmýšlím, o čem bych tam měl hovořit.
 

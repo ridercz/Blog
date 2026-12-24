@@ -1,10 +1,10 @@
 <!-- dcterms:title = Rok šelmy -->
 <!-- dcterms:abstract = Mé nejmladší vlčandě Šelmíře je právě dnes jeden rok. Jaké to je, po letech zase žít s jakovlčím štěnětem? -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20191130-rok-selmy.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191130-rok-selmy.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20191130-rok-selmy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191130-rok-selmy.jpg -->
 <!-- x4w:category = Vlci -->
 <!-- dcterms:date = 2019-11-30 -->
 

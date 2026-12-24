@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-09-24T14:41:41+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110924-novinky-ve-windows-8-a-iis-8-pro-webove-vyvojare.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110924-novinky-ve-windows-8-a-iis-8-pro-webove-vyvojare.png -->
 
 Minulý týden byla na konferenci Build uvedena první testovací verze Windows 8. Většina dosavadních zpráv se zaměřila na nové Metro UI a rozličné kontroverze, které budou Windows 8 provázet. Já se s vámi chci podělit o první dojmy z hlediska vyvojáře webových aplikací.
 

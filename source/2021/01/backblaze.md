@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-backblaze.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210106-backblaze.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210106-backblaze.jpg -->
 <!-- x4w:coverCredits = Backblaze.com -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2021-01-06 -->

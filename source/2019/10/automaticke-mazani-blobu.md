@@ -1,10 +1,10 @@
 <!-- dcterms:title = Automatické mazání blobů v Azure Storage -->
 <!-- dcterms:abstract = Pokud používáte Azure Storage pro zálohy a podobné účely, možná se vám bude hodit Lifecycle Management - možnost bloby podle určitých pravidel přesouvat, mazat nebo jinak šikanovat. Ukážu vám, jak tuto funkci využít. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20191017-automaticke-mazani-blobu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191017-automaticke-mazani-blobu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20191017-automaticke-mazani-blobu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191017-automaticke-mazani-blobu.jpg -->
 <!-- x4w:coverCredits = Andrew Stawarz via Flickr, CC BY-SA 2.0 -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2019-10-17 -->

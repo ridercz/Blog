@@ -1,9 +1,9 @@
 <!-- dcterms:title = Nervy -->
 <!-- dcterms:abstract = Na Twitteru teď běží "co byste vzkázali sami sobě když vám bylo dvacet, ve třech slovech". Upřímně, stručnost mi nikdy nešla. Napadá mě jenom "buy Bitcoin" a na to mi ještě jedno slovo zbylo. A to zatím nejzásadnější poznání, k němuž jsem ve věku od dvaceti do současných dvaačtyřiceti dospěl, se do třech slov nevejde. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210714-nervy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210714-nervy.jpg -->
 <!-- x4w:coverCredits = Konstantinos Papadopoulos via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20210714-nervy.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210714-nervy.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Koně -->

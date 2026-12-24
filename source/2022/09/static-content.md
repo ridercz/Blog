@@ -1,8 +1,8 @@
 <!-- dcterms:title = Skoro statický obsah: Od konkrétní aplikace k univerzální komponentě -->
 <!-- dcterms:abstract = Skoro každá webová aplikace má nějaký skoro statický obsah. Obsah, který sice není měněn zcela pravidelně a nejde o její hlavní úkol, ale přesto je dobré mít možnost ho editovat jinak než zásahem do zdrojáku. Různé pomocné texty jako podmínky použití, kontakty a podobně. V osmidílném seriálu jsem vám ukázal, jak lze specifické řešení pro jednu aplikaci přeměnit v univerzální komponentu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20220926-static-content.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20220926-static-content.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220926-static-content.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220926-static-content.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

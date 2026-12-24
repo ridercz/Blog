@@ -3,7 +3,7 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2025-09-29 -->
-<!-- x4w:pictureUrl = /perex-pictures/20250929-ssc.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20250929-ssc.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2025/10/ssc -->

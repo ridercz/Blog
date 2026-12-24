@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-01-06T03:29:57+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120106-pozvanka-na-seminar-o-elektronickych-podpisech.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120106-pozvanka-na-seminar-o-elektronickych-podpisech.png -->
 
 Kryptografie a elektronické podpisy jsou jedno z témat, o kterých má většina lidí spíše představy než znalosti. Tak dlouho jsem se setkával s neumětelskými a problematickými implementaci, až jsem se rozhodl jako službu lidstvu na toto téma vytvořit seminář. Bude se konat 31. ledna až 1. února 2012 v Praze a tímto vás na něj zvu.
 

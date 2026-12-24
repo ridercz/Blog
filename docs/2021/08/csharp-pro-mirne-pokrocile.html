@@ -19,14 +19,14 @@
     <meta name="twitter:site" content="@ridercz" />
     <meta name="twitter:title" content="Nový seriál na Z-TECHU: C# pro mírně pokročilé" />
     <meta name="twitter:description" content="C# je univerzální imperativní procedurální objektový reflexivní staticky typovaný jazyk s unifikovaným systémem typů. To vám teoreticky říká vše, co o něm potřebujete vědět. Ale co to znamená? A je to po dvaceti letech vývoje vlastně ještě vůbec pravda? Dneškem začínáme na kanále Z-TECH nový seriál o C# pro mírně pokročilé, kde si postupně ukážeme vývoj pokročilejších konstrukcí a možnosti současné verze C# 9.0 (a trochu i těch budoucích)." />
-    <meta name="twitter:image" content="https://www.altair.blog/cover-pictures/20200512-taghelpers.png" />
+    <meta name="twitter:image" content="https://www.altair.blog/content/images/preview-1200.jpg" />
     <meta property="article:published_time" content="2021-08-19" />
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="ALTAIR.blog" />
     <meta name="author" content="Michal Altair Valášek" />
     <meta name="title" property="og:title" content="Nový seriál na Z-TECHU: C# pro mírně pokročilé" />
     <meta name="description" property="og:description" content="C# je univerzální imperativní procedurální objektový reflexivní staticky typovaný jazyk s unifikovaným systémem typů. To vám teoreticky říká vše, co o něm potřebujete vědět. Ale co to znamená? A je to po dvaceti letech vývoje vlastně ještě vůbec pravda? Dneškem začínáme na kanále Z-TECH nový seriál o C# pro mírně pokročilé, kde si postupně ukážeme vývoj pokročilejších konstrukcí a možnosti současné verze C# 9.0 (a trochu i těch budoucích)." />
-    <meta name="image" property="og:image" content="https://www.altair.blog/cover-pictures/20200512-taghelpers.png" />
+    <meta name="image" property="og:image" content="https://www.altair.blog/content/images/preview-1200.jpg" />
     <meta property="og:locale" content="cs_CZ" />
     <meta property="og:url" content="https://www.altair.blog/2021/08/csharp-pro-mirne-pokrocile" />
     <script>
@@ -46,7 +46,7 @@
     <meta name="robots" content="index, follow" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.4.0/styles/default.min.css" integrity="sha512-hasIneQUHlh06VNBe7f6ZcHmeRTLIaQWFd43YriJ0UND19bvYRauxthDg8E4eVNPm9bRUhr5JGeqH7FRFXQu5g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   </head>
-  <body class="hascover" style="background-image: url(/cover-pictures/20200512-taghelpers.png)">
+  <body>
     <header>
       <div>
         <a href="/">
@@ -136,26 +136,30 @@
         </div>
       </aside>
       <section class="article-text">
-        <p>C# je univerzální imperativní procedurální objektový reflexivní staticky typovaný jazyk s unifikovaným systémem typů. To vám teoreticky říká vše, co o něm potřebujete vědět. Ale co to znamená? A je to po dvaceti letech vývoje vlastně ještě vůbec pravda?</p>
+        <!-- x4w:coverUrl = /cover-pictures/2020/20200512-taghelpers.png>
+C# je univerzální imperativní procedurální objektový reflexivní staticky typovaný jazyk s unifikovaným systémem typů. To vám teoreticky říká vše, co o něm potřebujete vědět. Ale co to znamená? A je to po dvaceti letech vývoje vlastně ještě vůbec pravda?
+
 <div style="position:relative;padding-top:56.25%;">
   <iframe src="https://www.youtube-nocookie.com/embed/IjmnNzkfdkY" frameborder="0" allowfullscreen allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
 </div>
-<p>Dnešní C# (verze 9.0) je univerzální multiparadigmatický jazyk, který se od svých počátků výrazně změnil. Když začnu psát kód plný lambda expression a pattern matchingu, značná část C# programátorů na mne nevěřícně zírá. Vypadá to jako když se splaší psací stroj a nevěří, že se to byť jenom zkompiluje, natož aby to něco dělalo.</p>
-<p>Proto jsem se rozhodl udělat seriál o C# pro mírně pokročilé. Jeho cílovou skupinou jsou lidé, kteří v C# programují, ale delší dobu neměli čas se mu nějak systematicky věnovat. Jednotlivé díly popisují, co do C# postupně přibývalo a jak se rozšiřují naše možnosti. Předpokládám, že mnoho z toho, o čem budu mluvit, již znáte, ale že můj výklad vás přesto naučí něco nového a umožní vám vaše znalosti uvést do kontextu a téma hlouběji pochopit.</p>
-<blockquote>
-<p><strong>Pokud jste začátečníci a chcete se naučit C#</strong>, toto nejsou videa pro vás. Ale můžete se podívat na <a href="https://bit.ly/ZakladyCs">seriál Petra Voborníka</a>, který je určen právě pro začátečníky a vykládá C# od základů.</p>
-</blockquote>
-<p>Dnes jsem zveřejnil <a href="https://youtu.be/IjmnNzkfdkY">úvodní díl</a>, další budou následovat každý čtvrtek v týdenních intervalech:</p>
-<ol>
-<li><strong>Generické typy</strong> se objevily už v C# 2.0, ale od té doby se dále rozvinuly. Řeč bude i o generických constraintech a jejich využítí.</li>
-<li><strong>Od delegátů od lambda expressions a LINQ</strong> je demo, které předvádím skoro na každém svém školení. Snažím se z &quot;lambda expressions&quot; strhnout závoj tajemna a ukázat, jak se vlastně vyvinuli a co je vlastně ten slavný LINQ.</li>
-<li><strong>Vlastnosti vlastností</strong> jsou oblast, ve které se C# za léta hodně změnilo a zjednodušilo, přibyla spousta syntaktického cukru.</li>
-<li><strong>Rozšiřitelnost tříd</strong> pomocí dědičnosti je základní vlastnost všech objektově orientovaných jazyků. C# ale umí i jiné věci, parciální metody a extension metody.</li>
-<li><strong>Miliardová chyba jménem null</strong> se bude věnovat hodnotě <code>null</code>. Povíme si o hodnotových a referenčních typech, speciálních operátorech pro práci s <code>null</code> a o tom, jak se současný C# snaží vyvarovat nepopulární <code>NullReferenceException</code> za běhu.</li>
-<li><strong>Argumenty metod</strong> za dvacet let existence doznaly značných vylepšení. Od pojmenovaných a volitelných argumentů přes caller info atributy po discards a readonly references.</li>
-<li><strong>Formátování řetězců</strong> je zajímavé a podceňované téma, od jednoduchého escapingu po stringovou interpolaci, s přesahem do internacionalizace a významu rozhraní <code>IFormattable</code>.</li>
-</ol>
-<p><strong>Všechny díly</strong> postupně najdete v <a href="https://www.youtube.com/playlist?list=PLFZurxJN0pMZQ7fGjEiAN0EE9fP6XxjzM">tomto playlistu</a>.</p>
+
+Dnešní C# (verze 9.0) je univerzální multiparadigmatický jazyk, který se od svých počátků výrazně změnil. Když začnu psát kód plný lambda expression a pattern matchingu, značná část C# programátorů na mne nevěřícně zírá. Vypadá to jako když se splaší psací stroj a nevěří, že se to byť jenom zkompiluje, natož aby to něco dělalo.
+
+Proto jsem se rozhodl udělat seriál o C# pro mírně pokročilé. Jeho cílovou skupinou jsou lidé, kteří v C# programují, ale delší dobu neměli čas se mu nějak systematicky věnovat. Jednotlivé díly popisují, co do C# postupně přibývalo a jak se rozšiřují naše možnosti. Předpokládám, že mnoho z toho, o čem budu mluvit, již znáte, ale že můj výklad vás přesto naučí něco nového a umožní vám vaše znalosti uvést do kontextu a téma hlouběji pochopit.
+
+> **Pokud jste začátečníci a chcete se naučit C#**, toto nejsou videa pro vás. Ale můžete se podívat na [seriál Petra Voborníka](https://bit.ly/ZakladyCs), který je určen právě pro začátečníky a vykládá C# od základů.
+
+Dnes jsem zveřejnil [úvodní díl](https://youtu.be/IjmnNzkfdkY), další budou následovat každý čtvrtek v týdenních intervalech:
+
+1. **Generické typy** se objevily už v C# 2.0, ale od té doby se dále rozvinuly. Řeč bude i o generických constraintech a jejich využítí.
+1. **Od delegátů od lambda expressions a LINQ** je demo, které předvádím skoro na každém svém školení. Snažím se z "lambda expressions" strhnout závoj tajemna a ukázat, jak se vlastně vyvinuli a co je vlastně ten slavný LINQ.
+1. **Vlastnosti vlastností** jsou oblast, ve které se C# za léta hodně změnilo a zjednodušilo, přibyla spousta syntaktického cukru.
+1. **Rozšiřitelnost tříd** pomocí dědičnosti je základní vlastnost všech objektově orientovaných jazyků. C# ale umí i jiné věci, parciální metody a extension metody.
+1. **Miliardová chyba jménem null** se bude věnovat hodnotě `null`. Povíme si o hodnotových a referenčních typech, speciálních operátorech pro práci s `null` a o tom, jak se současný C# snaží vyvarovat nepopulární `NullReferenceException` za běhu.
+1. **Argumenty metod** za dvacet let existence doznaly značných vylepšení. Od pojmenovaných a volitelných argumentů přes caller info atributy po discards a readonly references.
+1. **Formátování řetězců** je zajímavé a podceňované téma, od jednoduchého escapingu po stringovou interpolaci, s přesahem do internacionalizace a významu rozhraní `IFormattable`.
+
+**Všechny díly** postupně najdete v [tomto playlistu](https://www.youtube.com/playlist?list=PLFZurxJN0pMZQ7fGjEiAN0EE9fP6XxjzM). 
 
       </section>
       <section class="issues">

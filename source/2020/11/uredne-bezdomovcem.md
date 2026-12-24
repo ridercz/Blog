@@ -1,9 +1,9 @@
 <!-- dcterms:title = Úředně bezdomovcem po devíti letech: aktualizace článku -->
 <!-- dcterms:abstract = V listopadu 2011 jsem napsal a na svém blogu vydal článek "Úředně bezdomovcem: Trvalé bydliště, proč ho mít a proč ne". Je to asi nejčtenější článek na mém blogu, na mnoha místech odkazovaný a mnohokrát citovaný. Za těch devět let se situace mírně změnila. Vydávám tedy jeho aktualizovanou verzi, odpovídající stavu v roce 2020. -->
-<!-- x4w:pictureUrl = /perex-pictures/20201125-uredne-bezdomovcem.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201125-uredne-bezdomovcem.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20201125-uredne-bezdomovcem.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20201125-uredne-bezdomovcem.jpg -->
 <!-- x4w:coverCredits = Nick Fewings via Unsplash -->
 <!-- x4w:category = Lidé a jiná zvěř -->
 <!-- x4w:category = Politika -->

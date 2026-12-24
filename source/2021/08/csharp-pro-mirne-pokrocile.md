@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-csharp.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20200512-taghelpers.png-->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200512-taghelpers.png>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

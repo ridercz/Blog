@@ -1,8 +1,8 @@
 <!-- dcterms:title = Globální ošetřování (a logování) chyb v ASP.NET aplikacích -->
 <!-- dcterms:abstract = Aplikace obsahují chyby a nelze se tomu vyhnout. Nicméně pokud už chyba nastala, je třeba zařídit dvě věci: nějakým přiměřeným způsobem o ní informovat uživatele a nějakým přiměřeným způsobem o ní zaznamenat data pro programátora. Ukážeme si, jak tyto dvě věci realizovat v aktuální verzi ASP.NET Core. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200211-chyby.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200211-chyby.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200211-chyby.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200211-chyby.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

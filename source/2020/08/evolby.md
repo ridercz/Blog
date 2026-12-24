@@ -1,7 +1,7 @@
 <!-- dcterms:title = Šálivý půvab elektronických voleb -->
 <!-- dcterms:abstract = Ještě jednou o elektronických volbách. Poněkud stručněji a aktuálněji. Nedokážeme vytvořit distanční systém, který by měl vlastnosti toho současného papírového. Pokud bychom měli zavádět elektronické nebo korespondenční hlasování, nejedná se o technikálii, ale o změnu principiální, měnící parametry voleb. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20200811-evolby.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200811-evolby.jpg -->
 <!-- x4w:pictureCredits = Element5 Digital via unsplash.com -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

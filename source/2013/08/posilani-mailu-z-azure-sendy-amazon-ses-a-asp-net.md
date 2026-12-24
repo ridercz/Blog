@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-08-19T03:59:14+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130819-posilani-mailu-z-azure-sendy-amazon-ses-a-asp-net.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130819-posilani-mailu-z-azure-sendy-amazon-ses-a-asp-net.png -->
 
 Snažím se své nové projekty spouštět ve Windows Azure. Jednou z velkých bolestí nicméně zůstává velmi problematické posílání mailů z Azure Web Sites. Pro jednotlivé transakční maily jsem si řešení už napsal, ale ani to nestačí na odesílání tisíců nebo desetitisíců zpráv. Nicméně, našel jsem řešení.
 

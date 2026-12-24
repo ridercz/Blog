@@ -1,8 +1,8 @@
 <!-- dcterms:title = Informace k workshopu Nebojte se páječky na Make More MB -->
 <!-- dcterms:abstract = V týdnu jsem se jako lektor zúčastnil workshopu o pájení na akci Make More v Mladé Boleslavi. Účastníkům jsem slíbil, že napíšu článek o doporučeném vybavení a kde ho sehnat a svůj slib tímto plním. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210924-nebojte-se-pajecky.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20210924-nebojte-se-pajecky.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210924-nebojte-se-pajecky.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210924-nebojte-se-pajecky.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-11-05T14:41:41+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111105-chcete-vedet-na-co-se-pripravit-v-roce-2012-prijdte-na-devcon-2011.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111105-chcete-vedet-na-co-se-pripravit-v-roce-2012-prijdte-na-devcon-2011.png -->
 
 Na příští rok chystá Microsoft smršť novinek pro vývojáře. Novou verzi Visual Studia, .NET Frameworku, SQL Serveru… Gopas a Microsoft pro vás připravili jednodenní konferenci, na které vás seznámíme s novinkami. Akce nese poetický název **DevCon TechEd 2011**, asi aby se hodně pletla s *TechEd DevConem* před půl rokem. Já navrhoval DevNext, ale neujalo se to :-(. Bude se konat v **CineStar na Černém Mostě**, a to **1. prosince 2011**). Přednášející jsou vesměs známé firmy a kompletní seznam najdete na stránkách [www.devcon.teched.cz](http://www.devcon.teched.cz). 
 

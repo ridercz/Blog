@@ -1,8 +1,8 @@
 <!-- dcterms:title = DATALIST - zapomenutý HTML5 element -->
 <!-- dcterms:abstract = Součástí HTML5 je element datalist. Těší se široké podpoře v prohlížečích a jednoduše řeší typický UX problém. Přesto se s ním na webu setkáte jenom zřídka. Kromě vysvětlení k čemu je dobrý jsem pro vás připravil i užitečný tag helper. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200516-datalist.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200516-datalist.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200516-datalist.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200516-datalist.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

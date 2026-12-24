@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-28T21:45:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111228-ochrana-pred-vymazanim-formulare-pomoci-local-storage.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111228-ochrana-pred-vymazanim-formulare-pomoci-local-storage.png -->
 
 Kolikrát už se vám stalo, že jste začali psát nějaký dlouhý text a pak třeba omlem zmáčknuli Refresh, zavřeli okno nebo vám po odeslání aplikace zahlásila "vaše session vypršela, zkuste to znovu"? Existuje jednoduché a elegantní řešení, jak tento problém řešit, pomocí DOM Storage (Local Storage).
 

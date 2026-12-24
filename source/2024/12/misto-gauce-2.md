@@ -4,7 +4,7 @@
 <!-- dcterms:date = 2024-12-24 -->
 <!-- x4w:category = BDSM -->
 <!-- x4w:pictureCredits = Keith Tanner on Unsplash -->
-<!-- x4w:pictureUrl = /perex-pictures/20241224-misto-gauce-2.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2024/20241224-misto-gauce-2.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2024/12/misto-gauce-2 -->

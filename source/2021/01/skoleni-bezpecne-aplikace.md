@@ -1,9 +1,9 @@
 <!-- dcterms:title = Pozvánka na odpolední školení Bezpečné aplikace v .NET -->
 <!-- dcterms:abstract = Kybernetická bezpečnost je s ohledem na přesun mnoha aktivit do online prostoru čím dál důležitější. Napsal jsem o jejím stavu mnoho kritických článků a snažím se též přiložit ruku k dílu. Zvu vás na nově aktualizované komplexní školení týkající se bezpečnosti webových aplikací v .NET. Toto školení je určeno jak programátorům, kteří webové aplikace vytvářejí, tak IT profesionálům, kteří se starají o infrastrukturu na níž běží. Při zabezpečení totiž musejí obě skupiny spolupracovat a rozhodně není na škodu, aby jedna strana věděla, co dělá druhá. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200716-odpoledni-skoleni.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200716-odpoledni-skoleni.jpg -->
 <!-- x4w:coverCredits = Charles Deluvio via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200329-dalsi-plany.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200329-dalsi-plany.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

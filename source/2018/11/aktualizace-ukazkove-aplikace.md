@@ -1,7 +1,7 @@
 <!-- dcterms:title = Aktualizace ukázkové aplikace ASKme -->
 <!-- dcterms:abstract = Nedávno jsem publikoval ukázkové aplikace pro technologii ASP.NET Razor Pages. Dnes jsem aplikaci ASKme aktualizoval tak, že má i variantu napsanou v ASP.NET MVC Core. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181024-ukazkove-aplikace.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181024-ukazkove-aplikace.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

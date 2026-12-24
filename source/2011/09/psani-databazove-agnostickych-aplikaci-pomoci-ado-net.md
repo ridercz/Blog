@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-09-13T02:24:44+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110913-psani-databazove-agnostickych-aplikaci-pomoci-ado-net.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110913-psani-databazove-agnostickych-aplikaci-pomoci-ado-net.png -->
 
 Většina aplikací potřebuje ke štěstí nějakou databázi. Někdy si můžeme svobodně vybrat, jaký typ databázového stroje budeme používat, jindy ne. Pro ASP.NET aplikace se nejčastěji využívá Microsoft SQL Server, ale pokud má firma větší zkušenosti třeba s Oraclem, může ho chtít využít. Nebo naopak, pokud bude daná aplikace malá, může se vyplatit místo "velkého" SQL Serveru použít "malý" SQL Compact, o kterém tady byla řeč nedávno. A nádavkem mít možnost přejí  zase na ten "velký" ve chvíli, kdy aplikace přestane být malou. Takovéhle otázky musíte často řešit ve chvíli, kdy jako independent software vendor píšete aplikaci nebo komponentu, která by měla být pokud možno univerzální a vyhovovat co nejširší škále zákazníků. Vaším cílem je napsat aplikaci, která bude fungovat s jakoukoliv databází, kterou bude mít k dispozici. Můžeme o ní říct, že je **databázově agnostická**.
 

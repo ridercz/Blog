@@ -3,7 +3,7 @@
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2020-01-17 -->
-<!-- x4w:pictureUrl = /perex-pictures/20200117-raspitv.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200117-raspitv.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.prusaprinters.org/prints/17844-case-for-raspberry-pi-zero-tv-hat -->

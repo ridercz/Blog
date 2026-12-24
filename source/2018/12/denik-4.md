@@ -2,7 +2,7 @@
 <!-- dcterms:abstract = Jarmila se dala do vyprávění rodinné historie. Její matka se na statek dostala jako děvečka pro všechno. Jenomže krátce potom si panímáma srazila vaz na těch příkrých schodech na půdu. A necelý rok potom byla svatba, na kterou se nevěsta navíc dostavila s pořádným bubnem. -->
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181217-denik-4.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181217-denik-4.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Steven Depolo via Flickr, CC BY -->

@@ -1,9 +1,9 @@
 <!-- dcterms:title = Vláda zbabělců a fachidiotů -->
 <!-- dcterms:abstract = V českém veřejném diskursu jsme zvyklí na ledacos. Ovšem prohlášení náměstka ministra zdravotnictví Prymuly, který nás vyzývá k návratu ke klanovým společenstvím, je šílené v takové míře, že vzbudilo podiv i u nás. Lidé prý mají do budoucna žít v menších komunitách, že se budou stýkat tři rodiny a "další komunikace moc nebude". Dokud se nevzdáme havlovského mýtu "nepolitické politiky", lepší to nebude. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200511-fachidioti.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200511-fachidioti.jpg -->
 <!-- x4w:coverCredits = Alexandra Lee (@alex_hy) via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200511-fachidioti.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200511-fachidioti.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Politika -->

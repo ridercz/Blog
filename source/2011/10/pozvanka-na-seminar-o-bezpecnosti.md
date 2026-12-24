@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-10-11T19:14:34+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111011-pozvanka-na-seminar-o-bezpecnosti.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111011-pozvanka-na-seminar-o-bezpecnosti.png -->
 
 Institute for International Research letos pořádá devátý ročník [konference o eGovernmentu](http://www.konference.cz/akce/detail-2382-eGovernment-2011/). Jeho součástí je i několik seminářů, včetně jednoho, který se týká bezpečnosti – a to nejenom v eGovernmentu.
 

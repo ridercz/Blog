@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-02-21T01:09:45+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120221-geekcore-nova-verze-a-zdrojaky-ke-stazeni.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120221-geekcore-nova-verze-a-zdrojaky-ke-stazeni.png -->
 
 Znáte tu situaci, kdy uživateli přehledně vysvětlíte, že jeho feature request je sice rozumná, ale příliš náročná na implementaci a přes noc vymyslíte, jak to udělat? Tak to se mi přesně povedlo u [GeekCore](http://www.geekcore.cz/). Tak pečlivě jsem vysvětlil, proč nemůžu pozvánky na akce posílat jednou denně a ne každou zvlášť, až jsem to naprogramoval.
 

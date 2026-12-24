@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-02-21T22:40:54+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20170221-pozvanka-na-architecture-security-days.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20170221-pozvanka-na-architecture-security-days.jpg -->
 
 S Tomášem Hercegem jsme pro vás připravili dvoudenní akci, která bude věnována softwarové architektuře a bezpečnosti. Tato dvě témata jsme vybrali, protože jsou často podceňována s dosti spolu souvisejí.
 

@@ -1,10 +1,10 @@
 <!-- dcterms:title = Podepisování URL snadno a rychle -->
 <!-- dcterms:abstract = Pro jeden svůj projekt jsem potřeboval udělat řešení na podepisování URL, resp. parametrů v něm. Napsal jsem na to univerzální řešení, které se může hodit i vám. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190803-url-signer.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190803-url-signer.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190803-url-signer.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190803-url-signer.jpg -->
 <!-- x4w:category = Bezpečnost -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2019-08-03 -->

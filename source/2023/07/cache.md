@@ -1,8 +1,8 @@
 <!-- dcterms:title = Cacheování v .NET i HTTP -->
 <!-- dcterms:abstract = Dneškem končí dvanáctým dílem rozsáhlý seriál o cacheování v ASP.NET webových aplikacích a soudím, že se asi jedná o nejrozsáhlejší informační zdroj na toto téma v češtině. Co všechno potřebujete vědět o cacheování? -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230725-cache.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230725-cache.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230725-cache.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230725-cache.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

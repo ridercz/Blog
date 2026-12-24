@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-01-15T21:22:40+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120115-url-rewriting-modul-a-rewrite-maps.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120115-url-rewriting-modul-a-rewrite-maps.png -->
 
 Podobnou situaci jsme zažili asi všichni: je třeba přejít na jiný systém a migrovat data. Jenomže s novým systémem se často mění i adresy – URL, na kterých se obsah nachází. Pokud je nový systém hodně konfigurovatelný a nebo psaný na zakázku, dá se to vyřešit vcelku snadno, ale co když není, nebo co když má prostě nový systém úplně odlišnou logiku? 
 

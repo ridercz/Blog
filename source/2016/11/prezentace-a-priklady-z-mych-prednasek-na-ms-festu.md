@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2016-11-27T18:03:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20161127-prezentace-a-priklady-z-mych-prednasek-na-ms-festu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2016/20161127-prezentace-a-priklady-z-mych-prednasek-na-ms-festu.jpg -->
 
 Na pražském MS Festu jsem mluvil o kryptografii a fulltextovém vyhledávání v SQL Serveru. Bohužel z technických důvodů nebylo možné z těchto přednášek udělat záznamy, takže se musíte spokojit s prezentacemi a příklady.
 

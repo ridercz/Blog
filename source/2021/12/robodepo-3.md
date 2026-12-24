@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak zastavit robotické depo Zásilkovny: Bezpečnost -->
 <!-- dcterms:abstract = Časté dotazy ke stop tlačítku pro robotické depo Zásilkovny směřovaly k tomu, proč se používá Wi-Fi a ne nějaký jiný (bezpečnější) komunikační kanál. To se dozvíte v tomto videu, stejně jako jak jsem se rozhodl komunikaci zabezpečit i přesto, že na ESP8266 je obtížné naimplementovat správnou podporu HTTPS. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211202-robodepo-3.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211202-robodepo-3.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211202-robodepo-3.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211202-robodepo-3.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = Bezpečnost -->

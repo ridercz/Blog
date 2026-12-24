@@ -1,8 +1,8 @@
 <!-- dcterms:title = Hierarchická a geografická data v SQL Serveru a Entity Frameworku -->
 <!-- dcterms:abstract = Na akci WUG Dev Day jsem měl přednášku o hierarchických a geografických datových typech v Microsoft SQL Serveru. Nabízím ke stažení materiály z této přednášky a zároveň odkazy na související videa. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20250228-hierarchyid-spatial.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20250228-hierarchyid-spatial.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20250228-hierarchyid-spatial.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2025/20250228-hierarchyid-spatial.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-12-26T19:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20171226-altairis-tag-helpers-pro-asp-net-core-razor-pages-a-asp-net-mvc-core.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20171226-altairis-tag-helpers-pro-asp-net-core-razor-pages-a-asp-net-mvc-core.png -->
 
 Jako poněkud opožděný vánoční dárek jsem zveřejnil sadu užitečných tag helperů pro ASP.NET Core Razor Pages a ASP.NET MVC Core. Je to sada drobných ale užitečných tag helperů, které přidávají nové pseudo-HTML elementy nebo atributy do Razor souborů. Mohou se vám hodit v praxi, případně jako inspirace pro tvorbu vlastních. Pokud vytvoříte nějaké další užitečné, budu rád pokud mi pošlete pull request.
 

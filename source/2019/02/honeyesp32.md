@@ -1,11 +1,11 @@
 <!-- dcterms:title = Novinky v projektu HoneyESP: Podpora ESP32 a nepotřebujete SD kartu -->
 <!-- dcterms:abstract = Před časem jsem zde na blogu představil projekt HoneyESP - falešné AP pro sociálně inženýrské útoky za stovku. Od té doby jsem ho vylepšil. Obejde se bez SD karty a nově je podporován i na deskách s čipem ESP32, který je nástupcem ESP8266. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190228-honeyesp32.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190228-honeyesp32.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Product picture by Expressif Systems -->
-<!-- x4w:coverUrl = /cover-pictures/20190228-honeyesp32.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190228-honeyesp32.jpg -->
 <!-- x4w:coverCredits = Product picture by Expressif Systems -->
 <!-- x4w:category = Software -->
 <!-- x4w:category = Bezpečnost -->

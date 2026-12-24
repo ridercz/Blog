@@ -5,10 +5,10 @@
 <!-- x4w:category = Z-TECH -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-13 -->
-<!-- x4w:pictureUrl = /perex-pictures/20200103-screenly-shutdown.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200103-screenly-shutdown.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20200103-screenly-shutdown.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200103-screenly-shutdown.jpg -->
 <!-- x4w:coverCredits = Aleksandar Cvetanovic (@lemonzandtea) via Unsplash.com -->
 
 Ruská vláda blokuje weby, které označuje jako dezinformační; česká také, ale nemohou se shodnout na tom, které to jsou. Jak takovou cenzuru obejít? Ukážeme si hned tři způsoby, jaké vám mohou v podobných případech pomoci.

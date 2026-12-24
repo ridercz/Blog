@@ -1,8 +1,8 @@
 <!-- dcterms:title = 3D tisk ve všech barvách: duhový filament od značky C-Tech -->
 <!-- dcterms:abstract = Ten efekt zná každý majitel FDM 3D tiskárny. Když se mění barva filamentu, je nutné extruder vyčistit a teče z něj plast, který postupně mění barvu. Totéž se děje i při výrobě filamentů, když výrobní linka přechází z jedné barvy na druhou. Výsledkem jsou dvoubarevné cívky filamentu, kde jedna barva pomalu přechází v druhou. Značka C-Tech nabízí podobný "duhový" filament jako oficiální výrobek. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210108-duhove-pla.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20210108-duhove-pla.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210108-duhove-pla.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210108-duhove-pla.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->
@@ -21,7 +21,7 @@ V první řadě je změna barvy dosti pozvolná. Což znamená, že aby byla na 
 
 Typickým příkladem je tento [zásobník na tavné lepidlo](https://www.thingiverse.com/thing:2950646). Spotřebuje podle výpočtů PrusaSliceru 45 metrů filamentu o váze 134 gramů a jeho tisk trvá téměř jedenáct hodin. Přesto je změna barvy - ze zelené do brčálově modrozelené - velmi plynulá a decentní.
 
-![](/cover-pictures/20210108-duhove-pla.jpg)
+![](/cover-pictures/2021/20210108-duhove-pla.jpg)
 
 Mnohem více je změna vidět, pokud tisknete více stejných předmětů. Pro kamarádku jsem tiskl tento [dashboard](https://www.thingiverse.com/thing:3024359) pro deskovou hru Gloomhaven, což je zhruba podobně velký výtisk (51 m a 152 g filamentu, doba tisku 9:40 h). Na třech postupně tištěných kopiích je změna barvy vidět docela hezky. Na výtisku je vidět také to, že barva filamentu se (logicky) nemění zcela plynule, ale po změně následuje vždy delší sekce jedné stálé barvy.
 

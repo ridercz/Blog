@@ -1,10 +1,10 @@
 <!-- dcterms:title = Záznam z online přednášky Dvounohý kůň versus úřední šiml -->
 <!-- dcterms:abstract = Když popisuji své zážitky s úřady, lidi se mně často ptají, jestli na styk s nimi nedělám nějaké školení. Tak jsem se rozhodl jedno takové udělat, a to online. Lze ho chápat jako jemný úvod do sebeobrany prostřednictvím práva. Nejenom při styku s úřady či policií, ale třeba i ve sporu s obchodníkem při reklamaci nebo sousedem, kterému se nelíbí váš pes. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20201116-obcanka-1.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201116-obcanka-1.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20201116-obcanka-1.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20201116-obcanka-1.jpg -->
 <!-- x4w:coverCredits = Wesley Tingey via Unsplash.com -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = Politika -->

@@ -3,7 +3,7 @@
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2020-01-25 -->
-<!-- x4w:pictureUrl = /perex-pictures/20200125-tapo.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200125-tapo.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.prusaprinters.org/prints/18742-tp-link-tapo-c200-bracket -->

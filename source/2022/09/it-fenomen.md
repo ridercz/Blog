@@ -1,9 +1,9 @@
 <!-- dcterms:title = IT fenomény: který je váš oblíbený? -->
 <!-- dcterms:abstract = U počítačů jsem víc než třicet let. Tak snad mám morální právo o nich (a věcech kolem nich) rozumovat nejenom technicky. Pokud vás moje rozumování zajímá, můžete na kanálu Z-TECH najít moje videa z řady IT fenomén. A máte také možnost navrhnout, jaké fenomény by měly být předmětem dalších pokračování. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20220908-it-fenomen.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220908-it-fenomen.jpg -->
 <!-- x4w:coverCredits = Midjourney AI -->
-<!-- x4w:pictureUrl = /perex-pictures/20220908-it-fenomen.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220908-it-fenomen.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

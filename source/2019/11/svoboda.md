@@ -1,11 +1,11 @@
 <!-- dcterms:title = O svobodě se nemluví -->
 <!-- dcterms:abstract = Třicet let od Velké Listopadové Sametové Revoluce. Ne, nebojte se, nebudu vás oblažovat vzpomínkami na to, jak jsem na Národní třídě prožíval sedmnáctý listopad. Kdyby už jenom protože mi v té době bylo deset, prd jsem tomu rozuměl a bydlel jsem v Karlových Varech kde Národní ulici sice je, ale je to spíš nevýznamná ulička na periferii než třída. Bude řeč o tom, jak se z veřejného diskursu vytrácí slovo svoboda. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20191117-svoboda.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191117-svoboda.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Osajus Photography via Flickr, CC BY -->
-<!-- x4w:coverUrl = /cover-pictures/20190306-dopravni-experimenty-podruhe.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190306-dopravni-experimenty-podruhe.jpg -->
 <!-- x4w:coverCredits = Shayan Sanyal via Flickr, CC BY -->
 <!-- x4w:category = Politika -->
 <!-- dcterms:date = 2019-11-17 -->

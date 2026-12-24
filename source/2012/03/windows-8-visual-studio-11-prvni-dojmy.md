@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-03-03T10:52:46.623+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120303-windows-8-visual-studio-11-prvni-dojmy.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120303-windows-8-visual-studio-11-prvni-dojmy.png -->
 
 Nemohl jsem se dočkat a hned v první den jejich dostupnosti jsem nainstaloval **Windows 8 Consumer Preview** a **Visual Studio 11 Beta**. Pro jedince méně šílené sepisuji své zkušenosti s touto sestavou. Předesílám, že se nejedná o žádný rozsáhlý test, neměl jsem zatím čas to nějak zásadněji testovat, jde spíš o to, zda na Windows 8 fungují dosavadní programy.
 

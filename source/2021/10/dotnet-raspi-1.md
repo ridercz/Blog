@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-raspberry-pi.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211015-dotnet-raspi-1.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211015-dotnet-raspi-1.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = ASP.NET na Raspberry Pi -->

@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak nalepit samolepku -->
 <!-- dcterms:abstract = Dostali jste - třeba ode mne - samolepku vyřezanou z fólie a nevíte, jak ji správně nalepit? Pokud je z jednoho kusu, je to snadné. Ale co když jsou to třeba písmenka, nebo jiné složité tvary? Přináším jednoduchý návod, jak na to. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190315-samolepky.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190315-samolepky.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190315-samolepky.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190315-samolepky.jpg -->
 <!-- x4w:category = Bastlení -->
 <!-- dcterms:date = 2019-03-15 -->
 

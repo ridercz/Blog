@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-03-22T23:25:17+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140322-zaznam-ze-seminaru-pro-mlcici-vetsinu-a-tridenni-akce-pro-ni.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140322-zaznam-ze-seminaru-pro-mlcici-vetsinu-a-tridenni-akce-pro-ni.jpg -->
 
 Svět IT se mění a rozvíjí velice dynamicky. I když se omezím jenom na technologie související s ASP.NET webovým vývojem, významné novinky přicházejí každý týden. ASP.NET Identity, nový Entity Framework, nové MVC, nové Web Pages, novinky ve Windows Azure, nové všechno. Ani já s nimi nedokážu úplně držet krok, a to je to moje hlavní pracovní náplň.
 

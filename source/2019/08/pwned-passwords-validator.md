@@ -1,10 +1,10 @@
 <!-- dcterms:title = Pwned Passwords Validator pro ASP.NET Identity -->
 <!-- dcterms:abstract = Včera jsem v živém streamu napsal validátor hesel, který využívá databázi z HaveIBeenPwned.com. K dispozici je záznam streamu, mírně aktualizovaný kód a NuGet balíček. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190829-pwned-passwords-validator.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190829-pwned-passwords-validator.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190829-pwned-passwords-validator.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190829-pwned-passwords-validator.jpg -->
 <!-- x4w:category = Bezpečnost -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2019-08-29 -->

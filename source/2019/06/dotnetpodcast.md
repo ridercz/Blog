@@ -3,7 +3,7 @@
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-06-26 -->
-<!-- x4w:pictureUrl = /perex-pictures/20190626-dotnetpodcast.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190626-dotnetpodcast.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.dotnetpodcast.cz/episodes/ep49/ -->

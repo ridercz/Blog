@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2011-05-05T23:44:19.013+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110505-prednasky-a-priklady-z-techedu-ke-stazeni.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110505-prednasky-a-priklady-z-techedu-ke-stazeni.png -->
 
 Jako každý rok, i letos společnosti Gopas, Daquas a Microsoft pořádaly odbornou konference TechEd-DevCon. Konala se od 2. do 5. května 2011 v multikinu CineStar na Černém Mostě. A jako každý rok, I letos jsem tam měl několik (konkrétně sedm) přednášek. Nabízím vám ke stažení prezentace a příklady ze svých přednášek.
 

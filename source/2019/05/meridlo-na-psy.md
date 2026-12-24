@@ -4,8 +4,8 @@
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-05-01 -->
-<!-- x4w:coverUrl = /cover-pictures/20190501-meridlo-na-psy.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20190501-meridlo-na-psy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190501-meridlo-na-psy.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190501-meridlo-na-psy.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

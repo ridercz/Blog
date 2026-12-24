@@ -1,11 +1,11 @@
 <!-- dcterms:title = Dopravní experimenty podruhé: Soud jsem vyhrál, informace stále nemám -->
 <!-- dcterms:abstract = O dopravní experimenty vedení Prahy 7 se zajímám dlouhodobě. Nyní jsem po více než dvou letech vyhrál soudní spor a mám pravomocný rozsudek. Informace však stále chybí, protože magistrát rozsudek ignoruje. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190306-dopravni-experimenty-podruhe.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190306-dopravni-experimenty-podruhe.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Diego DeNicola via Flickr, CC BY-ND -->
-<!-- x4w:coverUrl = /cover-pictures/20190306-dopravni-experimenty-podruhe.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190306-dopravni-experimenty-podruhe.jpg -->
 <!-- x4w:coverCredits = Shayan Sanyal via Flickr, CC BY -->
 <!-- x4w:category = Politika -->
 <!-- dcterms:date = 2019-03-06 -->

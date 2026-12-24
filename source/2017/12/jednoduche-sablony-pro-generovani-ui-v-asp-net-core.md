@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-12-27T01:53:52.03+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20171227-jednoduche-sablony-pro-generovani-ui-v-asp-net-core.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20171227-jednoduche-sablony-pro-generovani-ui-v-asp-net-core.png -->
 
 Další z mých mezisvátkových open source projektů je sada šablon pro dynamické generování UI v ASP.NET Razor Pages a MVC Core. Jedná se o ideového nástupce mého NuGet balíčku [Altairis.Mvc.EditorTemplates](https://www.nuget.org/packages/Altairis.Mvc.EditorTemplates/), který jsem vytvořil pro ASP.NET MVC 5.
 

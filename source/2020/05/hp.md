@@ -1,8 +1,8 @@
 <!-- dcterms:title = DIY hotstamping: Znaky bradavických kolejí -->
 <!-- dcterms:abstract = Moje dcera Alex se zamilovala do světa Harryho Pottera - ostatně, stejně jako její rodiče. Hlásí se k havraspárské koleji, což jí sedí. Když doma začala chodit s ručně vyrobenou havraspárskou kravatou, rozhodl jsem se vyzkoušet techniku hot stampingu, pomocí níž lze na podklad přidat metalický efekt. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200508-hp.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200508-hp.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200508-hp.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200508-hp.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

@@ -1,8 +1,8 @@
 <!-- dcterms:title = ASP.NET Core na Linuxu: Jak získat výkonný cloudový server zdarma -->
 <!-- dcterms:abstract = Společnost Oracle nabízí zdarma ve svém cloudu server se čtyřmi jádry, 24 GB RAM a 200 GB disku. Jaký je v tom háček? Má ARM architekturu a běží na něm Linux. V novém seriálu vám ukážu, jak na takovém serveru bezpečně a odděleně od sebe hostovat více ASP.NET Core aplikací. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230118-oci-linux.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230118-oci-linux.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230118-oci-linux.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230118-oci-linux.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

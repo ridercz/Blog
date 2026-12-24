@@ -1,10 +1,10 @@
 <!-- dcterms:title = Nová verze Altairis Tag Helpers pro ASP.NET Core -->
 <!-- dcterms:abstract = Po delší době jsem vydal novou verzi 1.12 své knihovny Altairis Tag Helpers. Využívá nových vlastností platformy .NET a jazyka C# a nabízí nový EditorTagHelper. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220710-taghelpers.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220710-taghelpers.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220710-taghelpers.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220710-taghelpers.jpg -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2022-07-10 -->
 

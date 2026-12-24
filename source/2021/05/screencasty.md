@@ -1,8 +1,8 @@
 <!-- dcterms:title = Online školení zdarma: Screencasty pomocí programů Camtasia a OBS Studio (a anonce nového projektu) -->
 <!-- dcterms:abstract = Připravuji projekt nového technického YouTube kanálu a při té příležitosti dávám zdarma všem k dispozici elearningový kurz na programy OBS Studio a Camtasia. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210507-screencasty.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20210507-screencasty.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210507-screencasty.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210507-screencasty.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

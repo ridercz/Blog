@@ -1,9 +1,9 @@
 <!-- dcterms:title = Altairis.Services.DateProvider - jak na časové zóny a přílišnou přesnost času -->
 <!-- dcterms:abstract = Kolik je hodin? Stačí se zeptat na DateTime.Now nebo GETDATE(). Jenomže ne tak docela. Často potřebujeme řešit přesnost poskytnutého časového údaje anebo převody časových pásem. Proto jsem napsal knihovnu Altairis.Services.DateProvider, která uvedené problémy řeší. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200421-dateprovider.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200421-dateprovider.jpg -->
 <!-- x4w:coverCredits = Noor Younis via Unsplash -->
-<!-- x4w:pictureUrl = /perex-pictures/20200421-dateprovider.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200421-dateprovider.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

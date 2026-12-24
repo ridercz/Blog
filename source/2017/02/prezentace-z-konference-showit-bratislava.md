@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-02-22T09:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20170222-prezentace-z-konference-showit-bratislava.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20170222-prezentace-z-konference-showit-bratislava.png -->
 
 Před pár dny se konala v Bratislavě konference ShowIT, z níž vám nyní nabízím své prezentace.
 

@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-youtube.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190827-live-coding.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190827-live-coding.jpg -->
 <!-- x4w:category = Bastlení -->
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:date = 2019-09-21 -->

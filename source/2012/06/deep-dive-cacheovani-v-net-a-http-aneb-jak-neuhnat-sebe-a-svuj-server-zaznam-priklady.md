@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-06-22T02:57:46+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120622-deep-dive-cacheovani-v-net-a-http-aneb-jak-neuhnat-sebe-a-svuj-server-zaznam-priklady.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120622-deep-dive-cacheovani-v-net-a-http-aneb-jak-neuhnat-sebe-a-svuj-server-zaznam-priklady.png -->
 
 Včera se v Praze uskutečnila avizovaná přednáška o HTTP cacheování a jeho využití v .NET Frameworku. Přes značné technické obtíže, konkrétně z neznámých důvodů nefunkční mikrofon mého ThinkPadu, se podařilo uskutečnit záznam – audio jsem nahrát na digitální diktafon a pak to složil dohromady.
 

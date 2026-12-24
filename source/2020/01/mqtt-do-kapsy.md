@@ -1,8 +1,8 @@
 <!-- dcterms:title = MQTT server do kapsy: Mosquitto na Orange Pi Zero -->
 <!-- dcterms:abstract = Na IoT mi vadí hlavně to první písmenko - Internet. Nevidím důvod, proč by při budování "chytré domácnosti" měla vnitřní komunikace být závislá na externí internetové službě - a na připojení k Internetu vůbec. Základem pro komunikaci (nejen) IoT komponent je protokol MQTT. Rozhodl jsem si tedy postavit vlastní MQTT server na bázi Orange Pi Zero, miniaturního počítače s ARM. Přináším vám kompletní návod. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200120-mqtt-do-kapsy.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200120-mqtt-do-kapsy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200120-mqtt-do-kapsy.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200120-mqtt-do-kapsy.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

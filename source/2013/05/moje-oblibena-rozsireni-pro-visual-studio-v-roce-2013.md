@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-05-25T02:06:20+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130525-moje-oblibena-rozsireni-pro-visual-studio-v-roce-2013.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130525-moje-oblibena-rozsireni-pro-visual-studio-v-roce-2013.png -->
 
 Na [svém Ask.fm](http://ask.fm/ridercz) jsem byl tázán, jaké používám add-iny do Visual Studia. Původně jsem chtěl tazatele odkázat na svůj [starší článek na toto téma](http://www.aspnet.cz/articles/329-moje-oblibena-rozsireni-pro-visual-studio), ale pak jsem zjistil, že se od té doby seznam mých pluginů dost změnil. Něco přibylo a něco zmizelo, protože se to už stalo součásti Visual Studia. Zde je tedy můj současný seznam pro Visual Studio 2012.
 

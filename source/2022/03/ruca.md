@@ -4,7 +4,7 @@
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-14 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140417-https-uz-mate-tak-jeste-aby-vam-k-necemu-bylo.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140417-https-uz-mate-tak-jeste-aby-vam-k-necemu-bylo.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c7-67044790-psms7-89f31abb2c90bcf -->

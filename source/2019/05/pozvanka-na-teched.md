@@ -1,10 +1,10 @@
 <!-- dcterms:title = Pozvánka na moje přednášky na TechEdu 2019 -->
 <!-- dcterms:abstract = Jako každý rok, i letos budu mít na pražském TechEdu řadu přednášek. Počínaje tradiční vývojářskou keynote s přehledem věcí současných i budoucích a konče třeba tím, co by podle mne Windowsáci měli vědět o Linuxu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190503-pozvanka-na-teched.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190503-pozvanka-na-teched.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190503-pozvanka-na-teched.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190503-pozvanka-na-teched.jpg -->
 <!-- x4w:coverCredits = Gopas, a. s. -->
 <!-- x4w:category = Akce a události -->
 <!-- dcterms:date = 2019-05-03 -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-09-08T17:05:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20170804-budoucnost-asp-net.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20170804-budoucnost-asp-net.jpg -->
 
 Jak to v budoucnu bude s ASP.NET? Jak si poradit se stávajícími aplikacemi ve Web Forms a MVC 5? Je už .NET Core technologie dostatečně zralá na nasazení? To jsou otázky, které dostáváme docela často. Proto jsme se rozhodli uspořádat konferenci [Budoucnost ASP.NET](https://budoucnost.aspnet.cz/), kde na tyto otázky obecně odpovídáme.
 

@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2011-02-28T00:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110228-prezentace-a-priklady-z-prednasky-pro-wug.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110228-prezentace-a-priklady-z-prednasky-pro-wug.png -->
 
 Microsoft nedávno uvedl tři novinky, které osloví webové, ale ve dvou případech i newebové vývojáře. Dnes jsem o nich přednášel pro Windows User Group v Brně.
 

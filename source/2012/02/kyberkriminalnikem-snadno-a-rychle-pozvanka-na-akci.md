@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-02-23T01:36:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120223-kyberkriminalnikem-snadno-a-rychle-pozvanka-na-akci.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120223-kyberkriminalnikem-snadno-a-rychle-pozvanka-na-akci.jpg -->
 
 Seminář je cílen na pokročilejší uživatele bez speciálních znalostí. Cílem je poskytnout jim konkrétní a jednoduchý návod, jak mohou svůj život v kyberprostoru učinit bezpečnějším. Je vhodný zejména pro profesionály, pro které jsou důvěrná data - nebo data jejich klientů - zdrojem obživy: právníkům, účetním, daňovým poradcům... Také těm, kdo chtějí ochránit své důvěrné obchodní informace před záměrným útokem nebo jenom ztrátou paměťového média nebo notebooku. No a samozřejmě také kybernetickým zločincům, těm, kteří se jimi chtějí stát, nebo s nimi bojovat.   
 

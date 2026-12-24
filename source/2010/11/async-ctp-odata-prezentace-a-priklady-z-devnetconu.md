@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-11-25T14:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101125-async-ctp-odata-prezentace-a-priklady-z-devnetconu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101125-async-ctp-odata-prezentace-a-priklady-z-devnetconu.png -->
 
 Pokud jde všechno podle plánu, tak právě v tomto okamžiku začínám v Bratislavě svou přednášku o podzimních novinkách pro webové vývojáře. Jak jsem již [zaznamenal na TechEdu](http://www.aspnet.cz/articles/306-teched-europe-2010-den-nula), Microsoft nyní zbožně obrací zraky k nebesům. Nebo to možná není zbožnost, ale prostá snaha prosadit svou cloud computing platformu Windows Azure. Většina aktivit Microsoftu jde tedy tímto směrem a skutečných vývojářských novinek není právě mnoho. Nicméně dvě věci, které by nás na podzim zajímat mohly, jsem najít dokázal.
 

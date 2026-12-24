@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2017-10-10T00:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20171010-asp-net-core-2-0-platforma-kterou-chcete-pouzivat.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2017/20171010-asp-net-core-2-0-platforma-kterou-chcete-pouzivat.jpg -->
 
 Budoucností platformy ASP.NET jsem se na tomto webu zabýval již několikrát. Uspořádali jsme na toto téma i několik akcí: loni v létě konferenci CORESTART, před měsícem Budoucnost ASP.NET a [2. a 3. 11. nás čeká CORESTART 2.0](https://www.corestart.cz/). Co vlastně je ten .NET Core 2.0 a proč ho chcete používat?
 

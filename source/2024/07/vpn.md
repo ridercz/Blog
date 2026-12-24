@@ -1,8 +1,8 @@
 <!-- dcterms:title = Vlastní VPN bez speciálního software - IKEv2 nebo L2TP/IPsec -->
 <!-- dcterms:abstract = Popularita VPN stoupá. Hodí se z důvodu bezpečnosti, z důvodu ochrany soukromí, nebo když se váš stát rozhodne, že bude cenzurovat přístup k Internetu. Většina běžných návodů předpokládá, že máte na svém počítači speciální klientský software. Já vám ukážu, jak vytvořit VPN server, na který se připojíte čistě pomocí toho, co máte k dispozici ve svém operačním systému. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20240709-vpn.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20240709-vpn.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2024/20240709-vpn.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240709-vpn.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

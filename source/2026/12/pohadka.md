@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-12-24 -->
 <!-- x4w:category = Bezpečnost -->
-<!-- x4w:pictureUrl = /perex-pictures/20261224-pohadka.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261224-pohadka.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c1-67977540-vanocni-pohadka-o-ministerstvu-ktere-k-nestesti-prislo-o-divnem-krali-a-saskovi-ktery-to-odskakal -->

@@ -3,8 +3,8 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:pictureCredits = Midjourney AI -->
-<!-- x4w:pictureUrl = /perex-pictures/20231224-vune-mandragory.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20231224-vune-mandragory.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20231224-vune-mandragory.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20231224-vune-mandragory.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- dcterms:date = 2023-12-24 -->

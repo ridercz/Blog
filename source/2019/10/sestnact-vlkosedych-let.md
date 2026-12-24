@@ -1,10 +1,10 @@
 <!-- dcterms:title = Šestnáct vlkošedých let -->
 <!-- dcterms:abstract = Dnes je tomu přesně rok od doby, co zemřela moje první československá vlčanda, Esta Kanýčo. Včera uplynulo šestnáct let od jejího narození. Tento článek je vzpomínkou na léta, která jsem s ní strávil. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20191004-sestnact-vlkosedych-let.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191004-sestnact-vlkosedych-let.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20191004-sestnact-vlkosedych-let.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191004-sestnact-vlkosedych-let.jpg -->
 <!-- x4w:coverCredits = Lukáš Procházka -->
 <!-- x4w:category = Vlci -->
 <!-- dcterms:date = 2019-10-04 -->

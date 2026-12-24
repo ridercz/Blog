@@ -1,8 +1,8 @@
 <!-- dcterms:title = A2D: Moje 2D knihovna pro OpenSCAD -->
 <!-- dcterms:abstract = Řada technických modelů pro 3D tisk má 2D základ, vytažený do výšky. Při svých návrzích v OpenSCADu často používám sbírku 2D modulů a funkcí, které mi výrazně zjednodušují psaní modelů a zpřehledňují kód. Nyní jsem se rozhodl je zveřejnit pro obecné použití pod MIT licencí. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200220-a2d.png -->
-<!-- x4w:pictureUrl = /perex-pictures/20200220-a2d.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200220-a2d.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200220-a2d.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

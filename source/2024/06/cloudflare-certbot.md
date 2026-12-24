@@ -2,7 +2,7 @@
 <!-- dcterms:abstract = Při získávání certifikátů od CA Let's Encrypt se zpravidla používá http-01 challenge, kdy se ověřuje kontrola nad doménou pomocí HTTP requestu na definovanou URL. To je velice snadné a dá se to jednoduše automatizovat. Někdy se ale hodí dns-01 challenge, kdy se kontrola nad doménou ověřuje pomocí DNS záznamů. To je náročnější, ale umožňuje získat wildcard certifikáty nebo certifikáty pro server schovaný v neveřejné síti, případně ne webový. Nabízím podrobný návod, jak na to. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-letsencrypt.svg -->
-<!-- x4w:coverUrl = /cover-pictures/20240627-cloudflare-certbot.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240627-cloudflare-certbot.jpg -->
 <!-- x4w:coverCredits = rivage via Unsplash.com -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

@@ -1,7 +1,7 @@
 <!-- dcterms:title = Výsledek vánoční soutěže -->
 <!-- dcterms:abstract = Včera jsem vyhlásil vánoční soutěž, kde bylo vaším úkolem vyluštit zprávu, zakódovanou od obrázku. Trvalo jenom pár hodin, než ji Tomáš Jecha (a za ním v závěsu Jakub Bouček) vyhrál. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181222-vanocni-soutez.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181222-vanocni-soutez.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

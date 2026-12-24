@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-prusalab.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190923-pozvanka-do-prusalabu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190923-pozvanka-do-prusalabu.jpg -->
 <!-- x4w:coverCredits = PrusaLab -->
 <!-- x4w:category = Akce a události -->
 <!-- x4w:category = Bastlení -->

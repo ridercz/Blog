@@ -9,7 +9,7 @@
 <!-- dcterms:date = 2012-01-16T17:14:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120116-sest-novorocnich-predsevzeti-pro-sefy-vyvojaru.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120116-sest-novorocnich-predsevzeti-pro-sefy-vyvojaru.jpg -->
 
 Začátek roku bývá tradičně spjat s volbou rozličných předsevzetí do nového roku. Jak dělat věci lépe a ku prospěchu vlastnímu i cizích. Dovoluji si tímto navrhnout seznam několika předsevzetí pro nadřízené všech programátorů a vývojářů. Zejména pak těch "interních", protože právě tam jsou podle mých zkušeností podmínky nejhorší. Tento seznam vznikl na základě mých dlouholetých osobních zkušeností lektora a konzultanta – a vrby, která často poslouchá stesky mnoha různých programátorů z různých společností. Vzhledem k tomu, že na splnění níže uvedených předsevzetí nemám osobní zájem (moje šéfová moc dobře ví, co programátor potřebuje), doufám že tento článek poslouží i jako jistá forma obrany oprávěných zájmů lidu programátorského.
 

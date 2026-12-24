@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2018-08-15 -->
 <!-- x4w:category = IT -->
-<!-- x4w:pictureUrl = /perex-pictures/20180815-ftps.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180815-ftps.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Photo by Harry Pears via Flickr, CC-BY-SA -->

@@ -1,8 +1,8 @@
 <!-- dcterms:title = Nový život pro staré harampádí pomocí 3D tisku -->
 <!-- dcterms:abstract = Včera jsem se dozvěděl, že budu dneska něco točit. V místě, kde nejspíš nebude dost světla. Z různého harampádí, které mám doma, jsem se rozhodl operativně vyrobit světlo pro kameru. Stačí 3D tiskárna a pár šroubů. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210327-kamera.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20210327-kamera.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210327-kamera.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210327-kamera.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

@@ -1,11 +1,11 @@
 <!-- dcterms:title = Jak jsme zvířátka naučili pájet -->
 <!-- dcterms:abstract = Za čtrnáct dnů startuje třetí ročník akce TechFurMeet, což je poněkud netradiční setkání (nejen) furry bastlířů. Zajímá vás jak vznikl a co mají přerostlí plyšáci - furries - společné s elektronikou a Arduinem? Možná se i budete chtít přidat... -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190124-jak-jsme-zviratka-naucili-pajet.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190124-jak-jsme-zviratka-naucili-pajet.png -->
 <!-- x4w:pictureCredits = Motomo Wahots pro ZodiaCon/TechFurMeet -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190124-jak-jsme-zviratka-naucili-pajet.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190124-jak-jsme-zviratka-naucili-pajet.jpg -->
 <!-- x4w:coverCredits = WMW66 Costumes -->
 <!-- x4w:category = Lidé a jiná zvěř -->
 <!-- x4w:category = Bastlení -->
@@ -21,7 +21,7 @@ Znáte film Zootopia? Antropomorfní zvířata, která se chovají jako lidé? N
 
 O mně je všeobecně známo, že "jsem kůň" a mnozí z čtenářů mne i někdy viděli v mém koňském fursuitu (kostýmu). Takových lidí je povícero a ztotožňují se s různými zvířecími druhy.
 
-![Skupinka fursuiterů](/cover-pictures/20190124-jak-jsme-zviratka-naucili-pajet.jpg)
+![Skupinka fursuiterů](/cover-pictures/2019/20190124-jak-jsme-zviratka-naucili-pajet.jpg)
 
 Na obrázku vidíte skupinku "fursuiterů", tedy lidí, kteří si vyrobili nebo nechali vyrobit kostým své zvířecí postavy. Všechny kostýmy na této fotografii pocházejí od mých kamarádů [WMW66 Costumes](http://www.wmw66-costumes.com/). Ne každý furry má takový kostým, ale ti kdo ano jsou nejviditelnější součástí furry scény.
 

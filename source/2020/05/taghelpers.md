@@ -1,8 +1,8 @@
 <!-- dcterms:title = Altairis Tag Helpers - nová verze s kalendářem -->
 <!-- dcterms:abstract = O své knihovně Altairis.TagHelpers, která přidává různé tag helpery pro Razor v ASP.NET Core (MVC i Razor Pages) jsem zde již několikrát psal. Nyní je k dispozici verze 1.7, která přidává podporu pro zobrazení kalendáře s událostmi. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200512-taghelpers.png -->
-<!-- x4w:pictureUrl = /perex-pictures/20200512-taghelpers.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200512-taghelpers.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200512-taghelpers.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

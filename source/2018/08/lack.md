@@ -4,7 +4,7 @@
 <!-- dcterms:date = 2018-08-28 -->
 <!-- x4w:category = Bastlení -->
 <!-- x4w:category = 3D tisk -->
-<!-- x4w:pictureUrl = /perex-pictures/20180828-lack.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20180828-lack.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

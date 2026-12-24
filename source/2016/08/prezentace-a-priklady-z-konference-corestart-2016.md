@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2016-08-25T18:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20160825-prezentace-a-priklady-z-konference-corestart-2016.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2016/20160825-prezentace-a-priklady-z-konference-corestart-2016.png -->
 
 U příležitosti restartu nového .NET Frameworku jsme uspořádali konferenci [CoReStart 2016](https://www.corestart.cz/). Nyní vám nabízím svoje prezentace a příklady z ní. Na zpracování záznamů se pracuje, ale bude to nějakou dobu trvat. Až budou hotové, najdete je na [YouTube kanále společnosti Altairis](https://youtube.com/altairiscz).
 

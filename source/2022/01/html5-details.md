@@ -1,10 +1,10 @@
 <!-- dcterms:title = DETAILS a SUMMARY: zapomenuté HTML 5 elementy -->
 <!-- dcterms:abstract = Ve specifikaci HTML 5 se najde řada užitečných elementů, které nejsou příliš známé a weboví programátoři je nevyužívají nebo nevyužívají dostatečně a zbytečně pak používají složité CSS konstrukce nebo JavaScript. Jedním z takových elementů je details a jeho průvodce summary. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20220113-html5-details.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220113-html5-details.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20220113-html5-details.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220113-html5-details.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2022-01-13 -->

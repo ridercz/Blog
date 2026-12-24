@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-05-03T22:03:18.277+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130503-jak-jednoduse-prevadet-casove-udaje-mezi-jednotlivymi-casovymi-pasmy.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130503-jak-jednoduse-prevadet-casove-udaje-mezi-jednotlivymi-casovymi-pasmy.png -->
 
 Česká republika má to štěstí, že se celá nachází v jednom časovém pásmu a čeští programátoři jsou obvykle ušetřeni nutnosti tento údaj sledovat a pracovat s ním. Nicméně to neplatí ve chvíli, kdy se server nachází v jiném časovém pásmu, než klienti. Typickým příkladem je třeba Windows Azure, jehož servery bez ohledu na umístění běží v UTC. Nicméně, tento problém lze celkem jednoduše vyřešit.
 

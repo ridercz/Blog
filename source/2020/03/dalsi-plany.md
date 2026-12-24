@@ -1,9 +1,9 @@
 <!-- dcterms:title = Budou další online školení, zdarma i za peníze -->
 <!-- dcterms:abstract = Bezplatné online školení OpenSCADu, které jsem dělal v úterý, mělo veliký úspěch. Proto připravuji jeho pokračování a další akce, některé zdarma, jiné za peníze. Čtěte dál, pokud chcete vědět, co jsem si pro vás připravil, odpovědi na nejčastější otázky a také mít možnost ovlivnit, o čem školení budou. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200329-dalsi-plany.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200329-dalsi-plany.jpg -->
 <!-- x4w:coverCredits = Luke Peters via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200329-dalsi-plany.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200329-dalsi-plany.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Akce a události -->

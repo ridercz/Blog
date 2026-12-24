@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-10-17T22:39:52.57+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111017-certifikacni-autorita-snadno-a-rychle.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111017-certifikacni-autorita-snadno-a-rychle.png -->
 
 V řadě případů potřebujeme rychle vytvořit nějaké testovací certifikáty či přímo jejich logickou sestavu. Dlouhá léta jsem pro tento účel používal OpenSSL, ale nyní jsem zjistil, že vhodný nástroj je přímo součástí Windows SDK. Dlouho jsem `makecert.exe` považoval jenom za nástroj pro vytváření self-signed certifikátů (jejichž použitelnost je obecně omezená), ale teď jsem s překvapením zjistil, že toho umí mnohem víc.
 

@@ -4,10 +4,10 @@
 <!-- x4w:category = Z-TECH -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2021-12-07 -->
-<!-- x4w:pictureUrl = /perex-pictures/20191204-vykrajovatka.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191204-vykrajovatka.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20191204-vykrajovatka.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191204-vykrajovatka.jpg -->
 
 Vykrajovátka na vánoční cukroví jsou oblíbeným produktem 3D tiskařů. Lze je vyrobit velice snadno, rychle se tisknou a potěší skoro každého - snad kromě nás diabetiků. Patřičný model lze vytvořit mnoha různými způsoby. Já vám ukážu, jak můžete z libovolného obrysového obrázku udělat vykrajovátko pomocí grafického editoru Inkscape a OpenSCADu. Tomuto tématu jsem se [věnoval již před časem](https://www.altair.blog/2019/12/vykrajovatka), nyní jsem na toto téma natočil video.
 

@@ -1,8 +1,8 @@
 <!-- dcterms:title = Návrh na udělení státního vyznamenání ing. Karlu Hartlovi -->
 <!-- dcterms:abstract = Dne 28. října se tradičně udělují státní vyznamenání. Kromě toho uplynul právě měsíc od smrti ing. Karla Hartla, "otce" plemene československý vlčák. Podal jsem prezidentu republiky návrh na to, aby mu byla udělena medaile Za zásluhy in memoriam. Pokud s mým návrhem souhlasíte, můžete se k němu připojit. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20231028-hartl.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20231028-hartl.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20231028-hartl.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20231028-hartl.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Lidé a jiná zvěř -->

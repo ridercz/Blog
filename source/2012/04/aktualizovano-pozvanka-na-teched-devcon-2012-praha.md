@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-04-10T14:30:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120410-aktualizovano-pozvanka-na-teched-devcon-2012-praha.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120410-aktualizovano-pozvanka-na-teched-devcon-2012-praha.png -->
 
 Pražský TechEd-DevCon se bude konat od **23. do 26. dubna 2012** na tradičním místě, tedy v multikině CineStar na Černém Mostě. Již tradičně vás čeká spousta přednášek a již tradičně jich spousta bude mých, na které vás samozřejmě zvu obzvláště.
 

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-01T20:41:29+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111201-prezentace-a-priklady-z-devconu-a-ms-festu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111201-prezentace-a-priklady-z-devconu-a-ms-festu.png -->
 
 Pro účastníky DevConu a MS Festu, stejně jako pro ostatní zájemce, nabízím ke stažení své prezentace a příklady z těchto akcí. Bohužel, na MS Festu se nepodařilo z technických důvodů pořídit záznam (schází zvuk), takže záznam bohužel není k dispozici. Vzhledem ke zmrtvýchvstání MSTV.CZ bych nicméně mohl natočit nějaké screencasty, ale závazně to slibovat nechci.
 

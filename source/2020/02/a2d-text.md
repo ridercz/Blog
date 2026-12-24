@@ -1,8 +1,8 @@
 <!-- dcterms:title = A2D 1.1.0: Podpora pro práci s textem -->
 <!-- dcterms:abstract = Do své OpenSCAD knihovny pro práci s 2D objekty jsem přidal dvě funkce pro práci s textem: text na kružnici a víceřádkový text. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200222-a2d-text.png -->
-<!-- x4w:pictureUrl = /perex-pictures/20200222-a2d-text.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200222-a2d-text.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200222-a2d-text.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

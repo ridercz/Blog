@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-09-02T15:30:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120902-bundling-a-scriptmanager-znovu-jeste-jednodussi-nez-jsme-cekali.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120902-bundling-a-scriptmanager-znovu-jeste-jednodussi-nez-jsme-cekali.png -->
 
 Na své [přednášce o práci s JavaScriptem a CSS v ASP.NET](http://www.aspnet.cz/articles/401-novinky-v-asp-net-4-5-novy-pristup-k-praci-s-javascriptem-a-css-zaznam-a-priklady) jsem tvrdil, že mezi bundlingem a ScriptManagerem není žádné propojení a představil jsem dva způsoby, jak jej realizovat. 
 

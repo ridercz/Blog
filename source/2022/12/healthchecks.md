@@ -2,8 +2,8 @@
 <!-- dcterms:abstract = Pokud provozujete webovou aplikaci, je dobré vědět, že se těší dobrému zdraví. Že běží, odpovídá na HTTP requesty, ale také že běží správně. Tedy nejenom že běží web server, ale třeba také jestli se dokáže připojit k databázi, k cloudovému úložišti, jestli je dost místa na disku, jestli nezabírá moc paměti a podobně. To lze samozřejmě monitorovat zvnějšku aplikace, například pomocí performance counterů, ale to musíte mít pod kontrolou celou infrastrukturu, což často není možné nebo praktické. Proto je v ASP.NET Core přítomna technologie health checků, které fungují zevnitř. Aplikace pomocí nich dokáže otestovat sama sebe a reportovat, zda jednotlivé její části fungují tak jak mají. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:coverCredits = Midjourney AI -->
-<!-- x4w:coverUrl = /cover-pictures/20221229-healthchecks.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20221229-healthchecks.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20221229-healthchecks.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20221229-healthchecks.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

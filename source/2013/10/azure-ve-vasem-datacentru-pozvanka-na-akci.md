@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-10-11T00:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20131011-azure-ve-vasem-datacentru-pozvanka-na-akci.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20131011-azure-ve-vasem-datacentru-pozvanka-na-akci.jpg -->
 
 Líbí se vám cloudové služby Windows Azure, ale nechce se vám svěřovat data veřejnému cloudu nebo americké společnosti? Máme pro vás řešení: ve spolupráci s [Martinem Pavlisem](http://www.pavlis.net/) a počítačovou školou [Gopas](http://www.gopas.cz) jsme připravili seminář, věnující se Windows Azure Packu a nabídkám Microsoftu pro privátní cloud.
 

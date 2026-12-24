@@ -1,8 +1,8 @@
 <!-- dcterms:title = Rychlé a hezké jmenovky na dárky -->
 <!-- dcterms:abstract = Před dvěma lety jsem z náhlé inspirace vyrobil zajímavé a jednoduché jmenovky/visačky na vánoční dárky. Letos mi došly a pracoval jsem na nové dávce. Napadlo mne návod na ně zveřejnit, aby se mohli inspirovat i ostatní. Pokud nemáte potřebné vybavení, nezoufejte - na konci článku najdete pozvánku na workshop, kde si budete moci přesně tyto visačky zdarma vyrobit. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20181213-visacky.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20181213-visacky.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2018/20181213-visacky.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181213-visacky.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

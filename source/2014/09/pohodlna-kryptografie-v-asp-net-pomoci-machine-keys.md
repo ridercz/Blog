@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-09-04T17:40:57+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140904-pohodlna-kryptografie-v-asp-net-pomoci-machine-keys.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140904-pohodlna-kryptografie-v-asp-net-pomoci-machine-keys.jpg -->
 
 <p abp="325">Vytvořit funkční a bezpečný kryptosystém z kryptografických primitiv je dosti komplikované. Proto ASP.NET obsahuje možnost jak zašifrovat a digitálně podepsat data pomocí dvou jednoduchých metod, na kterých v podstatě není co zkazit.</p>
 <h2 abp="326">Co jsou machine keys</h2>

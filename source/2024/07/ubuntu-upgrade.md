@@ -2,7 +2,7 @@
 <!-- dcterms:abstract = V dubnu vyšla další long term support (LTS) verze Ubuntu Linuxu 24.04. Naučím vás, jak na ni rychle a bezbolestně upgradovat z předchozí LTS verze 22.04. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- x4w:pictureUrl = /perex-pictures/logo-ubuntu.svg -->
-<!-- x4w:coverUrl = /cover-pictures/20240704-ubuntu-upgrade.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240704-ubuntu-upgrade.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-07-26T05:03:48.61+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100726-life-runs-on-code-visual-studio-2010-wallpaper.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100726-life-runs-on-code-visual-studio-2010-wallpaper.png -->
 
 Na adrese [http://vs2010wallpapers.com](http://vs2010wallpapers.com) najdete sbírku pozadí na plochu s tematikou Visual Studia 2010. Je jich tam spousta zajímavých, ale já jsem potřeboval pro účely prezentací a webcastů nějaké univerzální, co bude fungovat pokud možno na všech rozlišeních. 
 

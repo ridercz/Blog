@@ -1,10 +1,10 @@
 <!-- dcterms:title = C# pro mírně pokročilé: Kolekce a práce s nimi -->
 <!-- dcterms:abstract = Kolekce v C# slouží k práci s větším množstvím objektů stejného typu. Je jich mnoho druhů a každý se hodí k něčemu trochu jinému. V dnešním videu z série C# pro mírně pokročilé se na ně podíváme trochu důkladněji. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211007-csharp-collections.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211007-csharp-collections.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211007-csharp-collections.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211007-csharp-collections.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

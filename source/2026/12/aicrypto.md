@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-12-07 -->
 <!-- x4w:category = Bezpečnost -->
-<!-- x4w:pictureUrl = /perex-pictures/20261207-aicrypto.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261207-aicrypto.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c1-67969410-nepropadejte-panice-anthropic-nezabil-kryptografii-skoncily-ale-vymluvy-proc-neprejit-na-silnejsi-sifry -->

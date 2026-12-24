@@ -1,10 +1,10 @@
 <!-- dcterms:title = C# pro mírně pokročilé: Formátování řetězců, rozhraní IFormattable a string interpolation -->
 <!-- dcterms:abstract = Každý objekt v C# lze pomocí metody ToString převést na řetězec. Ale jak si poradit, když je třeba řešit formátování a internacionalizaci? Od toho je tady rozhraní IFormattable. A další radosti zažijete s metodou String.Format a string interpolation. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210923-csharp-format.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210923-csharp-format.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210923-csharp-format.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210923-csharp-format.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

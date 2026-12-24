@@ -1,10 +1,10 @@
 <!-- dcterms:title = Šifrovací algoritmus Solitaire -->
 <!-- dcterms:abstract = Solitaire, známý též jako Pontifex, je zvláštní šifrovací algoritmus, který vyhoví moderním požadavkům na bezpečnost, ale přitom jej můžete používat i ručně. Jediné co potřebujete je papír, tužka a balíček karet. Je jednoduchý a elegantní a může tak sloužit jako dobrá ukázka fungování symetrických proudových šifer. Proto jsem se rozhodl se svolením autora přeložit jeho popis do češtiny. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190823-solitaire.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190823-solitaire.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190823-solitaire.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190823-solitaire.jpg -->
 <!-- x4w:coverCredits = Nadia Hatoum via Flickr, CC BY -->
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:date = 2019-08-23 -->

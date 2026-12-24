@@ -3,8 +3,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-03-18 -->
 <!-- x4w:category = IT -->
-<!-- x4w:pictureUrl = /perex-pictures/20220710-taghelpers.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20220710-taghelpers.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220710-taghelpers.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2022/20220710-taghelpers.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

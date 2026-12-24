@@ -11,7 +11,7 @@
 <!-- dcterms:date = 2011-06-29T00:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100603-geograficka-data-v-net-1-spatial-funkce-sql-serveru-2008.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100603-geograficka-data-v-net-1-spatial-funkce-sql-serveru-2008.png -->
 
 <p>Jedna z novinek, které nabízejí současné prohlížeče (od verzí: IE 9, FF 3.5, Chrome 5.0, Safari 5.0, Opera 10.60) je Geolocation API. Prohlížeč umí zjistit, kde se fyzicky nacházíte a tuto informaci (po vašem předchozím souhlasu) stránce pomocí JavaScriptu sdělit. Podíváme se, jak tuto funkci můžete využít a nabídnu vám hotovou komponentu pro ASP.NET Web Forms, která to zajišťuje.</p>
 <h2>Co je Geolocation API a jak funguje?</h2>

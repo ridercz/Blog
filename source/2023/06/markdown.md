@@ -1,8 +1,8 @@
 <!-- dcterms:title = Markdown pro uživatele i pro vývojáře -->
 <!-- dcterms:abstract = Mám rád Markdown. Jednoduchý značkovací jazyk, který umožňuje do textu přidat formátování, odkazy a podobně. Nejsem sám, protože Markdown dneska používá kdekdo - GitHub, Reddit, Telegram, Facebook Messenger a další. Připravil jsem pro vás dvě videa, ve kterých se naučíte jak MD psát jako uživatelé a využívat jako vývojáři. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230608-markdown.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230608-markdown.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230608-markdown.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230608-markdown.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

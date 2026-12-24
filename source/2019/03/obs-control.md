@@ -1,10 +1,10 @@
 <!-- dcterms:title = Moje vybavení pro live stream: OBS control rig -->
 <!-- dcterms:abstract = Příští týden mne čekají hned tři live streamy a proto jsem se rozhodl poněkud upgradovat svou streamovací sestavu, dosud používanou převážně na dálková školení. Vyrobil jsem také hardwarovou konzoli (rig) na ovládání OBS Studia. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190302-obs-control.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190302-obs-control.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190302-obs-control.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190302-obs-control.jpg -->
 <!-- x4w:category = Bastlení -->
 <!-- dcterms:date = 2019-03-02 -->
 

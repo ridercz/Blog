@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-10-27T00:14:37.247+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101027-optimalizace-html-v-asp-net-web-forms.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101027-optimalizace-html-v-asp-net-web-forms.jpg -->
 
 Častou výčitkou, která se na ASP.NET Web Forms snáší, je ošklivé HTML, které generují. Výčitka je to zhusta neoprávněná, protože i Web Forms umí generovat pěkné sémantické HTML, které lze snadno stylovat přes CSS. Je ale třeba správně chápat možnosti, které nám ASP.NET nabízí. V rámci tohoto článku se podíváme, jak na generování moderního HTML v ASP.NET Web Forms.
 

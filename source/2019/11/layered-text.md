@@ -1,8 +1,8 @@
 <!-- dcterms:title = Textový přívešek na klíče v OpenSCADu -->
 <!-- dcterms:abstract = OpenSCAD je 3D modelovací software, ve kterém se modely nekreslí, ale programují. Výtečně se proto hodí na parametrické a generativní modelování. Udělal jsem parametrický model, který na sebe umí vrstvit texty v různých barvách a velikostech. Výsledný model se pak dá použít třeba na klíče nebo zajímavě vypadající tabulky. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20191110-layered-text.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20191110-layered-text.png -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191110-layered-text.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191110-layered-text.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

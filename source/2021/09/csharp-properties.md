@@ -1,10 +1,10 @@
 <!-- dcterms:title = C# pro mírně pokročilé: Vlastnosti vlastností -->
 <!-- dcterms:abstract = Některé programovací jazyky se bez vlastností (properties) docela dobře obejdou. Ale v C# jsou od samého počátku a jejich zápis se s každou verzí zjednodušuje. Hodí se to, protože se mění kód který píšeme. Nově často místo funkčního kódu píšeme modely a tam se rychlé vytváření vlastností hodí. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210909-csharp-properties.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210909-csharp-properties.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210909-csharp-properties.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210909-csharp-properties.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

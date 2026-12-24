@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-07-10T22:15:03+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110710-moje-oblibena-rozsireni-pro-visual-studio.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110710-moje-oblibena-rozsireni-pro-visual-studio.jpg -->
 
 Reinstalace počítače spojená s výměnou systémového disku za SSD mne přiměla k vytvoření seznamu rozšíření pro Visual Studio, která používám. Jsem si vědom toho, že preference jsou věcí čistě subjektivní, ale přesto zveřejňuji své tipy, protože by se mohly hodit I ostatním. Můžete se v komentářích podělit i o svoje vlastní.
 

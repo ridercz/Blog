@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/faux-code-1.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211021-dotnet-raspi-2.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211021-dotnet-raspi-2.jpg -->
 <!-- x4w:coverCredits = Chunli Ju via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

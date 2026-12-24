@@ -3,8 +3,8 @@
 <!-- x4w:category = IT -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2025-10-23 -->
-<!-- x4w:coverUrl = /cover-pictures/20251023-windows.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20251023-windows.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2025/20251023-windows.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2025/20251023-windows.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

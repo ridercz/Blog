@@ -3,10 +3,10 @@
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-12-04 -->
-<!-- x4w:pictureUrl = /perex-pictures/20191204-vykrajovatka.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191204-vykrajovatka.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20191204-vykrajovatka.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191204-vykrajovatka.jpg -->
 
 Jedním z nejoblíbenějších 3D tištěných předmětů jsou kolem Vánoc vykrajovátka na vánoční cukroví. Když si na Thingiverse necháte vyhledat _cookie cutter_, najdete skoro [6000 výsledků](https://www.thingiverse.com/search?q=cookie+cutter). Ukážu vám, jak vykrajovátko jednoduše vytvořit z jakéhokoliv SVG souboru pomocí OpenSCADu.
 

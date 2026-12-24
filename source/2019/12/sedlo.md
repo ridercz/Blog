@@ -3,7 +3,7 @@
 <!-- x4w:category = BDSM -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-12-24 -->
-<!-- x4w:pictureUrl = /perex-pictures/20191224-sedlo.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191224-sedlo.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.bdsm.cz/2019/12/sedlo -->

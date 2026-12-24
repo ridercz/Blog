@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2016-03-27T00:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20160327-bezpecnost-vec-verejna.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2016/20160327-bezpecnost-vec-verejna.png -->
 
 Poslední březnový den se v Praze uskuteční jednodenní konference o počítačové bezpečnosti SecPublica 2016. Jejím heslem je "securitas, res publica – bezpečnost, věc veřejná". Proč jsem se rozhodl ji uspořádat? 
 

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-09-12T01:50:16+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110912-volne-dostupne-alternativy-net-reflectoru.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110912-volne-dostupne-alternativy-net-reflectoru.jpg -->
 
 V životě každého programátora dříve či později nastane situace, kdy musí sáhnout po dekompilačním nástroji, který z binární knihovny učiní čitelný kód ve vyšším programovacím jazyce. Důvody k tomu mohou být různé, i když se zveřejněním zdrojového kódu .NET Frameworku jich část ubyla. Často je ale třeba zjistit, jak věci fungují, když dokumentace chybí a nebo se prostě jenom inspirovat náhledem na to, *jak to sakra udělali*.
 

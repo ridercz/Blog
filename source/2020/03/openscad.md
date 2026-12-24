@@ -1,8 +1,8 @@
 <!-- dcterms:title = Online školení 3D modelování v OpenSCADu zdarma -->
 <!-- dcterms:abstract = Co dělat, když musíte sedět doma? Učit se! Nabízím vám možnost zúčastnit se školení 3D modelování v programu OpenSCAD, a to zcela zdarma. Online školení se bude konat v úterý 24. března 2020. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200321-openscad.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200321-openscad.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200321-openscad.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200321-openscad.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Akce a události -->

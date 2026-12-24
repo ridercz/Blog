@@ -3,8 +3,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-10-06 -->
 <!-- x4w:category = Politika -->
-<!-- x4w:pictureUrl = /perex-pictures/20261006-sorry.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20261006-sorry.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261006-sorry.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20261006-sorry.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

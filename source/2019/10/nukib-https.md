@@ -1,7 +1,7 @@
 <!-- dcterms:title = HTTPS správně: Úřad pro kybernetickou bezpečnost má z ostudy kabát. Poučte se z jeho chyb -->
 <!-- dcterms:abstract = Webové stránky Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) a vládního CERT byly v úterý nedostupné. Vypršel jim totiž certifikát pro HTTPS. Podle zprávy na oficiálním Twitteru organizace šlo o chybu "dnes již bývalého zaměstnance". Alespoň že se nejednalo o tradiční "stážistku". I tak má ale NÚKIB z ostudy kabát. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20191023-nukib-https.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191023-nukib-https.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bezpečnost -->

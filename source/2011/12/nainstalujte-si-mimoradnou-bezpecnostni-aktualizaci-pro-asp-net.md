@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-12-29T21:14:33+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111229-nainstalujte-si-mimoradnou-bezpecnostni-aktualizaci-pro-asp-net.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111229-nainstalujte-si-mimoradnou-bezpecnostni-aktualizaci-pro-asp-net.png -->
 
 Microsoft zhruba před hodinou uveřejnil mimořádnou bezpečnostní aktualizaci pro ASP.NET, která zabraňuje možnému DoS útoku. V čem je problém? Pokusím se jej vysvětlit velmi zjednodušeně, pro detailní vysvětlení doporučuji odkazy na konci článku.
 

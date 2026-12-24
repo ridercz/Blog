@@ -4,7 +4,7 @@
 <!-- x4w:pictureUrl = /perex-pictures/logo-ztech.svg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210817-ztech-launch.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210817-ztech-launch.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = Bastlení -->
 <!-- x4w:category = 3D tisk -->

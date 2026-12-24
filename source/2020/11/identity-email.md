@@ -1,10 +1,10 @@
 <!-- dcterms:title = ASP.NET Identity: Přihlášení pomocí uživatelského jména nebo e-mailové adresy -->
 <!-- dcterms:abstract = ASP.NET Identity při přihlášení vyžaduje uživatelské jméno. Jak ale zařídit, aby se uživatel mohl přihlásit i bez něj, pouze pomocí e-mailové adresy? Nebo aby separátní uživatelské jméno vůbec neměl? Ukážu vám třídy UserManager a SignInManager, jejichž změnou můžete v aplikaci udělat velké věci. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20201118-identity-email.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20201118-identity-email.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20201118-identity-email.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20201118-identity-email.jpg -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2020-11-18 -->
 

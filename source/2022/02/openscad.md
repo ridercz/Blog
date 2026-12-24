@@ -1,8 +1,8 @@
 <!-- dcterms:title = Kompletní přehled dílů online školení 3D modelování v OpenSCADu -->
 <!-- dcterms:abstract = Na YouTube kanálu Z-TECH, který provozuju společně se Zásilkovnou, jsem dokončil bezplatný online kurz modelování v OpenSCADu. Přináším vám kompletní přehled dílů. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200321-openscad.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200321-openscad.png -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200321-openscad.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200321-openscad.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Z-TECH -->

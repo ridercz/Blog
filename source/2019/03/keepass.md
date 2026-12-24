@@ -4,7 +4,7 @@
 <!-- x4w:category = Software -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-03-23 -->
-<!-- x4w:pictureUrl = /perex-pictures/20190323-keepass.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190323-keepass.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.youtube.com/watch?v=9QszkJh1CPc -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-09-24T22:24:29.617+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20100924-skripty-pro-vytvareni-webu-a-uzivatelu-na-iis-7-0.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20100924-skripty-pro-vytvareni-webu-a-uzivatelu-na-iis-7-0.png -->
 
 Na Microsoft Days jsem slíbil zveřejnit skripty, které používám pro správu svých web hostingových serverů, jmenovitě pro zakládání nového uživatele a přidání webu k existujícímu uživateli. Pokud jste na mé přednášce tamo nebyli, tak se jedná do jisté míry o logické pokračování video seriálu o konfiguraci hostingového serveru, kterou najdete na [MSTV.CZ](http://www.mstv.cz/). Vzhledem k tomu, že se jedná o úchylnou "rich internet application" v Silverlightu, nemohu vám poslat přímý odkaz na celý seriál, pouze návod: 
 

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2010-11-09T08:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20101109-teched-europe-2010-den-nula.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2010/20101109-teched-europe-2010-den-nula.png -->
 
 Po mnoha letech poprvé jsem se zúčastnil evropského Tech-Edu jako běžný účastník (dokonce mně na visačku zapomněli přidat i že jsem MVP, takže působím tak nenápadně, jak je to jenom při mé velikosti a povaze možné). Letošní TechEd je de facto o den kratší, protože v pondělí se konala jenom keynote, žádné normální sessions. Takže mé dojmy se prozatím týkají pouze keynote, exhibition a celkové organizace.
 

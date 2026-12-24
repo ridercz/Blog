@@ -1,9 +1,9 @@
 <!-- dcterms:title = Nejzbytečnější volby: jak hlasovat když nemáte koho volit -->
 <!-- dcterms:abstract = V pátek začnou nejdůležitější volby v historii státu a určitě běžte volit. To je asi jediná věc, na které se shodnou Babiš, Okamura, Bartoš, Fiala i ten pán, na kterého momentálně vyšlo předsednictví ČSSD. Samozřejmě to není pravda, ale kdo by od politika čekal pravdomluvnost, tomu by stejně volební právo mělo být beztak odebráno pro blbost. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200723-evolby.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200723-evolby.jpg -->
 <!-- x4w:coverCredits = @ajaegers via Unsplash.com -->
-<!-- x4w:pictureUrl = /perex-pictures/20200723-evolby.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200723-evolby.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Politika -->

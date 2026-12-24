@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-09-03T08:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120903-jak-si-vytvorit-vlastni-site-boilerplate-pro-asp-net-pomoci-nugetu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120903-jak-si-vytvorit-vlastni-site-boilerplate-pro-asp-net-pomoci-nugetu.png -->
 
 Pokaždé, když začínám vyvíjet nějaký nový projekt, strávím určitý čas základním nastavením projektu – instalací obvyklých NuGet balíčků, konfigurací ve web.configu, vytvořením základní master/content page struktury a podobně. Automatizovat tuto činnost se ukázalo být překvapivě komplikovaným, ale nakonec jsem to porazil. Nabízím vám návod, jak si vytvořit vlastní ASP.NET Site Boilerplate podle svých představ.
 

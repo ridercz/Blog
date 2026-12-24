@@ -3,8 +3,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-09-16 -->
 <!-- x4w:category = IT -->
-<!-- x4w:pictureUrl = /perex-pictures/20260916-s2t.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20260916-s2t.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20260916-s2t.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20260916-s2t.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

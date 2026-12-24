@@ -1,8 +1,8 @@
 <!-- dcterms:title = Pokročilejší tvorba validačních atributů a dependency injection -->
 <!-- dcterms:abstract = Validační atributy, umožňující ověřit, že zadávané hodnoty odpovídají požadovaným omezením, jsou velmi užitečná věc používaná napříč .NETem. V tomto článku se podíváme na jejich pokročilejší tvorbu a také na to, jak v nich využívat dependency injection. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200813-validacni-atributy.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200813-validacni-atributy.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200813-validacni-atributy.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200813-validacni-atributy.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

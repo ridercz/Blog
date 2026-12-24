@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-02-22T01:28:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120222-pozvanka-na-akci-bezpecne-webove-api-jak-to-delat-spravne.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120222-pozvanka-na-akci-bezpecne-webove-api-jak-to-delat-spravne.jpg -->
 
 Nikdy jsem se nebál platit kartou na Internetu, dokud jsem nebyl nucen z klientské strany implementovat komunikaci s platebními bránami. Poté jsem pocítil neodolatelné nutkání sdělit světu, jak se to dá jednoduše udělat správně.
 

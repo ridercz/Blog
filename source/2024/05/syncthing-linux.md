@@ -1,8 +1,8 @@
 <!-- dcterms:title = Jak rozběhnout synchronizační software Syncthing na Windows i na Linuxu -->
 <!-- dcterms:abstract = Na synchronizaci dat mezi počítači používám nástroj Syncthing. Na kanálu Z-TECH o něm vytvářím seriál a nabízím vám návod, jak ho rozběhnout na Windows i na Linuxu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20240514-syncthing-linux.png -->
-<!-- x4w:coverUrl = /cover-pictures/20240514-syncthing-linux.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2024/20240514-syncthing-linux.png -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240514-syncthing-linux.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

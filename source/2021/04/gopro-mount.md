@@ -1,9 +1,9 @@
 <!-- dcterms:title = Knihovna pro GoPro držáky v OpenSCADu -->
 <!-- dcterms:abstract = Poslední dobou zjišťuju, že dost často modeluju držáky na GoPro kamery. Staly se jakýmsi standardem i mimo svět akčních kamer a hodí se jako rozebíratelné úhlově nastavitelné spojení dvou komponent. Udělal jsem proto OpenSCADovou knihovnu pro generování jejich samčí i samičí podoby. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20210416-gopro-mount.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210416-gopro-mount.jpg -->
 <!-- x4w:coverCredits = Jakob Owens (@jakobowens1) via Unsplash.com-->
-<!-- x4w:pictureUrl = /perex-pictures/20210416-gopro-mount.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210416-gopro-mount.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-08-25T00:05:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120825-windows-azure-a-kyberkriminalnici-v-bratislave.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120825-windows-azure-a-kyberkriminalnici-v-bratislave.png -->
 
 Po delší době se chystám zase zavítat na Slovensko a uspořádat tam dva semináře.
 

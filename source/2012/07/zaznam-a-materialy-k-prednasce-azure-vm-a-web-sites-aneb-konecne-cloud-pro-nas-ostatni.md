@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2012-07-05T15:45:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120705-zaznam-a-materialy-k-prednasce-azure-vm-a-web-sites-aneb-konecne-cloud-pro-nas-ostatni.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120705-zaznam-a-materialy-k-prednasce-azure-vm-a-web-sites-aneb-konecne-cloud-pro-nas-ostatni.jpg -->
 
 Včera se v Praze konala přednáška, jejímž tématem byly dvě novinky ve Windows Azure: Azure Web Sites a Azure Virtual Machines. Cloudové služby jsou populární buzzword a jsou s námi již nějaký pátek. Jsou fajn pro určité typy nových aplikací, ale přenos existujících aplikací do cloudu je dost komplikovaný až nemožný a ceny pro podmínky mnoha českých firem příliš vysoké.
 

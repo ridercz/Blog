@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-08-23T02:50:52+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20110823-sql-server-compact-4-0-embedded-databaze-pro-web.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20110823-sql-server-compact-4-0-embedded-databaze-pro-web.png -->
 
 Většina webových aplikací potřebuje datové úložiště. Typicky databázi, ale může se jednat i jenom o pár souborů s jednoduchou strukturou. Úložištěm první volby je pro většinu ASP.NET vývojářů Microsoft SQL Server, ale zejména pro menší aplikace může být jeho použití zbytečný overkill. Alternativou může být třeba SQL Server Compact Edition (SQL CE).
 

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2016-08-13T10:00:00+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20160813-zpracovani-aktualnich-a-historickych-kurzu-men-pres-api-cnb.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2016/20160813-zpracovani-aktualnich-a-historickych-kurzu-men-pres-api-cnb.png -->
 
 Kamarád [Michal Bláha](http://www.michalblaha.cz/) se na Facebooku sháněl po API, které by mu dalo k dispozici kurzy měn včetně historie. Vzpomněl jsem si, že jsem něco takového napsal, tak jsem to oprášil, přeleštil a dávám k dispozici nejenom jemu, ale i všem ostatním zájemcům..
 

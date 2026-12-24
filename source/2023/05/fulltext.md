@@ -1,8 +1,8 @@
 <!-- dcterms:title = Napište si vlastní Google: Fulltextové vyhledávání v SQL Serveru -->
 <!-- dcterms:abstract = Mirosoft SQL Server obsahuje docela schopné fulltextové vyhledávání. Google se sice nevyrovná, ale zase nad ním máte úplnou kontrolu. Využil jsem ho k tomu, že jsem si napsal vlastní software pro prohledávání statického webu, jako je třeba tento blog. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20230516-fulltext.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20230516-fulltext.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20230516-fulltext.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20230516-fulltext.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

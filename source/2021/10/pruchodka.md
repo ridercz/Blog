@@ -1,8 +1,8 @@
 <!-- dcterms:title = Malý kabel, velká díra: příběh z konstrukce -->
 <!-- dcterms:abstract = Obvykle u svých modelů prezentuji hotová řešení. Jenomže ono to často nevyjde na první pokus. 3D tisk je ovšem nástrojem pro rychlé prototypování a iterativní vývoj. Na příkladu jednoduché průchodky vám ukážu postupný vývoj a ladění. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20211026-pruchodka.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20211026-pruchodka.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211026-pruchodka.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211026-pruchodka.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

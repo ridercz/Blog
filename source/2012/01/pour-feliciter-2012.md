@@ -10,6 +10,6 @@
 <!-- dcterms:date = 2012-01-01T00:00:00+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20120101-pour-feliciter-2012.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2012/20120101-pour-feliciter-2012.jpg -->
 
 [![230124_falko_pf2012](https://www.cdn.altairis.cz/Blog/2011/20111231-230124_falko_pf2012_thumb.jpg "230124_falko_pf2012")](https://www.cdn.altairis.cz/Blog/2011/20111231-230124_falko_pf2012_2.jpg)

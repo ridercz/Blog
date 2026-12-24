@@ -3,8 +3,8 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-08-25 -->
 <!-- x4w:category = Politika -->
-<!-- x4w:pictureUrl = /perex-pictures/20260825-kockopes.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20260825-kockopes.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20260825-kockopes.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2026/20260825-kockopes.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

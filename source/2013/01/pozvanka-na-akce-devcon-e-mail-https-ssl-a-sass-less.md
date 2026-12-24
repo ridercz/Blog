@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2013-01-08T04:04:59+01:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20130108-pozvanka-na-akce-devcon-e-mail-https-ssl-a-sass-less.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2013/20130108-pozvanka-na-akce-devcon-e-mail-https-ssl-a-sass-less.jpg -->
 
 Jak si čtenáři zaregistrovaní na GeekCore jistě všimli, je tady nová dávka pozvánek na programátorské akce, které by vás mohly zajímat. Pozor, z logistických důvodů se u akcí v Akvárku nepodařilo zajistit přesný čtrnáctidenní takt, věnujte proto pozornost přesnému datu konání.
 

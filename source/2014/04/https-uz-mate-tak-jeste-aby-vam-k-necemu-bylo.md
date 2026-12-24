@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2014-04-17T17:26:51+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20140417-https-uz-mate-tak-jeste-aby-vam-k-necemu-bylo.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2014/20140417-https-uz-mate-tak-jeste-aby-vam-k-necemu-bylo.jpg -->
 
 OpenSSL Heartbleed chyba, která bouří celým Internetem (popis z mé klávesnice [najdete na iHNed](http://tech.ihned.cz/geekosfera/c1-62006020-heartbleed-bezpecnostni-chyba-openssl), stejně jako [zamyšlení nad možnými důsledky](http://tech.ihned.cz/geekosfera/c1-62018560-otazky-a-odpovedi-jak-zmeni-heartbleed-chyba-openssl-a-internet)), se Microsoft platformě vyhnula. Ne tak řada implementačních problémů, které často způsobí, že web sice má zabezpečené spojení, ale to je efektivně k ničemu. 
 

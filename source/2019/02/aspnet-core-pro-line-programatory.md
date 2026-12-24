@@ -1,11 +1,11 @@
 <!-- dcterms:title = Příklady a prezentace z akce pro líné programátory -->
 <!-- dcterms:abstract = Včera a dnes se v Praze v Microsoftu konala konference o ASP.NET Core v rámci Update Days - s pracovním názvem "ASP.NET Core pro líné programátory", protože tématem prvního dne bylo vesměs jak aplikace generovat automaticky a bez námahy. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190215-aspnet-core-pro-line-programatory.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190215-aspnet-core-pro-line-programatory.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Update Conference -->
-<!-- x4w:coverUrl = /cover-pictures/20190215-aspnet-core-pro-line-programatory.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190215-aspnet-core-pro-line-programatory.jpg -->
 <!-- x4w:coverCredits = Update Conference -->
 <!-- x4w:category = Akce a události -->
 <!-- dcterms:date = 2019-02-15 -->

@@ -5,7 +5,7 @@
 <!-- x4w:category = Politika -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-04-05 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220405-dma.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220405-dma.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c7-67053730-psms7-763ae5b8b048229 -->

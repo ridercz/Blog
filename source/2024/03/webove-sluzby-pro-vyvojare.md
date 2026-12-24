@@ -1,8 +1,8 @@
 <!-- dcterms:title = Bezplatné online služby nejen pro webové vývojáře -->
 <!-- dcterms:abstract = Na záložkové liště mého prohlížeče je složka Tools, která obsahuje odkazy na užitečné webové služby, které používám prakticky denně. Možná se budou líbit i vám. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20240313-weby-pro-vyvojare.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20240313-weby-pro-vyvojare.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2024/20240313-weby-pro-vyvojare.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2024/20240313-weby-pro-vyvojare.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

@@ -1,10 +1,10 @@
 <!-- dcterms:title = C# pro mírně pokročilé: Argumenty metod -->
 <!-- dcterms:abstract = Metody (procedury, funkce...) a jejich argumenty jsou v C# základní jazykovou konstrukcí. Za dvacet let existence jazyka však doznaly změn a značného vývoje, již tradičně směrem ke zjednodušení a zpříjemnění práce programátora. V dnešním videu si ukážeme, k čemu slouží klíčová slova in a out, operátor nameof či caller info attributes. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210916-csharp-arguments.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210916-csharp-arguments.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210916-csharp-arguments.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210916-csharp-arguments.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

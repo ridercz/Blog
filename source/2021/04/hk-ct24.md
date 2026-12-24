@@ -1,7 +1,7 @@
 <!-- dcterms:title = Rozhovor k plánu Hospodářské komory na mobilní aplikaci pro rozvolnění covidových opatření -->
 <!-- dcterms:abstract = Hospodářská komora plánuje - pokud bude stát spolupracovat - vytvořit mobilní aplikaci, která by měla pomoci s otevřením provozoven a kontrolou testů a očkování. To ale není jednoduché a nese to s sebou potenciální rizika. ČT 24 na toto téma odvysílala rozhovor s viceprezidentem HK Zdeňkem Zajíčkem a mnou jako nezávislým IT expertem. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210416-hk-ct24.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210416-hk-ct24.png -->
 <!-- x4w:pictureCredits = repro ČT24 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->

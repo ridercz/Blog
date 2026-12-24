@@ -1,8 +1,8 @@
 <!-- dcterms:title = Luxusní recept pro dobu pandemickou: Drožďová pomazánka -->
 <!-- dcterms:abstract = Největší český dovozce droždí poprvé v historii na trh pro spotřebitele vrhl půlkilové balení droždí. Jedno se mi podařilo uchvátit a na oslavu jsem se rozhodl udělat drožďovou pomazánku. Zde je ilustrovaný recept. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20200419-drozdi.jpg -->
-<!-- x4w:pictureUrl = /perex-pictures/20200419-drozdi.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2020/20200419-drozdi.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2020/20200419-drozdi.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = Bastlení -->

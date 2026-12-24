@@ -1,7 +1,7 @@
 <!-- dcterms:title = Jak na animace modelu v OpenSCADu -->
 <!-- dcterms:abstract = Obrázek prý řekne víc než tisíc slov. A co se pohyblivých obrázků týče, ty občas vydají za celou knihu. Proto si ukážeme, jakým způsobem je možné v OpenSCADu naprogramovaný model rozhýbat a vytvořit z něj animaci.  -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190125-openscad-animace.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190125-openscad-animace.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = 3D tisk -->

@@ -10,7 +10,7 @@
 <!-- dcterms:date = 2011-10-18T13:51:50+02:00 -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:pictureUrl = /perex-pictures/20111018-visual-studio-11-developer-preview-training-kit-k-dispozici.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2011/20111018-visual-studio-11-developer-preview-training-kit-k-dispozici.png -->
 
 Zajímáte se o novinky v příští verzi ASP.NET 4.5? Microsoft sice na konferenci Build ukázal Developer Preview verze Windows 8, Visual Studia a .NETu, ale od té doby je ticho po pěšině. Z důvodů, které nechápu nejenom já, ale ani mnozí zaměstnanci MS, mají zakázáno se obšírněji vyjadřovat, blogovat o nových verzích a obecně je množství materiálů dost omezené. Teď ovšem vyšla sada hands-on labů, které ukazují některé novinky ve Visual Studiu a .NETu.
 

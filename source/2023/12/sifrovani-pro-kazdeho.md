@@ -1,8 +1,8 @@
 <!-- dcterms:title = Šifrování pro každého -->
 <!-- dcterms:abstract = "A vy jste už někdy šifroval? Nikdo nešifruje, samozřejmě." Tento výrok někdejšího náměstka ministra financí Ondřeje Závodského se s realitou míjí přímo ukázkově. Chcete umět šifrovat svoje data? Nový seriál vás to naučí. Chcete zašifrovat jeden soubor s citlivými daty? Udělat si šifrovaný kontejner? Zašifrovat přenosný flashdisk? Nebo dokonce celý systém, Windows nebo Linux? Ukážu vám, jak používat BitLocker, VeraCrypt nebo LUKS. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20231212-sifrovani-pro-kazdeho.jpg -->
-<!-- x4w:coverUrl = /cover-pictures/20231212-sifrovani-pro-kazdeho.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2023/20231212-sifrovani-pro-kazdeho.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2023/20231212-sifrovani-pro-kazdeho.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:category = IT -->

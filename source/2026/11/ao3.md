@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-11-15 -->
 <!-- x4w:category = Bezpečnost -->
-<!-- x4w:pictureUrl = /perex-pictures/20261115-ao3.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261115-ao3.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c1-67959740-harry-potter-erotika-i-skutecne-klenoty-vypadek-archive-of-our-own-upozornil-na-silu-fanouskovske-literatury -->

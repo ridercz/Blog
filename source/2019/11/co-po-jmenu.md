@@ -1,10 +1,10 @@
 <!-- dcterms:title = Co po jménu... -->
 <!-- dcterms:abstract = Čistokrevní psi mají často dost komplikovaná jména - třeba Šelmíra se oficiálně jmenuje Emiate Šungmánitu-ha Khoyáke. Chcete vědět, proč tomu tak je, co ze jména vyčtete? -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20191129-co-po-jmenu.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191129-co-po-jmenu.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20191129-co-po-jmenu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191129-co-po-jmenu.jpg -->
 <!-- x4w:category = Vlci -->
 <!-- dcterms:date = 2019-11-29 -->
 

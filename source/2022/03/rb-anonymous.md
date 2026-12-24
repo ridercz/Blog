@@ -4,7 +4,7 @@
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2022-03-24 -->
-<!-- x4w:pictureUrl = /perex-pictures/20220324-rb-anonymous.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2022/20220324-rb-anonymous.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c7-67049020-psms7-064c6dbe0194d02 -->

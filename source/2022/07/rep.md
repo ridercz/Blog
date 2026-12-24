@@ -1,10 +1,10 @@
 <!-- dcterms:title = Aktualizace aplikace ReP: Rezervace prostředků -->
 <!-- dcterms:abstract = Před časem jsem vytvořil open source (a částečně demo/ukázkovou) aplikaci ReP. Nyní jsem ji aktualizoval na ASP.NET Core 6.0 a přidal řadu praktických vylepšení a oprav chyb. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210215-rep.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210215-rep.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210215-rep.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210215-rep.jpg -->
 <!-- x4w:category = IT -->
 <!-- x4w:category = ReP -->
 <!-- dcterms:date = 2022-07-04 -->

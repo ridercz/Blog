@@ -3,9 +3,9 @@
 <!-- x4w:category = Bastlení -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-12-27 -->
-<!-- x4w:coverUrl = /cover-pictures/20191227-digital-signage.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20191227-digital-signage.jpg -->
 <!-- x4w:coverCredits = Omar Davis via Flickr, CC BY-ND -->
-<!-- x4w:pictureUrl = /perex-pictures/20191227-digital-signage.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20191227-digital-signage.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 

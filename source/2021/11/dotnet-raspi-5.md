@@ -1,10 +1,10 @@
 <!-- dcterms:title = ASP.NET na Raspberry Pi: Raspberry Pi Zero 2 a Framework-Dependent Deployment -->
 <!-- dcterms:abstract = Seriál o ASP.NET Core na Raspberry Pi měl původně mít jenom čtyři pokračování. Ale výrobce v jeho průběhu uvedl nový model, Raspberry Pi Zero 2. Ten je z mnoha důvodů zajímavý, takže jsem mu věnoval bonusový, pátý díl seriálu. A zároveň jsem popsal, jak používat framework-dependent deployment, tedy jak nainstalovat na Raspberry .NET runtime a provozovat univerzální multiplatformní binárky. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211112-dotnet-raspi-5.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211112-dotnet-raspi-5.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211112-dotnet-raspi-5.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211112-dotnet-raspi-5.jpg -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = ASP.NET na Raspberry Pi -->

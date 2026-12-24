@@ -1,10 +1,10 @@
 <!-- dcterms:title = ASP.NET na Raspberry Pi: Publikace pomocí Nginxu a nastavení firewallu -->
 <!-- dcterms:abstract = Čtvrtý díl seriálu o ASP.NET na Raspberry Pi se zabývá instalací a konfigurací Nginxu jako reverzní proxy pro publikaci a základním nastavením firewallu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211104-dotnet-raspi-4.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211104-dotnet-raspi-4.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211104-dotnet-raspi-4.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211104-dotnet-raspi-4.jpg -->
 <!-- x4w:coverCredits =  Karminski-牙医 via Unsplash.com -->
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->

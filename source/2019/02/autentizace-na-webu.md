@@ -1,10 +1,10 @@
 <!-- dcterms:title = Autentizace na webu: Jak jsme došli k cookies? -->
 <!-- dcterms:abstract = Na svém ASK.FM jsem dostal otázku, proč používáme pro autentizaci cookies místo vestavěných mechanismů v HTTP. Jednoduchá otázka a jednoduchá odpověď: protože tam žádné použitelné nejsou. Nicméně tohle téma si zaslouží hlubší úvahu. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20190225-autentizace-na-webu.png -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190225-autentizace-na-webu.png -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20190225-autentizace-na-webu.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190225-autentizace-na-webu.jpg -->
 <!-- x4w:coverCredits = Mário Moreira via FREEIMAGES.COM -->
 <!-- x4w:category = Bezpečnost -->
 <!-- dcterms:date = 2019-02-25 -->

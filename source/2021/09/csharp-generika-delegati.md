@@ -1,10 +1,10 @@
 <!-- dcterms:title = C# pro mírně pokročilé: Generické typy a od delegátů po lambda expression -->
 <!-- dcterms:abstract = Uplynulý týden jsem bohužel strávil neplánovaně v nemocnici, což poněkud narušilo mé plány na vydávání nového seriálu o C# na kanálu Z-TECH. Dnes jsem vydal nový díl o cestě od delegátů k lambda expressions, ale v článku bude řeč i o generických typech z týdne minulého. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20210902-csharp-generika-delegati.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20210902-csharp-generika-delegati.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20210902-csharp-generika-delegati.jpg-->
+<!-- x4w:coverUrl = /cover-pictures/2021/20210902-csharp-generika-delegati.jpg>
 <!-- x4w:category = Z-TECH -->
 <!-- x4w:category = IT -->
 <!-- x4w:serial = C# pro mírně pokročilé -->

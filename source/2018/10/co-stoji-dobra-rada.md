@@ -1,7 +1,7 @@
 <!-- dcterms:title = Co stojí dobrá rada -->
 <!-- dcterms:abstract = Poslední dobou mi přišlo několik dotazů, jestli je možné si mne najmout a za jakých podmínek. Odpověď je obecně ano - živím se tím. Ceny a podmínky mám vesměs pevné a nevidím důvod je nezveřejnit, takže tady jsou. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20181023-co-stoji-dobra-rada.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2018/20181023-co-stoji-dobra-rada.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:pictureCredits = Zdroj: Česká národní banka -->

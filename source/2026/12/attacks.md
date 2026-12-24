@@ -3,7 +3,7 @@
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2026-12-12 -->
 <!-- x4w:category = Bezpečnost -->
-<!-- x4w:pictureUrl = /perex-pictures/20261212-attacks.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261212-attacks.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://tech.hn.cz/c1-67972580-jeste-nedavno-meli-spravci-serveru-na-bezpecnostni-zmeny-dny-i-tydny-dnes-mohou-utocnici-zneuzit-cerstve-opravene-chyby-za-nekolik-hodin -->

@@ -4,7 +4,7 @@
 <!-- x4w:category = 3D tisk -->
 <!-- dcterms:creator = Michal Altair Valášek -->
 <!-- dcterms:date = 2019-04-18 -->
-<!-- x4w:pictureUrl = /perex-pictures/20190418-spendliky.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190418-spendliky.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
 <!-- x4w:alternateUrl = https://www.thingiverse.com/thing:3572066 -->

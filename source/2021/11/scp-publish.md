@@ -1,10 +1,10 @@
 <!-- dcterms:title = Jak publikovat ASP.NET aplikaci na Linux pomocí SCP a Visual Studia -->
 <!-- dcterms:abstract = Vypublikovat hotovou ASP.NET aplikaci na server přes FTP nebo Web Management Service je snadné: stačí ve Visual Studiu vytvořit publishing profil a klepnout na Publish. Ale co když chcete aplikaci nasadit na server s Linuxem, kde chcete použít SCP, třeba na Raspberry Pi z našeho seriálu? Je to možné, ale vyžaduje to trochu ručních zásahů do projektového souboru. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:pictureUrl = /perex-pictures/20211107-scp-publish.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2021/20211107-scp-publish.jpg -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
-<!-- x4w:coverUrl = /cover-pictures/20211107-scp-publish.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2021/20211107-scp-publish.jpg -->
 <!-- x4w:category = IT -->
 <!-- dcterms:date = 2021-11-07 -->
 

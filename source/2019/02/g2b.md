@@ -1,9 +1,9 @@
 <!-- dcterms:title = Prezentace a příklady z akcí G2B TechEd a ShowIT -->
 <!-- dcterms:abstract = Minulý týden jsem přednášel na akcích G2B TechEd (Brno) a ShowIT (Bratislava). Nyní vám ke stažení nabízím své prezentace a příklady. -->
 <!-- dcterms:creator = Michal Altair Valášek -->
-<!-- x4w:coverUrl = /cover-pictures/20190214-g2b.jpg -->
+<!-- x4w:coverUrl = /cover-pictures/2019/20190214-g2b.jpg -->
 <!-- x4w:coverCredits = G2B/Gopas -->
-<!-- x4w:pictureUrl = /perex-pictures/20190214-g2b.jpg -->
+<!-- x4w:pictureUrl = /perex-pictures/2019/20190214-g2b.jpg -->
 <!-- x4w:pictureCredits = G2B/Gopas -->
 <!-- x4w:pictureWidth = 150 -->
 <!-- x4w:pictureHeight = 150 -->
