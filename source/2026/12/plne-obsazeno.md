@@ -1,0 +1,9 @@
+<!-- dcterms:title = Plně obsazeno -->
+<!-- dcterms:abstract = Nedaleko Staroměstského náměstí stojí nenápadný dům, na jehož dveřích visí cedulka PLNĚ OBSAZENO. Nepřetržitě od roku 1783. Hotel nenajdete na Booking.com, nemá web ani reklamu – a pokud o něm nevíte, nejspíš ho ani nepotřebujete. Jeho hosté totiž nejsou lidé, kteří by se v moderní Praze cítili doma, a staré zvyky se těžko odkládají i ve výslužbě. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2026-12-25 -->
+<!-- x4w:category = BDSM -->
+<!-- x4w:pictureUrl = /perex-pictures/2026/20261224-plne-obsazeno.jpg -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://www.bdsm.cz/2026/12/plne-obsazeno -->

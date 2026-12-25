@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://www.bdsm.cz/2026/12/plne-obsazeno</guid>
+      <title>Plně obsazeno</title>
+      <description>Nedaleko Staroměstského náměstí stojí nenápadný dům, na jehož dveřích visí cedulka PLNĚ OBSAZENO. Nepřetržitě od roku 1783. Hotel nenajdete na Booking.com, nemá web ani reklamu – a pokud o něm nevíte, nejspíš ho ani nepotřebujete. Jeho hosté totiž nejsou lidé, kteří by se v moderní Praze cítili doma, a staré zvyky se těžko odkládají i ve výslužbě.</description>
+      <link>https://www.bdsm.cz/2026/12/plne-obsazeno</link>
+      <author>Michal Altair Valášek</author>
+      <category>BDSM</category>
+      <pubDate>2026-12-25T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://tech.hn.cz/c1-67977540-vanocni-pohadka-o-ministerstvu-ktere-k-nestesti-prislo-o-divnem-krali-a-saskovi-ktery-to-odskakal</guid>
       <title>Vánoční pohádka o ministerstvu, které k neštěstí přišlo, o divném králi a šaškovi, který to odskákal</title>
       <description>Za devatero horami a devatero řekami žilo, bylo jedno malé království. Uprostřed hlavního města stála veliká budova, obložená bílými kachličkami. V té budově sídlilo ministerstvo. Ministerstvo to bylo velmi důležité, jedno z nejdůležitějších, jaké v království měli: nejenom že řídilo všechny písaře a další královské úředníky, ale mělo na starosti i všechny biřice, kteří v zemi udržovali pořádek. A tomu ministerstvu se, milé děti, přihodila veliká polízanice.</description>
@@ -130,15 +139,6 @@
       <author>Michal Altair Valášek</author>
       <category>BDSM</category>
       <pubDate>2025-09-29T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://archiv.hn.cz/c7-67676930-1-712e7da2a218ce2</guid>
-      <title>Signal pod drobnohledem: Pod povrchem zveřejněného chatu Trumpových poradců ve zdánlivě bezpečné aplikaci</title>
-      <description>Celý internet se baví tím, jak spolupracovníci amerického prezidenta Donalda Trumpa omylem vyzradili plány na vojenský zásah novináři. Jakkoliv je škodolibost nejčistší lidská radost, zkusme se od ní oprostit a podívat se na problém z jiného úhlu pohledu.</description>
-      <link>https://archiv.hn.cz/c7-67676930-1-712e7da2a218ce2</link>
-      <author>Michal Altair Valášek</author>
-      <category>Bezpečnost</category>
-      <pubDate>2025-03-27T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
