@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://www.blesk.cz/clanek/zpravy-politika/855841/expert-na-kybernetickou-ochranu-pro-blesk-bezpecnost-ta-pro-firmy-neni-prioritou.html</guid>
+      <title>Expert na kybernetickou ochranu pro Blesk: Bezpečnost? Ta pro firmy není prioritou</title>
+      <description>Pro banku vyjde levněji nahradit klientům peníze ukradené hackery než investovat do dokonalejšího zabezpečení. V třaskavém rozhovoru pro Blesk to tvrdí odborník na IT a kyberbezpečnost Michal Altair Valášek. Podle něj dnes díky umělé inteligenci může jediný člověk v kybernetickém prostoru provádět útoky, k nimž byla dříve potřeba celá hackerská skupina.</description>
+      <link>https://www.blesk.cz/clanek/zpravy-politika/855841/expert-na-kybernetickou-ochranu-pro-blesk-bezpecnost-ta-pro-firmy-neni-prioritou.html</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2026-12-30T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.bdsm.cz/2026/12/plne-obsazeno</guid>
       <title>Plně obsazeno</title>
       <description>Nedaleko Staroměstského náměstí stojí nenápadný dům, na jehož dveřích visí cedulka PLNĚ OBSAZENO. Nepřetržitě od roku 1783. Hotel nenajdete na Booking.com, nemá web ani reklamu – a pokud o něm nevíte, nejspíš ho ani nepotřebujete. Jeho hosté totiž nejsou lidé, kteří by se v moderní Praze cítili doma, a staré zvyky se těžko odkládají i ve výslužbě.</description>
@@ -130,15 +139,6 @@
       <author>Michal Altair Valášek</author>
       <category>BDSM</category>
       <pubDate>2025-11-10T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.bdsm.cz/2025/10/ssc</guid>
-      <title>Safe, sane, consensual - největší lež v BDSM</title>
-      <description>Zkratka SSC je v BDSM prakticky nedotknutelným symbolem. Dodržování v ní obsažených zásad je to, co nás - hodné, ochočené, vědomé úchyly - odlišuje od těch zlých, divokých, kriminálních. Zní to hezky a je to líbivé vysvětlení pro každého začátečníka. Má jedinou nevýhodu: je to lež.</description>
-      <link>https://www.bdsm.cz/2025/10/ssc</link>
-      <author>Michal Altair Valášek</author>
-      <category>BDSM</category>
-      <pubDate>2025-09-29T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
