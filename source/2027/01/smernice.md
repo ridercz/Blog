@@ -1,0 +1,9 @@
+<!-- dcterms:title = Rok 2027 v kybernetické bezpečnosti: Hackeři mají umělou inteligenci, my máme bezpečnostní směrnice -->
+<!-- dcterms:abstract = Závěr roku 2026 byl z hlediska kybernetické bezpečnosti brutální. A co nás čeká v roce 2027? Do budoucnosti samozřejmě nevidíme, ale můžeme alespoň aproximovat, s čím se nejspíš setkáme. Úhelným kamenem všeho je očividně umělá inteligence a rostoucí schopnosti modelů, jak těch komerčních, tak těch svobodně šířených s otevřenými vahami. Umělá inteligence bude všude: na straně útočníků, na straně obránců i na straně obětí. -->
+<!-- dcterms:creator = Michal Altair Valášek -->
+<!-- dcterms:date = 2027-01-01 -->
+<!-- x4w:category = Bezpečnost -->
+<!-- x4w:pictureUrl = /perex-pictures/2027/20270101-smernice.jpg -->
+<!-- x4w:pictureWidth = 150 -->
+<!-- x4w:pictureHeight = 150 -->
+<!-- x4w:alternateUrl = https://tech.hn.cz/c1-67978940-rok-2027-v-kyberneticke-bezpecnosti-hackeri-maji-umelou-inteligenci-my-mame-bezpecnostni-smernice -->

@@ -6,6 +6,15 @@
     <description>Weblog Michala A. Valáška</description>
     <language>cs-CZ</language>
     <item>
+      <guid isPermaLink="true">https://tech.hn.cz/c1-67978940-rok-2027-v-kyberneticke-bezpecnosti-hackeri-maji-umelou-inteligenci-my-mame-bezpecnostni-smernice</guid>
+      <title>Rok 2027 v kybernetické bezpečnosti: Hackeři mají umělou inteligenci, my máme bezpečnostní směrnice</title>
+      <description>Závěr roku 2026 byl z hlediska kybernetické bezpečnosti brutální. A co nás čeká v roce 2027? Do budoucnosti samozřejmě nevidíme, ale můžeme alespoň aproximovat, s čím se nejspíš setkáme. Úhelným kamenem všeho je očividně umělá inteligence a rostoucí schopnosti modelů, jak těch komerčních, tak těch svobodně šířených s otevřenými vahami. Umělá inteligence bude všude: na straně útočníků, na straně obránců i na straně obětí.</description>
+      <link>https://tech.hn.cz/c1-67978940-rok-2027-v-kyberneticke-bezpecnosti-hackeri-maji-umelou-inteligenci-my-mame-bezpecnostni-smernice</link>
+      <author>Michal Altair Valášek</author>
+      <category>Bezpečnost</category>
+      <pubDate>2027-01-01T00:00:00</pubDate>
+    </item>
+    <item>
       <guid isPermaLink="true">https://www.blesk.cz/clanek/zpravy-politika/855841/expert-na-kybernetickou-ochranu-pro-blesk-bezpecnost-ta-pro-firmy-neni-prioritou.html</guid>
       <title>Expert na kybernetickou ochranu pro Blesk: Bezpečnost? Ta pro firmy není prioritou</title>
       <description>Pro banku vyjde levněji nahradit klientům peníze ukradené hackery než investovat do dokonalejšího zabezpečení. V třaskavém rozhovoru pro Blesk to tvrdí odborník na IT a kyberbezpečnost Michal Altair Valášek. Podle něj dnes díky umělé inteligenci může jediný člověk v kybernetickém prostoru provádět útoky, k nimž byla dříve potřeba celá hackerská skupina.</description>
@@ -130,15 +139,6 @@
       <author>Michal Altair Valášek</author>
       <category>BDSM</category>
       <pubDate>2025-12-24T00:00:00</pubDate>
-    </item>
-    <item>
-      <guid isPermaLink="true">https://www.bdsm.cz/2025/11/hubertuv_soud</guid>
-      <title>Hubertův soud</title>
-      <description>Hubertova jízda je tradiční symbolické zakončení jezdecké sezóny, konané na přelomu října a listopadu. Sv. Hubert je patronem lovců a Hubertova jízda je symbolickým parforsním honem. Na závěr je velká oslava, v průběhu které se koná Hubertův soud, který projednává různé drobné prohřešky účastníků a udílí tresty. Ty bývají většinou symbolické a humorné. Většinou.</description>
-      <link>https://www.bdsm.cz/2025/11/hubertuv_soud</link>
-      <author>Michal Altair Valášek</author>
-      <category>BDSM</category>
-      <pubDate>2025-11-10T00:00:00</pubDate>
     </item>
   </channel>
 </rss>
